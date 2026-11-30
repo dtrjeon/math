@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<!-- v1.2 (2026-11-30): 오늘 복습 카드에 「앱에서 풀기」 링크(worksheets/player.html?set=&start=) 추가 — 책에서 풀기가 기본, 풀이 확인·기록은 기존 플레이어 이용 -->
+<!-- v1.1 (2026-11-30): 등록 화면에 쎈C 목차(data/ssenc-index.json) 번호 칩·난이도 점 추가, 직접 입력은 보조로 유지 -->
+<!-- v1.0 (2026-11-30): 쎈C 공통수학1 복습 알림판 신설(오늘 복습·등록·전체) -->
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<script>
+  (function(){
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem('mathapp_session') || 'null'); } catch(e){}
+    if(!s || !s.studentId){
+      window.location.replace('worksheets/login.html?redirect=' + encodeURIComponent(window.location.href));
+    }
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>쎈C 복습 알림판</title>
+<style>
+  :root{
+    --paper:#f6f4ee; --ink:#20242b; --rule:#d9d3c4; --accent:#1f6f5c; --accent-soft:#e3efe9;
+    --num:#8a8474; --sheet:#fffdf8; --deep:#16302A; --red:#b4402b; --red-soft:#fbe9e5;
+    --amber:#c9860f; --amber-soft:#fdecd8;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--paper); color:var(--ink); font-family:'Noto Sans KR',-apple-system,sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:640px; margin:0 auto; padding:0 16px 110px; }
+  .top{ display:flex; align-items:center; gap:10px; padding:14px 0 6px; }
+  .back{ width:44px; height:44px; border-radius:50%; border:1.5px solid var(--rule); background:#fff; display:flex; align-items:center; justify-content:center; text-decoration:none; color:var(--ink); flex:0 0 auto; }
+  .back svg{ width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+  .top h1{ font-size:20px; margin:0; font-weight:800; line-height:1.25; }
+  .top .who{ font-size:12px; color:var(--num); }
+
+  .hero{ background:var(--deep); color:#f7f6f2; border-radius:22px; padding:22px 20px; margin:10px 0 14px; }
+  .hero .eyebrow{ font-size:13px; font-weight:700; color:#a9c7bc; }
+  .hero .big{ font-size:26px; font-weight:800; line-height:1.35; margin:6px 0 4px; }
+  .hero .sub{ font-size:14.5px; color:#c9ddd4; line-height:1.55; }
+  .hero .nums{ margin-top:12px; display:flex; flex-wrap:wrap; gap:6px; }
+  .hero .nums span{ background:rgba(255,255,255,.14); border-radius:10px; padding:4px 10px; font-weight:800; font-size:15px; font-variant-numeric:tabular-nums; }
+  .hero.empty{ background:#fff; color:var(--ink); border:1.5px solid var(--rule); }
+  .hero.empty .eyebrow{ color:var(--num); } .hero.empty .sub{ color:#5c584b; }
+
+  .tabs{ position:fixed; left:0; right:0; bottom:0; z-index:50; display:grid; grid-template-columns:repeat(3,1fr); background:#fff; border-top:1px solid var(--rule); height:calc(64px + env(safe-area-inset-bottom)); padding:0 6px env(safe-area-inset-bottom); }
+  .tab{ border:none; background:transparent; font:inherit; font-size:12.5px; font-weight:700; color:#6b6657; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; cursor:pointer; min-height:56px; position:relative; }
+  .tab svg{ width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .tab.active{ color:var(--deep); }
+  .tab .badge{ position:absolute; top:4px; left:calc(50% + 6px); min-width:18px; height:18px; padding:0 5px; border-radius:9px; background:var(--red); color:#fff; font-size:11px; font-weight:800; display:none; align-items:center; justify-content:center; }
+  .pane{ display:none; } .pane.active{ display:block; }
+
+  .label{ font-size:12px; font-weight:800; color:var(--num); letter-spacing:.06em; margin:22px 0 10px; }
+  .card{ background:var(--sheet); border:1px solid var(--rule); border-radius:16px; padding:16px; margin-bottom:10px; box-shadow:0 2px 8px rgba(32,36,43,.04); }
+  .card.overdue{ border-color:var(--red); background:var(--red-soft); }
+  .row{ display:flex; align-items:center; gap:12px; }
+  .qno{ font-size:28px; font-weight:800; font-variant-numeric:tabular-nums; letter-spacing:.02em; min-width:84px; }
+  .meta{ flex:1; min-width:0; }
+  .chips{ display:flex; flex-wrap:wrap; gap:5px; }
+  .chip{ font-size:11.5px; font-weight:700; padding:2px 9px; border-radius:999px; background:var(--accent-soft); color:var(--accent); white-space:nowrap; }
+  .chip.sam{ background:#ece7fa; color:#5a43a8; }
+  .chip.red{ background:var(--red); color:#fff; }
+  .chip.amber{ background:var(--amber-soft); color:#8a5a06; }
+  .chip.gray{ background:#ece9de; color:#6b6558; }
+  .dline{ font-size:12.5px; color:var(--num); margin-top:5px; }
+  .applink{ display:inline-block; margin-top:10px; font-size:13px; font-weight:700; color:var(--accent); text-decoration:none; min-height:32px; line-height:32px; }
+  .judge{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; }
+  .btn{ font:inherit; font-size:15px; font-weight:800; min-height:50px; border-radius:14px; border:1.5px solid var(--rule); background:#fff; color:var(--ink); cursor:pointer; }
+  .btn.ok{ background:var(--accent); border-color:var(--accent); color:#fff; }
+  .btn.ng{ background:#fff; border-color:var(--red); color:var(--red); }
+  .btn.main{ background:var(--deep); border-color:var(--deep); color:#fff; width:100%; font-size:17px; min-height:54px; }
+  .btn:active{ transform:scale(.98); } .btn[disabled]{ opacity:.45; }
+  .mini{ min-height:36px; font-size:13px; padding:0 12px; border-radius:10px; font-weight:700; }
+
+  textarea,input[type=date]{ width:100%; font:inherit; font-size:17px; border:1.5px solid var(--rule); border-radius:14px; padding:12px 14px; background:#fff; color:var(--ink); }
+  textarea{ min-height:96px; resize:vertical; font-variant-numeric:tabular-nums; }
+  textarea:focus,input:focus{ outline:2px solid var(--accent); border-color:var(--accent); }
+  .seg{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .seg button{ font:inherit; font-size:14.5px; font-weight:800; min-height:56px; border-radius:14px; border:1.5px solid var(--rule); background:#fff; cursor:pointer; padding:6px; line-height:1.35; color:var(--ink); }
+  .seg button small{ display:block; font-size:12px; font-weight:600; color:var(--num); }
+  .seg button.on{ background:var(--accent-soft); border-color:var(--accent); color:var(--accent); }
+  .seg button.on small{ color:var(--accent); }
+  .preview{ font-size:13.5px; line-height:1.6; color:#5c584b; background:#efece2; border-radius:12px; padding:10px 12px; margin:12px 0; min-height:44px; }
+  .preview b{ color:var(--ink); }
+  .hint{ font-size:12.5px; color:var(--num); margin:6px 2px 0; line-height:1.5; }
+
+  .filters{ display:flex; gap:6px; margin-bottom:12px; flex-wrap:wrap; }
+  .filters button{ font:inherit; font-size:13px; font-weight:700; padding:8px 14px; border-radius:999px; border:1.5px solid var(--rule); background:#fff; cursor:pointer; color:var(--num); }
+  .filters button.on{ background:var(--ink); color:#fff; border-color:var(--ink); }
+  .empty-msg{ text-align:center; color:var(--num); font-size:14px; padding:26px 8px; line-height:1.7; }
+  .guide{ font-size:13.5px; line-height:1.75; color:#4a4638; }
+  .guide b{ color:var(--ink); }
+  .toast{ position:fixed; left:50%; bottom:calc(84px + env(safe-area-inset-bottom)); transform:translateX(-50%) translateY(20px); background:var(--ink); color:#fff; padding:11px 18px; border-radius:999px; font-size:14px; font-weight:700; opacity:0; pointer-events:none; transition:.2s; z-index:100; max-width:90vw; text-align:center; }
+  .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+  .uc{ background:var(--sheet); border:1px solid var(--rule); border-radius:14px; margin-bottom:8px; overflow:hidden; }
+  .uc > summary{ list-style:none; cursor:pointer; display:flex; align-items:center; gap:8px; min-height:52px; padding:10px 14px; font-weight:800; font-size:15px; }
+  .uc > summary::-webkit-details-marker{ display:none; }
+  .uc > summary small{ margin-left:auto; font-weight:600; font-size:12px; color:var(--num); text-align:right; }
+  .cg{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; padding:4px 12px 14px; }
+  .cp{ position:relative; min-height:54px; border-radius:12px; border:1.5px solid var(--rule); background:#fff; font:inherit; font-size:16px; font-weight:700; font-variant-numeric:tabular-nums; display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.15; cursor:pointer; padding:0; color:var(--ink); }
+  .cp i{ font-style:normal; font-size:11px; font-weight:700; }
+  .cp .dt{ position:absolute; top:6px; right:7px; display:flex; gap:2px; }
+  .cp .dt span{ width:5px; height:5px; border-radius:50%; background:currentColor; opacity:.7; }
+  .cp.w{ background:var(--amber-soft); border-color:var(--amber); color:#8a5a06; }
+  .cp.d{ background:var(--accent-soft); border-color:var(--accent); color:var(--accent); }
+  .cp.s{ background:var(--ink); border-color:var(--ink); color:#fff; }
+  .cp.dim{ opacity:.25; }
+  .dfilter{ display:flex; gap:6px; align-items:center; margin:0 0 10px; flex-wrap:wrap; font-size:13px; color:var(--num); }
+  .dfilter button{ font:inherit; font-size:13px; font-weight:700; padding:8px 14px; border-radius:999px; border:1.5px solid var(--rule); background:#fff; cursor:pointer; min-height:36px; }
+  .dfilter button.on{ background:var(--ink); color:#fff; border-color:var(--ink); }
+  .dots{ display:inline-flex; gap:2px; vertical-align:middle; margin-left:4px; }
+  .dots span{ width:5px; height:5px; border-radius:50%; background:var(--num); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="back" href="index.html" aria-label="홈으로"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a>
+    <div>
+      <h1>쎈C 공통수학1 복습</h1>
+      <div class="who" id="who"></div>
+    </div>
+  </div>
+
+  <!-- 오늘 -->
+  <section class="pane active" id="pane-today">
+    <div id="hero"></div>
+    <div id="todayList"></div>
+    <div class="label" id="soonLabel" style="display:none;">다가오는 복습</div>
+    <div id="soonList"></div>
+  </section>
+
+  <!-- 등록 -->
+  <section class="pane" id="pane-add">
+    <div class="label" style="margin-top:14px;">쎈C 목차에서 고르기</div>
+    <div class="dfilter" id="dfilter"><span>난이도</span>
+      <button class="on" data-f="0" onclick="setDiffFilter(0)">전체</button><button data-f="1" onclick="setDiffFilter(1)">중</button><button data-f="2" onclick="setDiffFilter(2)">중상</button><button data-f="3" onclick="setDiffFilter(3)">상</button>
+    </div>
+    <div id="units"><div class="empty-msg">목차를 불러오는 중…</div></div>
+    <div class="hint" id="selSum">번호를 눌러 선택하세요</div>
+
+    <div class="label">목차에 없는 번호는 직접 입력</div>
+    <textarea id="nums" inputmode="text" placeholder="예) 123 125 130-133" oninput="updatePreview()"></textarea>
+    <div class="hint">띄어쓰기·쉼표로 구분하고, 연속된 번호는 130-133처럼 쓰면 돼요.</div>
+
+    <div class="label">어떻게 알게 됐나요?</div>
+    <div class="seg" id="reasonSeg">
+      <button type="button" class="on" data-r="ans" onclick="setReason('ans')">답지 보고 이해<small>2일 뒤 다시 풀기</small></button>
+      <button type="button" data-r="sam" onclick="setReason('sam')">선생님이 알려 주심<small>3일 뒤 다시 풀기</small></button>
+    </div>
+
+    <div class="label">학원에서 푼 날</div>
+    <input type="date" id="baseDate" onchange="updatePreview()">
+
+    <div class="preview" id="preview">번호를 입력하면 복습 날짜가 여기에 나와요.</div>
+    <button class="btn main" id="addBtn" onclick="addItems()" disabled>복습 목록에 등록</button>
+
+    <div class="label">책에는 이렇게 표시해요</div>
+    <div class="card guide">
+      ① 등록한 문제 번호 옆에 연필로 <b>△</b>와 복습 날짜(예: 12/3)를 적어요.<br>
+      ② 다시 풀어서 맞으면 <b>△ 위에 ○</b>, 틀리면 △를 두고 새 날짜를 적어요.<br>
+      ③ 앱을 못 열어도 책에서 △만 찾으면 복습할 문제가 보여요.
+    </div>
+  </section>
+
+  <!-- 전체 -->
+  <section class="pane" id="pane-all">
+    <div class="label" style="margin-top:14px;">전체 목록</div>
+    <div class="filters" id="filters">
+      <button class="on" data-f="active" onclick="setFilter('active')">복습 중</button>
+      <button data-f="done" onclick="setFilter('done')">졸업</button>
+      <button data-f="all" onclick="setFilter('all')">전체</button>
+    </div>
+    <div id="allList"></div>
+    <div class="card guide" style="margin-top:16px;">
+      <b>복습 규칙</b><br>
+      · 답지 본 문제 2일 뒤 / 선생님이 알려 주신 문제 3일 뒤에 첫 복습<br>
+      · 맞으면 7일 뒤에 한 번 더, <b>연속 2번 맞으면 졸업</b><br>
+      · 또 틀리면 2일 뒤 다시<br>
+      · 복습 날짜에서 하루라도 지나면 빨간색으로 표시돼요 (늦어도 일주일 안에!)
+    </div>
+  </section>
+</div>
+
+<nav class="tabs" aria-label="메뉴">
+  <button class="tab active" id="tab-today" onclick="showTab('today')"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>오늘 복습</span><span class="badge" id="todayBadge">0</span></button>
+  <button class="tab" id="tab-add" onclick="showTab('add')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span>등록</span></button>
+  <button class="tab" id="tab-all" onclick="showTab('all')"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg><span>전체</span></button>
+</nav>
+<div class="toast" id="toast"></div>
+
+<script>
+  // ===== 설정: 복습 간격(일) =====
+  const FIRST_DAYS = { ans: 2, sam: 3 };  // 첫 복습: 답지 / 선생님
+  const NEXT_OK_DAYS = 7;                  // 맞았을 때 다음 확인
+  const RETRY_DAYS = 2;                    // 또 틀렸을 때
+  const GRADUATE_STREAK = 2;               // 연속 정답 횟수
+
+  // ===== 저장 (이 기기의 localStorage, 학생별) =====
+  let session = null;
+  try { session = JSON.parse(localStorage.getItem('mathapp_session') || 'null'); } catch(e){}
+  const SID = (session && session.studentId) || 'anon';
+  const KEY = 'ssen_review_' + SID;
+  document.getElementById('who').textContent = (session && session.name ? session.name + '님' : '');
+
+  // ===== 쎈C 목차 (data/ssenc-index.json) =====
+  let INDEX = null;           // { sets:[{id,title,unit,page,p:[[번호,diff]]}] }
+  const SETOF = {};           // 번호 → 문제지 id (앱에서 풀기 링크용)
+  const DIFF = {};            // 번호 → 1(중) 2(중상) 3(상·최상)
+  const SELECTED = {};        // 번호 → true
+  let diffFilter = 0;
+  function diffLv(d){ return d === 'high' || d === 'top' ? 3 : d === 'midhigh' ? 2 : 1; }
+  async function loadIndex(){
+    try{
+      const res = await fetch('data/ssenc-index.json', { cache:'no-store' });
+      INDEX = await res.json();
+      (INDEX.sets || []).forEach(u => u.p.forEach(x => { DIFF[x[0]] = diffLv(x[1]); SETOF[x[0]] = u.id; }));
+    }catch(e){ INDEX = null; }
+    drawUnits();
+  }
+  function dotsHtml(id){ const n = DIFF[id]; return n ? '<span class="dt">' + '<span></span>'.repeat(n) + '</span>' : ''; }
+  function itemState(id){ const it = ITEMS.find(x => x.id === id); return it ? it.status : ''; }
+  function drawUnits(){
+    const box = document.getElementById('units');
+    if(!box) return;
+    if(!INDEX || !(INDEX.sets || []).length){
+      box.innerHTML = '<div class="empty-msg">목차를 불러오지 못했어요. 아래에서 번호를 직접 입력해 주세요.</div>'; return;
+    }
+    const openIds = {};
+    box.querySelectorAll('details[open]').forEach(d => { openIds[d.dataset.id] = true; });
+    const first = !box.querySelector('details');
+    box.innerHTML = INDEX.sets.map((u, i) => {
+      let w = 0, dn = 0;
+      u.p.forEach(x => { const st = itemState(x[0]); if(st === 'active') w++; else if(st === 'done') dn++; });
+      const chips = u.p.map(x => {
+        const id = x[0], st = itemState(id);
+        let c = SELECTED[id] ? 's' : (st === 'active' ? 'w' : st === 'done' ? 'd' : '');
+        if(diffFilter && DIFF[id] !== diffFilter) c += ' dim';
+        const mark = SELECTED[id] ? '' : st === 'active' ? '<i>△</i>' : st === 'done' ? '<i>○</i>' : '';
+        return '<button type="button" class="cp ' + c + '" onclick="pickNum(\'' + id + '\')">' + dotsHtml(id) + id + mark + '</button>';
+      }).join('');
+      const isOpen = openIds[u.id] || (first && i === 0);
+      return '<details class="uc" data-id="' + esc(u.id) + '"' + (isOpen ? ' open' : '') + '><summary><span>' + esc(u.unit.replace(/^.* - /, '')) + '</span><small>' + esc(u.page) + '<br>복습 ' + w + ' · 졸업 ' + dn + '</small></summary><div class="cg">' + chips + '</div></details>';
+    }).join('');
+    const n = Object.keys(SELECTED).length;
+    document.getElementById('selSum').innerHTML = n ? '<b>' + n + '문제</b> 선택됨 · 점 1개 중 / 2개 중상 / 3개 상' : '번호를 눌러 선택하세요 · 점 1개 중 / 2개 중상 / 3개 상';
+  }
+  function pickNum(id){ if(SELECTED[id]) delete SELECTED[id]; else SELECTED[id] = true; drawUnits(); updatePreview(); }
+  function setDiffFilter(f){
+    diffFilter = f;
+    document.querySelectorAll('#dfilter button').forEach(b => b.classList.toggle('on', +b.dataset.f === f));
+    drawUnits();
+  }
+  // 칩으로 고른 번호 + 직접 입력한 번호를 합친다
+  function collectIds(){
+    const typed = parseNums(document.getElementById('nums').value);
+    const set = new Set(Object.keys(SELECTED));
+    typed.ids.forEach(i => set.add(i));
+    return { ids: Array.from(set).sort(), bad: typed.bad };
+  }
+
+  let ITEMS = [];
+  function load(){ try { ITEMS = JSON.parse(localStorage.getItem(KEY) || '[]') || []; } catch(e){ ITEMS = []; } }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(ITEMS)); } catch(e){ toast('저장에 실패했어요'); } }
+
+  // ===== 날짜 =====
+  function ymd(d){ return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); }
+  function parseYmd(s){ const p = s.split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+  function addDays(s, n){ const d = parseYmd(s); d.setDate(d.getDate() + n); return ymd(d); }
+  function diffDays(a, b){ return Math.round((parseYmd(a) - parseYmd(b)) / 86400000); } // a - b
+  function md(s){ const d = parseYmd(s); return (d.getMonth()+1) + '/' + d.getDate(); }
+  function todayStr(){ return ymd(new Date()); }
+  function esc(v){ return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+  // ===== 번호 파싱: "123 125, 130-133" → ['0123','0125','0130',...] =====
+  function parseNums(text){
+    const out = [], seen = new Set();
+    let bad = 0;
+    String(text || '').split(/[\s,，、]+/).filter(Boolean).forEach(tok => {
+      const m = /^(\d{1,4})(?:[-~](\d{1,4}))?$/.exec(tok);
+      if(!m){ bad++; return; }
+      const a = +m[1], b = m[2] ? +m[2] : a;
+      if(a < 1 || b < a || b - a > 60){ bad++; return; }
+      for(let n = a; n <= b; n++){
+        const id = String(n).padStart(4, '0');
+        if(!seen.has(id)){ seen.add(id); out.push(id); }
+      }
+    });
+    return { ids: out, bad: bad };
+  }
+
+  // ===== 탭 =====
+  function showTab(t){
+    ['today','add','all'].forEach(k => {
+      document.getElementById('pane-' + k).classList.toggle('active', k === t);
+      document.getElementById('tab-' + k).classList.toggle('active', k === t);
+    });
+    window.scrollTo({ top:0 });
+    if(t === 'add') updatePreview();
+  }
+
+  // ===== 등록 =====
+  let reason = 'ans';
+  function setReason(r){
+    reason = r;
+    document.querySelectorAll('#reasonSeg button').forEach(b => b.classList.toggle('on', b.dataset.r === r));
+    updatePreview();
+  }
+  function updatePreview(){
+    const { ids, bad } = collectIds();
+    const base = document.getElementById('baseDate').value || todayStr();
+    const due = addDays(base, FIRST_DAYS[reason]);
+    const box = document.getElementById('preview'), btn = document.getElementById('addBtn');
+    if(ids.length === 0){
+      box.innerHTML = bad ? '번호 형식을 확인해 주세요 (예: 123 125 130-133)' : '번호를 고르면 복습 날짜가 여기에 나와요.';
+      btn.disabled = true; return;
+    }
+    const dup = ids.filter(id => ITEMS.some(x => x.id === id && x.status === 'active')).length;
+    box.innerHTML = '<b>' + ids.length + '문제</b> · ' + ids.map(i => esc(i)).slice(0, 12).join(', ') + (ids.length > 12 ? ' …' : '') +
+      '<br>첫 복습일 <b>' + md(due) + '</b> (' + FIRST_DAYS[reason] + '일 뒤)' +
+      (dup ? '<br>이미 복습 중인 ' + dup + '문제는 날짜를 새로 잡아요.' : '') +
+      (bad ? '<br>읽지 못한 항목 ' + bad + '개는 건너뛰어요.' : '');
+    btn.disabled = false;
+  }
+  function addItems(){
+    const { ids } = collectIds();
+    if(!ids.length) return;
+    const base = document.getElementById('baseDate').value || todayStr();
+    const due = addDays(base, FIRST_DAYS[reason]);
+    ids.forEach(id => {
+      let it = ITEMS.find(x => x.id === id && x.status === 'active');
+      if(it){
+        it.reason = reason; it.registered = base; it.due = due; it.streak = 0;
+      } else {
+        ITEMS.push({ id: id, reason: reason, registered: base, due: due, streak: 0, tries: 0, wrongs: 0, status: 'active', history: [] });
+      }
+    });
+    save();
+    document.getElementById('nums').value = '';
+    Object.keys(SELECTED).forEach(k => delete SELECTED[k]);
+    updatePreview();
+    renderAll();
+    toast(ids.length + '문제 등록! 첫 복습은 ' + md(due));
+    showTab('today');
+  }
+
+  // ===== 판정 =====
+  function judge(id, ok){
+    const it = ITEMS.find(x => x.id === id && x.status === 'active');
+    if(!it) return;
+    const t = todayStr();
+    it.tries = (it.tries || 0) + 1;
+    (it.history = it.history || []).push({ date: t, result: ok ? 'o' : 'x' });
+    if(ok){
+      it.streak = (it.streak || 0) + 1;
+      if(it.streak >= GRADUATE_STREAK){
+        it.status = 'done'; it.doneAt = t; it.due = null;
+        toast(it.id + ' 졸업! 🎉');
+      } else {
+        it.due = addDays(t, NEXT_OK_DAYS);
+        toast('좋아요! ' + md(it.due) + '에 한 번 더');
+      }
+    } else {
+      it.wrongs = (it.wrongs || 0) + 1;
+      it.streak = 0;
+      it.due = addDays(t, RETRY_DAYS);
+      toast('괜찮아요. ' + md(it.due) + '에 다시 풀어요');
+    }
+    save(); renderAll();
+  }
+  function removeItem(id){
+    if(!confirm(id + ' 문제를 목록에서 지울까요?')) return;
+    ITEMS = ITEMS.filter(x => x.id !== id);
+    save(); renderAll();
+  }
+  function restore(id){
+    const it = ITEMS.find(x => x.id === id);
+    if(!it) return;
+    it.status = 'active'; it.streak = 0; it.due = addDays(todayStr(), RETRY_DAYS); delete it.doneAt;
+    save(); renderAll(); toast(id + ' 다시 복습 목록으로');
+  }
+
+  // ===== 그리기 =====
+  function dueInfo(it){
+    const d = diffDays(it.due, todayStr()); // 양수: 남음, 음수: 지남
+    if(d < 0) return { cls:'overdue', chip:'<span class="chip red">' + (-d) + '일 지남</span>', text:'복습일 ' + md(it.due) };
+    if(d === 0) return { cls:'', chip:'<span class="chip amber">오늘</span>', text:'복습일 ' + md(it.due) };
+    return { cls:'', chip:'<span class="chip gray">' + d + '일 후</span>', text:'복습일 ' + md(it.due) };
+  }
+  function reasonChip(it){
+    return it.reason === 'sam' ? '<span class="chip sam">선생님 설명</span>' : '<span class="chip">답지 확인</span>';
+  }
+  function progressText(it){
+    const parts = [];
+    if(it.registered) parts.push(md(it.registered) + ' 등록');
+    parts.push('연속 정답 ' + (it.streak || 0) + '/' + GRADUATE_STREAK);
+    if(it.wrongs) parts.push('틀린 횟수 ' + it.wrongs);
+    return parts.join(' · ');
+  }
+  function dotsInline(id){ const n = DIFF[id]; return n ? '<span class="dots">' + '<span></span>'.repeat(n) + '</span>' : ''; }
+  function appLink(id){ return SETOF[id] ? '<a class="applink" href="worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10)) + '">앱에서 풀기 ›</a>' : ''; }
+  function dueCard(it){
+    const di = dueInfo(it);
+    return '<div class="card ' + di.cls + '"><div class="row"><div class="qno">' + esc(it.id) + dotsInline(it.id) + '</div>' +
+      '<div class="meta"><div class="chips">' + di.chip + reasonChip(it) + '</div>' +
+      '<div class="dline">' + esc(progressText(it)) + '</div></div></div>' +
+      appLink(it.id) + '<div class="judge"><button class="btn ng" onclick="judge(\'' + it.id + '\', false)">✕ 또 틀림</button>' +
+      '<button class="btn ok" onclick="judge(\'' + it.id + '\', true)">○ 맞음</button></div></div>';
+  }
+  function soonCard(it){
+    const di = dueInfo(it);
+    return '<div class="card"><div class="row"><div class="qno" style="font-size:22px;min-width:70px;">' + esc(it.id) + '</div>' +
+      '<div class="meta"><div class="chips">' + di.chip + reasonChip(it) + '</div><div class="dline">' + esc(di.text) + '</div></div></div></div>';
+  }
+
+  let filter = 'active';
+  function setFilter(f){
+    filter = f;
+    document.querySelectorAll('#filters button').forEach(b => b.classList.toggle('on', b.dataset.f === f));
+    renderAllList();
+  }
+  function renderAllList(){
+    let list = ITEMS.slice();
+    if(filter !== 'all') list = list.filter(x => x.status === filter);
+    list.sort((a, b) => (a.status === b.status ? 0 : (a.status === 'active' ? -1 : 1)) || ((a.due || '9999') < (b.due || '9999') ? -1 : 1) || (a.id < b.id ? -1 : 1));
+    const el = document.getElementById('allList');
+    if(!list.length){ el.innerHTML = '<div class="empty-msg">여기에는 아직 문제가 없어요.</div>'; return; }
+    el.innerHTML = list.map(it => {
+      const right = it.status === 'done'
+        ? '<span class="chip gray">졸업 ' + (it.doneAt ? md(it.doneAt) : '') + '</span>'
+        : dueInfo(it).chip;
+      const act = it.status === 'done'
+        ? '<button class="btn mini" onclick="restore(\'' + it.id + '\')">다시 복습</button>'
+        : '';
+      return '<div class="card"><div class="row"><div class="qno" style="font-size:22px;min-width:70px;">' + esc(it.id) + '</div>' +
+        '<div class="meta"><div class="chips">' + right + reasonChip(it) + '</div><div class="dline">' + esc(progressText(it)) + '</div></div>' +
+        '<div style="display:flex;flex-direction:column;gap:6px;">' + act +
+        '<button class="btn mini" style="color:var(--red);" onclick="removeItem(\'' + it.id + '\')">삭제</button></div></div></div>';
+    }).join('');
+  }
+
+  function renderAll(){
+    drawUnits();
+    const t = todayStr();
+    const active = ITEMS.filter(x => x.status === 'active');
+    const due = active.filter(x => x.due <= t).sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : (a.id < b.id ? -1 : 1)));
+    const soon = active.filter(x => x.due > t).sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : (a.id < b.id ? -1 : 1)));
+    const late = due.filter(x => x.due < t).length;
+
+    const hero = document.getElementById('hero');
+    if(due.length){
+      hero.innerHTML = '<div class="hero"><div class="eyebrow">오늘 쎈C에서 다시 풀 문제</div>' +
+        '<div class="big">' + due.length + '문제</div>' +
+        '<div class="sub">책에서 △ 표시한 문제를 찾아 풀고, 아래에서 ○ / ✕를 눌러요.' + (late ? ' (기한 지난 문제 ' + late + '개 먼저!)' : '') + '</div>' +
+        '<div class="nums">' + due.slice(0, 12).map(x => '<span>' + esc(x.id) + '</span>').join('') + (due.length > 12 ? '<span>…</span>' : '') + '</div></div>';
+    } else if(active.length){
+      hero.innerHTML = '<div class="hero empty"><div class="eyebrow">오늘 복습</div><div class="big">오늘은 다시 풀 문제가 없어요 👍</div>' +
+        '<div class="sub">다음 복습은 ' + md(soon[0].due) + '에 ' + soon.filter(x => x.due === soon[0].due).length + '문제예요.</div></div>';
+    } else {
+      hero.innerHTML = '<div class="hero empty"><div class="eyebrow">복습 목록이 비어 있어요</div><div class="big">학원에서 풀고 온 문제를 등록해 보세요</div>' +
+        '<div class="sub">답지를 보고 이해했거나 선생님이 알려 주신 문제 번호를 아래 [등록]에서 입력하면 복습 날짜를 알려 줘요.</div></div>';
+    }
+    document.getElementById('todayList').innerHTML = due.map(dueCard).join('');
+
+    document.getElementById('soonLabel').style.display = soon.length ? 'block' : 'none';
+    document.getElementById('soonList').innerHTML = soon.slice(0, 20).map(soonCard).join('') +
+      (soon.length > 20 ? '<div class="hint" style="text-align:center;">외 ' + (soon.length - 20) + '문제는 [전체]에서 볼 수 있어요</div>' : '');
+
+    const b = document.getElementById('todayBadge');
+    b.textContent = due.length; b.style.display = due.length ? 'flex' : 'none';
+    renderAllList();
+  }
+
+  let toastTimer = null;
+  function toast(msg){
+    const el = document.getElementById('toast');
+    el.textContent = msg; el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  document.getElementById('baseDate').value = todayStr();
+  load();
+  renderAll();
+  updatePreview();
+  loadIndex().then(renderAll);
+</script>
+</body>
+</html>
