@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v1.3 (2026-12-02): 카드의 문제번호 칩(오늘/전체/이번 주 카드·맨 위 번호 칩)을 더블클릭(터치는 두 번 탭)하면 앱 문제풀이(player.html)로 이동 -->
 <!-- v1.2 (2026-11-30): 오늘 복습 카드에 「앱에서 풀기」 링크(worksheets/player.html?set=&start=) 추가 — 책에서 풀기가 기본, 풀이 확인·기록은 기존 플레이어 이용 -->
 <!-- v1.1 (2026-11-30): 등록 화면에 쎈C 목차(data/ssenc-index.json) 번호 칩·난이도 점 추가, 직접 입력은 보조로 유지 -->
 <!-- v1.0 (2026-11-30): 쎈C 공통수학1 복습 알림판 신설(오늘 복습·등록·전체) -->
@@ -51,6 +52,7 @@
   .card{ background:var(--sheet); border:1px solid var(--rule); border-radius:16px; padding:16px; margin-bottom:10px; box-shadow:0 2px 8px rgba(32,36,43,.04); }
   .card.overdue{ border-color:var(--red); background:var(--red-soft); }
   .row{ display:flex; align-items:center; gap:12px; }
+  [data-open]{ cursor:pointer; user-select:none; -webkit-user-select:none; touch-action:manipulation; }
   .qno{ font-size:28px; font-weight:800; font-variant-numeric:tabular-nums; letter-spacing:.02em; min-width:84px; }
   .meta{ flex:1; min-width:0; }
   .chips{ display:flex; flex-wrap:wrap; gap:5px; }
@@ -399,7 +401,7 @@
   function appLink(id){ return SETOF[id] ? '<a class="applink" href="worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10)) + '">앱에서 풀기 ›</a>' : ''; }
   function dueCard(it){
     const di = dueInfo(it);
-    return '<div class="card ' + di.cls + '"><div class="row"><div class="qno">' + esc(it.id) + dotsInline(it.id) + '</div>' +
+    return '<div class="card ' + di.cls + '"><div class="row"><div class="qno" data-open="' + esc(it.id) + '">' + esc(it.id) + dotsInline(it.id) + '</div>' +
       '<div class="meta"><div class="chips">' + di.chip + reasonChip(it) + '</div>' +
       '<div class="dline">' + esc(progressText(it)) + '</div></div></div>' +
       appLink(it.id) + '<div class="judge"><button class="btn ng" onclick="judge(\'' + it.id + '\', false)">✕ 또 틀림</button>' +
@@ -407,7 +409,7 @@
   }
   function soonCard(it){
     const di = dueInfo(it);
-    return '<div class="card"><div class="row"><div class="qno" style="font-size:22px;min-width:70px;">' + esc(it.id) + '</div>' +
+    return '<div class="card"><div class="row"><div class="qno" data-open="' + esc(it.id) + '" style="font-size:22px;min-width:70px;">' + esc(it.id) + '</div>' +
       '<div class="meta"><div class="chips">' + di.chip + reasonChip(it) + '</div><div class="dline">' + esc(di.text) + '</div></div></div></div>';
   }
 
@@ -430,7 +432,7 @@
       const act = it.status === 'done'
         ? '<button class="btn mini" onclick="restore(\'' + it.id + '\')">다시 복습</button>'
         : '';
-      return '<div class="card"><div class="row"><div class="qno" style="font-size:22px;min-width:70px;">' + esc(it.id) + '</div>' +
+      return '<div class="card"><div class="row"><div class="qno" data-open="' + esc(it.id) + '" style="font-size:22px;min-width:70px;">' + esc(it.id) + '</div>' +
         '<div class="meta"><div class="chips">' + right + reasonChip(it) + '</div><div class="dline">' + esc(progressText(it)) + '</div></div>' +
         '<div style="display:flex;flex-direction:column;gap:6px;">' + act +
         '<button class="btn mini" style="color:var(--red);" onclick="removeItem(\'' + it.id + '\')">삭제</button></div></div></div>';
@@ -450,7 +452,7 @@
       hero.innerHTML = '<div class="hero"><div class="eyebrow">오늘 쎈C에서 다시 풀 문제</div>' +
         '<div class="big">' + due.length + '문제</div>' +
         '<div class="sub">책에서 △ 표시한 문제를 찾아 풀고, 아래에서 ○ / ✕를 눌러요.' + (late ? ' (기한 지난 문제 ' + late + '개 먼저!)' : '') + '</div>' +
-        '<div class="nums">' + due.slice(0, 12).map(x => '<span>' + esc(x.id) + '</span>').join('') + (due.length > 12 ? '<span>…</span>' : '') + '</div></div>';
+        '<div class="nums">' + due.slice(0, 12).map(x => '<span data-open="' + esc(x.id) + '">' + esc(x.id) + '</span>').join('') + (due.length > 12 ? '<span>…</span>' : '') + '</div></div>';
     } else if(active.length){
       hero.innerHTML = '<div class="hero empty"><div class="eyebrow">오늘 복습</div><div class="big">오늘은 다시 풀 문제가 없어요 👍</div>' +
         '<div class="sub">다음 복습은 ' + md(soon[0].due) + '에 ' + soon.filter(x => x.due === soon[0].due).length + '문제예요.</div></div>';
@@ -482,6 +484,23 @@
   renderAll();
   updatePreview();
   loadIndex().then(renderAll);
+
+  // 번호 칩 더블클릭/더블탭 → 앱 문제풀이로 이동
+  (function(){
+    let lastEl = null, lastT = 0;
+    document.addEventListener('click', function(e){
+      const el = e.target.closest && e.target.closest('[data-open]');
+      if(!el) return;
+      const now = Date.now();
+      if(el === lastEl && now - lastT < 400){
+        lastEl = null; lastT = 0;
+        const id = el.getAttribute('data-open');
+        if(typeof SETOF !== 'undefined' && SETOF[id]){
+          location.href = 'worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10));
+        }
+      } else { lastEl = el; lastT = now; }
+    });
+  })();
 </script>
 </body>
 </html>
