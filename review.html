@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.73 (2026-12-02): 복습 문제를 풀다가 문제 화면 아래 바에서 ○/✕ 기록 후 다음 복습 문제로 바로 이동(player.html?rv=1). 오늘 복습의 「앱에서 풀기」·번호 칩 링크에 rv=1 추가 -->
 <!-- v2.72 (2026-12-02): 문제 화면(player.html)에 「복습 등록」 칩 추가에 맞춰 버전 표기를 v2.72로 통일 -->
 <!-- v2.71 (2026-12-02): 등록 화면 번호 칩을 더블클릭(두 번 탭)하면 앱 문제풀이로 이동 — 한 번 누르면 기존처럼 선택/해제(두 번 누르면 선택은 원래대로 돌아감) -->
 <!-- v2.70 (2026-12-02): 홈(index_mathc1.html)과 버전 표기를 v2.70으로 통일(이전 번호 v1.0~v1.4는 아래 기록 유지), 화면 맨 아래에 버전 표시 -->
@@ -402,7 +403,7 @@
     return parts.join(' · ');
   }
   function dotsInline(id){ const n = DIFF[id]; return n ? '<span class="dots">' + '<span></span>'.repeat(n) + '</span>' : ''; }
-  function appLink(id){ return SETOF[id] ? '<a class="applink" href="worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10)) + '">앱에서 풀기 ›</a>' : ''; }
+  function appLink(id){ return SETOF[id] ? '<a class="applink" href="worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10)) + '&rv=1">앱에서 풀기 ›</a>' : ''; }
   function dueCard(it){
     const di = dueInfo(it);
     return '<div class="card ' + di.cls + '"><div class="row"><div class="qno" data-open="' + esc(it.id) + '">' + esc(it.id) + dotsInline(it.id) + '</div>' +
@@ -495,7 +496,7 @@
     if(!el) return;
     const id = el.getAttribute('data-open');
     if(typeof SETOF !== 'undefined' && SETOF[id]){
-      location.href = 'worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10));
+      location.href = 'worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10)); + '&rv=1';
     }
   });
   // 등록 화면 번호 칩: 두 번 누르면 앱 문제풀이로 이동(칩은 다시 그려지므로 번호로 비교)
@@ -512,6 +513,6 @@
     });
   })();
 </script>
-<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.72 · 2026-12-02</div>
+<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.73 · 2026-12-02</div>
 </body>
 </html>
