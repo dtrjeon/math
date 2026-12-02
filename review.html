@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.74 (2026-12-02): 코드 정리 — 복습 규칙·저장·날짜·목차·○/✕ 판정을 공용 모듈 js/ssenc-review.js로 옮김(동작은 그대로) -->
 <!-- v2.73 (2026-12-02): 복습 문제를 풀다가 문제 화면 아래 바에서 ○/✕ 기록 후 다음 복습 문제로 바로 이동(player.html?rv=1). 오늘 복습의 「앱에서 풀기」·번호 칩 링크에 rv=1 추가 -->
 <!-- v2.72 (2026-12-02): 문제 화면(player.html)에 「복습 등록」 칩 추가에 맞춰 버전 표기를 v2.72로 통일 -->
 <!-- v2.71 (2026-12-02): 등록 화면 번호 칩을 더블클릭(두 번 탭)하면 앱 문제풀이로 이동 — 한 번 누르면 기존처럼 선택/해제(두 번 누르면 선택은 원래대로 돌아감) -->
@@ -194,18 +195,11 @@
 </nav>
 <div class="toast" id="toast"></div>
 
+<script src="js/ssenc-review.js"></script>
 <script>
-  // ===== 설정: 복습 간격(일) =====
-  const FIRST_DAYS = { ans: 2, sam: 3 };  // 첫 복습: 답지 / 선생님
-  const NEXT_OK_DAYS = 7;                  // 맞았을 때 다음 확인
-  const RETRY_DAYS = 2;                    // 또 틀렸을 때
-  const GRADUATE_STREAK = 2;               // 연속 정답 횟수
-
-  // ===== 저장 (이 기기의 localStorage, 학생별) =====
-  let session = null;
-  try { session = JSON.parse(localStorage.getItem('mathapp_session') || 'null'); } catch(e){}
-  const SID = (session && session.studentId) || 'anon';
-  const KEY = 'ssen_review_' + SID;
+  // 규칙·저장·날짜는 js/ssenc-review.js (공용 모듈)
+  const { FIRST_DAYS, NEXT_OK_DAYS, RETRY_DAYS, GRADUATE_STREAK, ymd, parseYmd, addDays, diffDays, md, todayStr } = SsenReview;
+  const session = SsenReview.session;
   document.getElementById('who').textContent = (session && session.name ? session.name + '님' : '');
 
   // ===== 쎈C 목차 (data/ssenc-index.json) =====
@@ -214,13 +208,10 @@
   const DIFF = {};            // 번호 → 1(중) 2(중상) 3(상·최상)
   const SELECTED = {};        // 번호 → true
   let diffFilter = 0;
-  function diffLv(d){ return d === 'high' || d === 'top' ? 3 : d === 'midhigh' ? 2 : 1; }
   async function loadIndex(){
-    try{
-      const res = await fetch('data/ssenc-index.json', { cache:'no-store' });
-      INDEX = await res.json();
-      (INDEX.sets || []).forEach(u => u.p.forEach(x => { DIFF[x[0]] = diffLv(x[1]); SETOF[x[0]] = u.id; }));
-    }catch(e){ INDEX = null; }
+    const idx = await SsenReview.loadIndex();
+    INDEX = idx ? { sets: idx.sets } : null;
+    if(idx){ Object.assign(DIFF, idx.diff); Object.assign(SETOF, idx.setOf); }
     drawUnits();
   }
   function dotsHtml(id){ const n = DIFF[id]; return n ? '<span class="dt">' + '<span></span>'.repeat(n) + '</span>' : ''; }
@@ -264,17 +255,10 @@
     return { ids: Array.from(set).sort(), bad: typed.bad };
   }
 
-  let ITEMS = [];
-  function load(){ try { ITEMS = JSON.parse(localStorage.getItem(KEY) || '[]') || []; } catch(e){ ITEMS = []; } }
-  function save(){ try { localStorage.setItem(KEY, JSON.stringify(ITEMS)); } catch(e){ toast('저장에 실패했어요'); } }
+  let ITEMS = SsenReview.load();
+  function load(){ ITEMS = SsenReview.load(); }
+  function save(){ if(!SsenReview.save(ITEMS)) toast('저장에 실패했어요'); }
 
-  // ===== 날짜 =====
-  function ymd(d){ return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); }
-  function parseYmd(s){ const p = s.split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
-  function addDays(s, n){ const d = parseYmd(s); d.setDate(d.getDate() + n); return ymd(d); }
-  function diffDays(a, b){ return Math.round((parseYmd(a) - parseYmd(b)) / 86400000); } // a - b
-  function md(s){ const d = parseYmd(s); return (d.getMonth()+1) + '/' + d.getDate(); }
-  function todayStr(){ return ymd(new Date()); }
   function esc(v){ return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
   // ===== 번호 파싱: "123 125, 130-133" → ['0123','0125','0130',...] =====
@@ -332,14 +316,7 @@
     if(!ids.length) return;
     const base = document.getElementById('baseDate').value || todayStr();
     const due = addDays(base, FIRST_DAYS[reason]);
-    ids.forEach(id => {
-      let it = ITEMS.find(x => x.id === id && x.status === 'active');
-      if(it){
-        it.reason = reason; it.registered = base; it.due = due; it.streak = 0;
-      } else {
-        ITEMS.push({ id: id, reason: reason, registered: base, due: due, streak: 0, tries: 0, wrongs: 0, status: 'active', history: [] });
-      }
-    });
+    SsenReview.register(ITEMS, ids, reason, base);
     save();
     document.getElementById('nums').value = '';
     Object.keys(SELECTED).forEach(k => delete SELECTED[k]);
@@ -351,26 +328,11 @@
 
   // ===== 판정 =====
   function judge(id, ok){
-    const it = ITEMS.find(x => x.id === id && x.status === 'active');
-    if(!it) return;
-    const t = todayStr();
-    it.tries = (it.tries || 0) + 1;
-    (it.history = it.history || []).push({ date: t, result: ok ? 'o' : 'x' });
-    if(ok){
-      it.streak = (it.streak || 0) + 1;
-      if(it.streak >= GRADUATE_STREAK){
-        it.status = 'done'; it.doneAt = t; it.due = null;
-        toast(it.id + ' 졸업! 🎉');
-      } else {
-        it.due = addDays(t, NEXT_OK_DAYS);
-        toast('좋아요! ' + md(it.due) + '에 한 번 더');
-      }
-    } else {
-      it.wrongs = (it.wrongs || 0) + 1;
-      it.streak = 0;
-      it.due = addDays(t, RETRY_DAYS);
-      toast('괜찮아요. ' + md(it.due) + '에 다시 풀어요');
-    }
+    const r = SsenReview.judge(ITEMS, id, ok);
+    if(!r) return;
+    if(r.kind === 'grad') toast(id + ' 졸업! 🎉');
+    else if(r.kind === 'next') toast('좋아요! ' + md(r.due) + '에 한 번 더');
+    else toast('괜찮아요. ' + md(r.due) + '에 다시 풀어요');
     save(); renderAll();
   }
   function removeItem(id){
@@ -403,7 +365,7 @@
     return parts.join(' · ');
   }
   function dotsInline(id){ const n = DIFF[id]; return n ? '<span class="dots">' + '<span></span>'.repeat(n) + '</span>' : ''; }
-  function appLink(id){ return SETOF[id] ? '<a class="applink" href="worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10)) + '&rv=1">앱에서 풀기 ›</a>' : ''; }
+  function appLink(id){ return SETOF[id] ? '<a class="applink" href="' + SsenReview.playerUrl(SETOF[id], id, true) + '">앱에서 풀기 ›</a>' : ''; }
   function dueCard(it){
     const di = dueInfo(it);
     return '<div class="card ' + di.cls + '"><div class="row"><div class="qno" data-open="' + esc(it.id) + '">' + esc(it.id) + dotsInline(it.id) + '</div>' +
@@ -496,7 +458,7 @@
     if(!el) return;
     const id = el.getAttribute('data-open');
     if(typeof SETOF !== 'undefined' && SETOF[id]){
-      location.href = 'worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10)); + '&rv=1';
+      location.href = SsenReview.playerUrl(SETOF[id], id, true);
     }
   });
   // 등록 화면 번호 칩: 두 번 누르면 앱 문제풀이로 이동(칩은 다시 그려지므로 번호로 비교)
@@ -508,11 +470,11 @@
       const id = el.getAttribute('data-cp'), now = Date.now();
       if(id === lastId && now - lastT < 400){
         lastId = null; lastT = 0;
-        if(SETOF[id]) location.href = 'worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10));
+        if(SETOF[id]) location.href = SsenReview.playerUrl(SETOF[id], id, false);
       } else { lastId = id; lastT = now; }
     });
   })();
 </script>
-<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.73 · 2026-12-02</div>
+<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.74 · 2026-12-02</div>
 </body>
 </html>

@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.74 (2026-12-02): 쎈C 복습 요약을 공용 모듈 js/ssenc-review.js로 읽도록 정리(화면은 그대로), 버전 표기 통일 -->
 <!-- v2.73 (2026-12-02): 복습 문제를 풀다가 버전 통일: 문제 화면 아래 바에서 ○/✕ 기록 후 다음 복습 문제로 바로 이동(player.html?rv=1). 오늘 복습의 「앱에서 풀기」·번호 칩 링크에 rv=1 추가 -->
 <!-- v2.72 (2026-12-02): 문제 화면(player.html)에 「복습 등록」 칩 추가에 맞춰 버전 표기를 v2.72로 통일 -->
 <!-- v2.71 (2026-12-02): 쎈C 복습(review.html)과 버전 표기를 v2.71로 맞춤 -->
@@ -786,7 +787,7 @@
       <div class="brand-text">
         <div class="brand-title">수학 학습 기록판</div>
         <div class="brand-sub" id="sessionBrandSub">전주영</div>
-        <div class="brand-sub" style="font-size:11px;opacity:.6;margin-top:2px;">v2.73 · 2026-12-02</div>
+        <div class="brand-sub" style="font-size:11px;opacity:.6;margin-top:2px;">v2.74 · 2026-12-02</div>
       </div>
       <button type="button" class="admin-lock" id="adminLock" onclick="goAdminSection()" aria-label="관리자 메뉴" title="관리자"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></button>
       <button class="refresh-btn" id="refreshBtn" onclick="refreshAllData()" title="새로고침">🔄</button>
@@ -997,6 +998,7 @@
   새 문제지는 채팅에서 사진을 올리면 채점 후 이 목록에 추가돼요
 </footer>
 
+<script src="js/ssenc-review.js"></script>
 <script>
   // 로그인한 학생 정보 표시 + 로그아웃 (이 파일은 head 상단 가드에서 이미 세션 존재를 확인함)
   function renderSessionBrand(){
@@ -1652,14 +1654,7 @@
   }
   // 쎈C 복습: review.html이 저장한 이 기기의 복습 목록에서 "오늘 다시 풀 문제"를 센다
   function ssencReviewSummary(){
-    let id = 'anon';
-    try { id = (JSON.parse(localStorage.getItem('mathapp_session') || 'null') || {}).studentId || 'anon'; } catch(e){}
-    let items = [];
-    try { items = JSON.parse(localStorage.getItem('ssen_review_' + id) || '[]') || []; } catch(e){}
-    const d = new Date();
-    const today = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
-    const due = items.filter(x => x && x.status === 'active' && x.due && x.due <= today).sort((a, b) => a.due < b.due ? -1 : a.due > b.due ? 1 : (a.id < b.id ? -1 : 1));
-    return { total: items.filter(x => x && x.status === 'active').length, due: due, late: due.filter(x => x.due < today).length };
+    return window.SsenReview ? SsenReview.summary() : { total:0, due:[], late:0 };
   }
   function renderHomeHero(wrongCount){
     const el = document.getElementById('homeHero');
@@ -1677,7 +1672,7 @@
     } else if(rv.due.length > 0){
       kind = 'ssenc';
       title = '쎈C 복습 ' + rv.due.length + '문제';
-      sub = rv.due.slice(0, 6).map(x => x.id).join(', ') + (rv.due.length > 6 ? ' 외 ' + (rv.due.length - 6) + '개' : '') + (rv.late ? ' · 기한 지난 ' + rv.late + '개' : '');
+      sub = rv.due.slice(0, 6).join(', ') + (rv.due.length > 6 ? ' 외 ' + (rv.due.length - 6) + '개' : '') + (rv.late ? ' · 기한 지난 ' + rv.late + '개' : '');
       btn = '<a class="hero-btn" href="review.html"><span>복습하기</span>' + arrow + '</a>';
     } else if(wrongCount > 0){
       kind = 'wrong';

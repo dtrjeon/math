@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.74 (2026-12-02): 복습 등록 칩·복습 바 코드를 공용 모듈 ../js/ssenc-review.js로 옮김(동작은 그대로) -->
 <!-- v2.73 (2026-12-02): 쎈C 복습에서 들어온 경우(?rv=1) 화면 아래에 복습 바 — ✕ 또 틀림/○ 맞음 기록(review.html과 같은 규칙) 후 다음 복습 문제로 자동 이동, 「건너뛰기」도 가능 -->
 <!-- v2.72 (2026-12-02): 쎈C 공통수학1 문제 번호 옆에 「복습 등록」 칩 추가 — 누르면 답지 확인(2일 뒤)/선생님 설명(3일 뒤) 중 골라 등록, review.html과 같은 저장소(localStorage ssen_review_<학생ID>)에 저장, 다시 누르면 해제. data/ssenc-index.json에 있는 문제지의 번호에서만 보임 -->
 <!-- v2.68 (2026-11-13): 요점노트 화면 하단 버전 표기를 현재 버전으로 맞춤(v2.54에 머물러 있었음). 나머지 파일은 동일 버전 표기만 갱신 -->
@@ -105,6 +106,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../js/ssenc-review.js"></script>
 <style>
   :root{
     --paper:#f6f4ee;
@@ -3619,17 +3621,14 @@
   };
 })();
 
-  // ===== 쎈C 복습 등록 칩 (review.html과 같은 저장소) =====
+  // ===== 쎈C 복습: 등록 칩 + 복습 모드 바 (규칙·저장은 ../js/ssenc-review.js) =====
   (function(){
-    const FIRST = { ans: 2, sam: 3 };
-    let SSET = null;   // { 문제지id: Set(번호문자열) }
-    function sess(){ try{ return JSON.parse(localStorage.getItem('mathapp_session') || 'null') || {}; }catch(e){ return {}; } }
-    function key(){ return 'ssen_review_' + (sess().studentId || 'anon'); }
-    function load(){ try{ const a = JSON.parse(localStorage.getItem(key()) || '[]'); return Array.isArray(a) ? a : []; }catch(e){ return []; } }
-    function save(a){ try{ localStorage.setItem(key(), JSON.stringify(a)); }catch(e){ alert('저장에 실패했어요'); } }
-    function ymd(d){ return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); }
-    function addDays(n){ const d = new Date(); d.setDate(d.getDate() + n); return ymd(d); }
-    function md(t){ const q = t.split('-'); return (+q[1]) + '/' + (+q[2]); }
+    const R = window.SsenReview;
+    if(!R) return;
+    const qs = new URLSearchParams(location.search);
+    let IDX = null;   // loadIndex 결과
+
+    // --- 등록 칩 ---
     function ident(card){
       const num = card.getAttribute('data-num');
       let pr = null;
@@ -3638,108 +3637,78 @@
       const nn = String((pr && pr.sourceNum) || num);
       if(!/^\d+$/.test(nn)) return null;
       const id = nn.padStart(4, '0');
-      return (SSET && SSET[ws] && SSET[ws].has(id)) ? id : null;
+      return (IDX && IDX.nums[ws] && IDX.nums[ws].has(id)) ? id : null;
     }
-    function active(id){ return load().find(x => x.id === id && x.status === 'active'); }
     function paint(card, id){
       const head = card.querySelector('.pcard-head'); if(!head) return;
       let b = head.querySelector('.rvchip');
       if(!b){ b = document.createElement('button'); b.type = 'button'; b.className = 'rvchip'; head.appendChild(b); }
-      const it = active(id);
+      const it = R.load().find(x => x.id === id && x.status === 'active');
       b.classList.toggle('on', !!it);
-      b.textContent = it ? '✓ 복습 ' + md(it.due) : '복습 등록';
+      b.textContent = it ? '✓ 복습 ' + R.md(it.due) : '복습 등록';
       b.onclick = function(){
         const old = card.querySelector('.rvpick');
         if(old){ old.remove(); return; }
-        if(it){ save(load().filter(x => !(x.id === id && x.status === 'active'))); paint(card, id); return; }
+        if(it){ R.save(R.unregister(R.load(), id)); paint(card, id); return; }
         const box = document.createElement('div'); box.className = 'rvpick';
-        box.innerHTML = '<button type="button" data-r="ans">답지 확인<small>2일 뒤 복습</small></button><button type="button" data-r="sam">선생님 설명<small>3일 뒤 복습</small></button><button type="button" class="cancel">취소</button>';
+        box.innerHTML = '<button type="button" data-r="ans">답지 확인<small>' + R.FIRST_DAYS.ans + '일 뒤 복습</small></button><button type="button" data-r="sam">선생님 설명<small>' + R.FIRST_DAYS.sam + '일 뒤 복습</small></button><button type="button" class="cancel">취소</button>';
         head.insertAdjacentElement('afterend', box);
         box.onclick = function(e){
           const t = e.target.closest('button'); if(!t) return;
           const r = t.getAttribute('data-r');
-          if(r){
-            const a = load(), base = ymd(new Date()), due = addDays(FIRST[r]);
-            const ex = a.find(x => x.id === id && x.status === 'active');
-            if(ex){ ex.reason = r; ex.registered = base; ex.due = due; ex.streak = 0; }
-            else a.push({ id: id, reason: r, registered: base, due: due, streak: 0, tries: 0, wrongs: 0, status: 'active', history: [] });
-            save(a);
-          }
+          if(r){ const a = R.load(); R.register(a, [id], r); if(!R.save(a)) alert('저장에 실패했어요'); }
           box.remove(); paint(card, id);
         };
       };
     }
     let busy = false;
     function refresh(){
-      if(!SSET || busy) return; busy = true;
+      if(!IDX || busy) return; busy = true;
       try{ document.querySelectorAll('.pcard[data-num]').forEach(card => {
         const h = card.querySelector('.pcard-head');
         if(!h || h.querySelector('.rvchip')) return;
         const id = ident(card); if(id) paint(card, id);
       }); }finally{ busy = false; }
     }
-    fetch('../data/ssenc-index.json').then(r => r.ok ? r.json() : null).then(j => {
-      if(!j || !j.sets) return;
-      SSET = {};
-      j.sets.forEach(st => { SSET[st.id] = new Set(st.p.map(x => x[0])); });
-      refresh();
-      new MutationObserver(refresh).observe(document.body, { childList: true, subtree: true });
-    }).catch(() => {});
-  })();
 
-  // ===== 쎈C 복습 모드(?rv=1): ○/✕ 기록 후 다음 복습 문제로 =====
-  (function(){
-    const qs = new URLSearchParams(location.search);
-    if(qs.get('rv') !== '1') return;
-    const cur = String(qs.get('start') || '').padStart(4, '0');
-    const GR = 2, NEXT_OK = 7, RETRY = 2;
-    function sess(){ try{ return JSON.parse(localStorage.getItem('mathapp_session') || 'null') || {}; }catch(e){ return {}; } }
-    const KEY = 'ssen_review_' + (sess().studentId || 'anon');
-    function load(){ try{ const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a : []; }catch(e){ return []; } }
-    function ymd(d){ return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); }
-    function addDays(n){ const d = new Date(); d.setDate(d.getDate() + n); return ymd(d); }
-    function dueIds(){ const t = ymd(new Date()); return load().filter(x => x.status === 'active' && x.due && x.due <= t).sort((a, b) => a.due < b.due ? -1 : a.due > b.due ? 1 : (a.id < b.id ? -1 : 1)).map(x => x.id); }
-    const SNAP = dueIds();
-    if(!SNAP.length) return;
-    fetch('../data/ssenc-index.json').then(r => r.ok ? r.json() : null).then(j => {
-      if(!j || !j.sets) return;
-      const SET = {}; j.sets.forEach(st => st.p.forEach(x => { SET[x[0]] = st.id; }));
+    // --- 복습 모드(?rv=1): ○/✕ 기록 후 다음 복습 문제로 ---
+    function rvBar(){
+      if(qs.get('rv') !== '1') return;
+      const cur = String(qs.get('start') || '').padStart(4, '0');
+      const SNAP = R.dueIds();
+      if(!SNAP.length) return;
       const bar = document.createElement('div'); bar.className = 'rvbar';
       document.body.appendChild(bar);
       function nextId(){
-        const fresh = new Set(dueIds());
+        const fresh = new Set(R.dueIds());
         const i = SNAP.indexOf(cur);
-        const rest = i < 0 ? SNAP : SNAP.slice(i + 1);
-        return rest.find(id => fresh.has(id) && id !== cur && SET[id]) || null;
+        return (i < 0 ? SNAP : SNAP.slice(i + 1)).find(id => fresh.has(id) && id !== cur && IDX.setOf[id]) || null;
       }
-      function go(){
-        const n = nextId();
-        location.href = n ? 'player.html?set=' + encodeURIComponent(SET[n]) + '&start=' + encodeURIComponent(parseInt(n, 10)) + '&rv=1' : '../review.html';
-      }
+      function go(){ const n = nextId(); location.href = n ? R.playerUrl(IDX.setOf[n], n, true) : R.reviewUrl; }
       function judge(ok){
-        const a = load(), it = a.find(x => x.id === cur && x.status === 'active');
-        if(it){
-          const t = ymd(new Date());
-          it.tries = (it.tries || 0) + 1; (it.history = it.history || []).push({ date: t, result: ok ? 'o' : 'x' });
-          if(ok){ it.streak = (it.streak || 0) + 1; if(it.streak >= GR){ it.status = 'done'; it.doneAt = t; it.due = null; } else it.due = addDays(NEXT_OK); }
-          else { it.wrongs = (it.wrongs || 0) + 1; it.streak = 0; it.due = addDays(RETRY); }
-          try{ localStorage.setItem(KEY, JSON.stringify(a)); }catch(e){}
-        }
+        const a = R.load();
+        if(R.judge(a, cur, ok)) R.save(a);
         go();
       }
-      const pos = SNAP.indexOf(cur);
-      const left = SNAP.filter(id => id !== cur).length;
-      const canJudge = pos >= 0;
+      const pos = SNAP.indexOf(cur), canJudge = pos >= 0, left = SNAP.filter(id => id !== cur).length;
       bar.innerHTML = '<span>복습 <b>' + cur + '</b>' + (canJudge ? ' · ' + (pos + 1) + '/' + SNAP.length : '') + '</span>' +
         (canJudge ? '<button type="button" class="ng">✕ 또 틀림</button><button type="button" class="ok">○ 맞음</button>' : '') +
-        '<button type="button" class="gh" data-skip>' + (left ? '건너뛰기 ›' : '목록으로') + '</button>';
+        '<button type="button" class="gh">' + (left ? '건너뛰기 ›' : '목록으로') + '</button>';
       bar.onclick = function(e){
         const b = e.target.closest('button'); if(!b) return;
         if(b.classList.contains('ok')) judge(true);
         else if(b.classList.contains('ng')) judge(false);
         else go();
       };
-    }).catch(() => {});
+    }
+
+    R.loadIndex().then(idx => {
+      if(!idx) return;
+      IDX = idx;
+      refresh();
+      new MutationObserver(refresh).observe(document.body, { childList: true, subtree: true });
+      rvBar();
+    });
   })();
 </script>
 </body>
