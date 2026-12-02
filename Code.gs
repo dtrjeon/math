@@ -16,6 +16,7 @@
  *       Results  : date | studentName | worksheetId | score | timeTaken | wrongNums | startNum | imageLinks
  *       Attempts : date | studentName | worksheetId | problemId | correct | reason
  *       Users    : studentId | name | school | grade | phone | passwordHash | createdAt | role
+ *       Reviews  : 쎈C 복습 기록(학생별·문제번호별 한 줄, js/ssenc-review.js가 동기화) — 첫 요청 때 자동 생성
  *  2) 프로젝트 설정 → 스크립트 속성
  *       GITHUB_TOKEN      (필수) contents 쓰기 권한이 있는 토큰
  *       GITHUB_REPO       (필수) 예: dtrjeon/math
@@ -33,12 +34,14 @@
 const CODE_RESULTS_SHEET = 'Results';
 const CODE_ATTEMPTS_SHEET = 'Attempts';
 const CODE_USERS_SHEET = 'Users';
+const CODE_REVIEWS_SHEET = 'Reviews';
 const CODE_DEFAULT_MODEL = 'claude-opus-5-5';
 const CODE_MASTER_STREAK = 3;   // 연속 3회 정답이면 오답노트에서 빠진다(index_mathc1.html과 같은 기준)
 const CODE_SHEET_HEADERS = {
   Results: ['date', 'studentName', 'worksheetId', 'score', 'timeTaken', 'wrongNums', 'startNum', 'imageLinks'],
   Attempts: ['date', 'studentName', 'worksheetId', 'problemId', 'correct', 'reason'],
-  Users: ['studentId', 'name', 'school', 'grade', 'phone', 'passwordHash', 'createdAt', 'role']
+  Users: ['studentId', 'name', 'school', 'grade', 'phone', 'passwordHash', 'createdAt', 'role'],
+  Reviews: ['studentId', 'studentName', 'id', 'reason', 'registered', 'due', 'streak', 'tries', 'wrongs', 'status', 'doneAt', 'history', 'updatedAt']
 };
 
 
@@ -80,6 +83,9 @@ function codeRoute_(action, payload) {
     case 'logAttempt':       return codeLogAttempts_(payload.studentName, payload.worksheetId, [payload]);
     case 'logAttempts':      return codeLogAttempts_(payload.studentName, payload.worksheetId, payload.attempts || []);
     case 'updateReason':     return codeUpdateReason_(payload);
+    // 쎈C 복습 동기화 (Code.gs)
+    case 'reviewSync':       return codeReviewSync_(payload);
+    case 'reviewList':       return codeAdminOnly_(payload) || codeReviewList_(payload);
     // AI (Code.gs)
     case 'ocrAnswer':        return codeOcrAnswer_(payload);
     case 'visionExtract':    return codeVisionExtract_(payload);
@@ -147,6 +153,116 @@ function codeRows_(name) {
 
 function codeIso_(v) {
   return v instanceof Date ? v.toISOString() : String(v || '');
+}
+
+
+// ── 쎈C 복습 동기화 ─────────────────────────────────────────
+
+/**
+ * reviewSync — js/ssenc-review.js가 보낸다.
+ * payload: { studentId, studentName, items:[{id,reason,registered,due,streak,tries,wrongs,status,doneAt,history,updatedAt}], deleted:[{id,at}] }
+ * 학생·문제번호별 한 줄. 같은 번호는 updatedAt이 더 최근인 쪽이 이긴다. 합친 결과 전체를 돌려준다.
+ */
+function codeReviewSync_(p) {
+  const sid = String(p.studentId || '').trim();
+  if (!sid || sid === 'anon') return { status: 'error', message: '학생 ID가 없어요' };
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const sheet = codeSheet_(CODE_REVIEWS_SHEET);
+    const cols = CODE_SHEET_HEADERS.Reviews.length;
+    const values = sheet.getDataRange().getValues();
+    const mine = {};                       // 번호 → { row(시트 행 번호), item }
+    for (let i = 1; i < values.length; i++) {
+      if (String(values[i][0]) === sid) { const it0 = codeReviewFromRow_(values[i]); mine[it0.id] = { row: i + 1, item: it0 }; }
+    }
+    const writes = [];                     // [행 번호, 줄]
+    const appends = [];
+    (Array.isArray(p.items) ? p.items : []).forEach(raw => {
+      const it = codeReviewClean_(raw);
+      if (!it) return;
+      const cur = mine[it.id];
+      if (!cur) {
+        appends.push(it);
+        mine[it.id] = { row: 0, item: it };
+      } else if (it.updatedAt >= cur.item.updatedAt) {
+        writes.push([cur.row, codeReviewToRow_(sid, p.studentName, it)]);
+        cur.item = it;
+      }
+    });
+    // 지운 번호는 행을 없애지 않고 status를 removed로 남긴다(다른 기기의 옛 기록이 되살아나지 않게)
+    (Array.isArray(p.deleted) ? p.deleted : []).forEach(d => {
+      const id = String(d && d.id || '');
+      const cur = mine[id];
+      if (cur && cur.row > 0 && cur.item.status !== 'removed' && Number(d.at) >= cur.item.updatedAt) {
+        cur.item.status = 'removed'; cur.item.updatedAt = Number(d.at);
+        writes.push([cur.row, codeReviewToRow_(sid, p.studentName, cur.item)]);
+      }
+    });
+    writes.forEach(w => { sheet.getRange(w[0], 1, 1, cols).setValues([w[1]]); });
+    if (appends.length) {
+      sheet.getRange(sheet.getLastRow() + 1, 1, appends.length, cols).setValues(appends.map(it => codeReviewToRow_(sid, p.studentName, it)));
+    }
+    const items = Object.keys(mine).map(k => mine[k].item).filter(it => it.status !== 'removed');
+    return { status: 'ok', items: items };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/** reviewList — 관리자 전용. payload: { requesterId, studentId? } (studentId를 생략하면 전체) */
+function codeReviewList_(p) {
+  const want = String(p.studentId || '').trim();
+  const out = [];
+  codeRows_(CODE_REVIEWS_SHEET).forEach(r => {
+    if (want && String(r[0]) !== want) return;
+    const it = codeReviewFromRow_(r);
+    it.studentId = String(r[0]); it.studentName = String(r[1]);
+    if (it.status !== 'removed') out.push(it);
+  });
+  return { status: 'ok', items: out };
+}
+
+function codeReviewClean_(raw) {
+  if (!raw) return null;
+  const id = String(raw.id || '');
+  if (!/^\d{4}$/.test(id)) return null;
+  const status = raw.status === 'done' ? 'done' : 'active';
+  const ymd = v => (/^\d{4}-\d{2}-\d{2}$/.test(String(v || '')) ? String(v) : '');
+  return {
+    id: id,
+    reason: raw.reason === 'sam' ? 'sam' : 'ans',
+    registered: ymd(raw.registered),
+    due: status === 'active' ? ymd(raw.due) : '',
+    streak: Math.max(0, parseInt(raw.streak, 10) || 0),
+    tries: Math.max(0, parseInt(raw.tries, 10) || 0),
+    wrongs: Math.max(0, parseInt(raw.wrongs, 10) || 0),
+    status: status,
+    doneAt: ymd(raw.doneAt),
+    history: (Array.isArray(raw.history) ? raw.history : []).slice(-60).map(h => ({ date: ymd(h && h.date), result: h && h.result === 'o' ? 'o' : 'x' })),
+    updatedAt: Number(raw.updatedAt) || 1
+  };
+}
+
+function codeReviewToRow_(sid, name, it) {
+  const q = v => (v ? "'" + v : '');   // 앞의 '는 시트가 번호·날짜를 숫자/날짜로 바꾸지 않게 한다
+  return [String(sid), String(name || ''), "'" + it.id, it.reason, q(it.registered), q(it.due), it.streak, it.tries, it.wrongs, it.status, q(it.doneAt), JSON.stringify(it.history), it.updatedAt];
+}
+
+function codeReviewFromRow_(r) {
+  const s = v => (v instanceof Date ? Utilities.formatDate(v, 'Asia/Seoul', 'yyyy-MM-dd') : String(v || '').replace(/^'/, ''));
+  let history = [];
+  try { history = JSON.parse(String(r[11] || '[]')) || []; } catch (e) {}
+  const it = {
+    id: String(r[2]).replace(/^'/, '').padStart(4, '0'),
+    reason: String(r[3]) === 'sam' ? 'sam' : 'ans',
+    registered: s(r[4]), due: s(r[5]) || null,
+    streak: Number(r[6]) || 0, tries: Number(r[7]) || 0, wrongs: Number(r[8]) || 0,
+    status: String(r[9]) === 'done' ? 'done' : (String(r[9]) === 'removed' ? 'removed' : 'active'),
+    history: history, updatedAt: Number(r[12]) || 1
+  };
+  if (r[10]) it.doneAt = s(r[10]);
+  return it;
 }
 
 

@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.75 (2026-12-02): 복습 등록·기록을 서버와 동기화(공용 모듈) — 서버에서 받은 결과로 칩 표시를 다시 그림 -->
 <!-- v2.74 (2026-12-02): 복습 등록 칩·복습 바 코드를 공용 모듈 ../js/ssenc-review.js로 옮김(동작은 그대로) -->
 <!-- v2.73 (2026-12-02): 쎈C 복습에서 들어온 경우(?rv=1) 화면 아래에 복습 바 — ✕ 또 틀림/○ 맞음 기록(review.html과 같은 규칙) 후 다음 복습 문제로 자동 이동, 「건너뛰기」도 가능 -->
 <!-- v2.72 (2026-12-02): 쎈C 공통수학1 문제 번호 옆에 「복습 등록」 칩 추가 — 누르면 답지 확인(2일 뒤)/선생님 설명(3일 뒤) 중 골라 등록, review.html과 같은 저장소(localStorage ssen_review_<학생ID>)에 저장, 다시 누르면 해제. data/ssenc-index.json에 있는 문제지의 번호에서만 보임 -->
@@ -3709,6 +3710,7 @@
       new MutationObserver(refresh).observe(document.body, { childList: true, subtree: true });
       rvBar();
     });
+    window.addEventListener('ssenc-review-synced', function(){ document.querySelectorAll('.rvchip').forEach(b => b.remove()); document.querySelectorAll('.rvpick').forEach(b => b.remove()); refresh(); });
   })();
 </script>
 </body>

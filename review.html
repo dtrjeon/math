@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.75 (2026-12-02): 복습 기록을 서버(GAS, 시트 Reviews 탭)와 동기화 — 기기에 먼저 저장하고 뒤에서 합침. 다른 기기에서 등록·기록한 복습도 보임 -->
 <!-- v2.74 (2026-12-02): 코드 정리 — 복습 규칙·저장·날짜·목차·○/✕ 판정을 공용 모듈 js/ssenc-review.js로 옮김(동작은 그대로) -->
 <!-- v2.73 (2026-12-02): 복습 문제를 풀다가 문제 화면 아래 바에서 ○/✕ 기록 후 다음 복습 문제로 바로 이동(player.html?rv=1). 오늘 복습의 「앱에서 풀기」·번호 칩 링크에 rv=1 추가 -->
 <!-- v2.72 (2026-12-02): 문제 화면(player.html)에 「복습 등록」 칩 추가에 맞춰 버전 표기를 v2.72로 통일 -->
@@ -337,13 +338,11 @@
   }
   function removeItem(id){
     if(!confirm(id + ' 문제를 목록에서 지울까요?')) return;
-    ITEMS = ITEMS.filter(x => x.id !== id);
+    ITEMS = SsenReview.unregister(ITEMS, id);
     save(); renderAll();
   }
   function restore(id){
-    const it = ITEMS.find(x => x.id === id);
-    if(!it) return;
-    it.status = 'active'; it.streak = 0; it.due = addDays(todayStr(), RETRY_DAYS); delete it.doneAt;
+    if(!SsenReview.restore(ITEMS, id)) return;
     save(); renderAll(); toast(id + ' 다시 복습 목록으로');
   }
 
@@ -474,7 +473,9 @@
       } else { lastId = id; lastT = now; }
     });
   })();
+  // 서버와 합친 결과가 오면 다시 그린다
+  window.addEventListener('ssenc-review-synced', function(){ load(); renderAll(); });
 </script>
-<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.74 · 2026-12-02</div>
+<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.75 · 2026-12-02</div>
 </body>
 </html>
