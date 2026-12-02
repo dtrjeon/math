@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.71 (2026-12-02): 등록 화면 번호 칩을 더블클릭(두 번 탭)하면 앱 문제풀이로 이동 — 한 번 누르면 기존처럼 선택/해제(두 번 누르면 선택은 원래대로 돌아감) -->
 <!-- v2.70 (2026-12-02): 홈(index_mathc1.html)과 버전 표기를 v2.70으로 통일(이전 번호 v1.0~v1.4는 아래 기록 유지), 화면 맨 아래에 버전 표시 -->
 <!-- v1.4 (2026-12-02): 번호 칩은 한 번 누르면 바로 앱 문제풀이로 이동(더블클릭 → 한 번 클릭으로 변경) -->
 <!-- v1.3 (2026-12-02): 카드의 문제번호 칩(오늘/전체/이번 주 카드·맨 위 번호 칩)을 더블클릭(터치는 두 번 탭)하면 앱 문제풀이(player.html)로 이동 -->
@@ -239,7 +240,7 @@
         let c = SELECTED[id] ? 's' : (st === 'active' ? 'w' : st === 'done' ? 'd' : '');
         if(diffFilter && DIFF[id] !== diffFilter) c += ' dim';
         const mark = SELECTED[id] ? '' : st === 'active' ? '<i>△</i>' : st === 'done' ? '<i>○</i>' : '';
-        return '<button type="button" class="cp ' + c + '" onclick="pickNum(\'' + id + '\')">' + dotsHtml(id) + id + mark + '</button>';
+        return '<button type="button" class="cp ' + c + '" data-cp="' + id + '" onclick="pickNum(\'' + id + '\')">' + dotsHtml(id) + id + mark + '</button>';
       }).join('');
       const isOpen = openIds[u.id] || (first && i === 0);
       return '<details class="uc" data-id="' + esc(u.id) + '"' + (isOpen ? ' open' : '') + '><summary><span>' + esc(u.unit.replace(/^.* - /, '')) + '</span><small>' + esc(u.page) + '<br>복습 ' + w + ' · 졸업 ' + dn + '</small></summary><div class="cg">' + chips + '</div></details>';
@@ -496,7 +497,20 @@
       location.href = 'worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10));
     }
   });
+  // 등록 화면 번호 칩: 두 번 누르면 앱 문제풀이로 이동(칩은 다시 그려지므로 번호로 비교)
+  (function(){
+    let lastId = null, lastT = 0;
+    document.addEventListener('click', function(e){
+      const el = e.target.closest && e.target.closest('[data-cp]');
+      if(!el) return;
+      const id = el.getAttribute('data-cp'), now = Date.now();
+      if(id === lastId && now - lastT < 400){
+        lastId = null; lastT = 0;
+        if(SETOF[id]) location.href = 'worksheets/player.html?set=' + encodeURIComponent(SETOF[id]) + '&start=' + encodeURIComponent(parseInt(id, 10));
+      } else { lastId = id; lastT = now; }
+    });
+  })();
 </script>
-<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.70 · 2026-12-02</div>
+<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.71 · 2026-12-02</div>
 </body>
 </html>
