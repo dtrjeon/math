@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.76 (2026-12-03): 행렬 문제(1300~1316)에 유형 태그(Zone 1~4·이차식 융합·기본 계산)를 붙이고, 오늘/다가오는/전체 목록을 유형별로 거르는 칩 추가. 태그 데이터는 data/ssenc-zones.json -->
 <!-- v2.75 (2026-12-02): 복습 기록을 서버(GAS, 시트 Reviews 탭)와 동기화 — 기기에 먼저 저장하고 뒤에서 합침. 다른 기기에서 등록·기록한 복습도 보임 -->
 <!-- v2.74 (2026-12-02): 코드 정리 — 복습 규칙·저장·날짜·목차·○/✕ 판정을 공용 모듈 js/ssenc-review.js로 옮김(동작은 그대로) -->
 <!-- v2.73 (2026-12-02): 복습 문제를 풀다가 문제 화면 아래 바에서 ○/✕ 기록 후 다음 복습 문제로 바로 이동(player.html?rv=1). 오늘 복습의 「앱에서 풀기」·번호 칩 링크에 rv=1 추가 -->
@@ -67,6 +68,10 @@
   .chip.sam{ background:#ece7fa; color:#5a43a8; }
   .chip.red{ background:var(--red); color:#fff; }
   .chip.amber{ background:var(--amber-soft); color:#8a5a06; }
+  .ztag{ display:inline-block; font-size:11.5px; font-weight:700; padding:2px 9px; border-radius:999px; white-space:nowrap; }
+  .zfilter{ display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 4px; }
+  .zfilter button{ font:inherit; font-size:12.5px; font-weight:700; padding:5px 11px; border-radius:999px; border:1.5px solid var(--rule); background:#fff; color:#6b6657; cursor:pointer; }
+  .zfilter button.on{ border-color:var(--deep); color:var(--deep); box-shadow:inset 0 0 0 1px var(--deep); }
   .chip.gray{ background:#ece9de; color:#6b6558; }
   .dline{ font-size:12.5px; color:var(--num); margin-top:5px; }
   .applink{ display:inline-block; margin-top:10px; font-size:13px; font-weight:700; color:var(--accent); text-decoration:none; min-height:32px; line-height:32px; }
@@ -132,6 +137,7 @@
   <!-- 오늘 -->
   <section class="pane active" id="pane-today">
     <div id="hero"></div>
+    <div class="zfilter" data-zf></div>
     <div id="todayList"></div>
     <div class="label" id="soonLabel" style="display:none;">다가오는 복습</div>
     <div id="soonList"></div>
@@ -178,6 +184,7 @@
       <button data-f="done" onclick="setFilter('done')">졸업</button>
       <button data-f="all" onclick="setFilter('all')">전체</button>
     </div>
+    <div class="zfilter" data-zf></div>
     <div id="allList"></div>
     <div class="card guide" style="margin-top:16px;">
       <b>복습 규칙</b><br>
@@ -354,8 +361,26 @@
     return { cls:'', chip:'<span class="chip gray">' + d + '일 후</span>', text:'복습일 ' + md(it.due) };
   }
   function reasonChip(it){
-    return it.reason === 'sam' ? '<span class="chip sam">선생님 설명</span>' : '<span class="chip">답지 확인</span>';
+    return (it.reason === 'sam' ? '<span class="chip sam">선생님 설명</span>' : '<span class="chip">답지 확인</span>') + zoneChips(it.id);
   }
+  // ===== 유형 태그(행렬) =====
+  let ZONES = null, zf = 'all';
+  function zoneChips(id){ return ZONES ? ZONES.of(id).map(k => SsenReview.zoneTag(ZONES, k)).join('') : ''; }
+  function zoneOk(it){ return zf === 'all' || !ZONES || ZONES.of(it.id).indexOf(zf) > -1; }
+  function drawZF(){
+    const boxes = document.querySelectorAll('[data-zf]');
+    const act = ZONES ? ITEMS.filter(x => x.status === 'active' && ZONES.of(x.id).length) : [];
+    if(!act.length){ boxes.forEach(b => { b.innerHTML = ''; }); zf = 'all'; return; }
+    const cnt = {}; act.forEach(x => ZONES.of(x.id).forEach(k => { cnt[k] = (cnt[k] || 0) + 1; }));
+    if(zf !== 'all' && !cnt[zf]) zf = 'all';
+    const html = '<button data-z="all" class="' + (zf === 'all' ? 'on' : '') + '">모든 유형</button>' +
+      ZONES.keys.filter(k => cnt[k]).map(k => '<button data-z="' + k + '" class="' + (zf === k ? 'on' : '') + '">' + esc(ZONES.meta[k].name) + ' ' + cnt[k] + '</button>').join('');
+    boxes.forEach(b => { b.innerHTML = html; });
+  }
+  document.addEventListener('click', function(e){
+    const b = e.target.closest('.zfilter button'); if(!b) return;
+    zf = b.getAttribute('data-z'); renderAll();
+  });
   function progressText(it){
     const parts = [];
     if(it.registered) parts.push(md(it.registered) + ' 등록');
@@ -386,7 +411,7 @@
     renderAllList();
   }
   function renderAllList(){
-    let list = ITEMS.slice();
+    let list = ITEMS.slice().filter(zoneOk);
     if(filter !== 'all') list = list.filter(x => x.status === filter);
     list.sort((a, b) => (a.status === b.status ? 0 : (a.status === 'active' ? -1 : 1)) || ((a.due || '9999') < (b.due || '9999') ? -1 : 1) || (a.id < b.id ? -1 : 1));
     const el = document.getElementById('allList');
@@ -409,6 +434,7 @@
     drawUnits();
     const t = todayStr();
     const active = ITEMS.filter(x => x.status === 'active');
+    drawZF();
     const due = active.filter(x => x.due <= t).sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : (a.id < b.id ? -1 : 1)));
     const soon = active.filter(x => x.due > t).sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : (a.id < b.id ? -1 : 1)));
     const late = due.filter(x => x.due < t).length;
@@ -426,11 +452,12 @@
       hero.innerHTML = '<div class="hero empty"><div class="eyebrow">복습 목록이 비어 있어요</div><div class="big">학원에서 풀고 온 문제를 등록해 보세요</div>' +
         '<div class="sub">답지를 보고 이해했거나 선생님이 알려 주신 문제 번호를 아래 [등록]에서 입력하면 복습 날짜를 알려 줘요.</div></div>';
     }
-    document.getElementById('todayList').innerHTML = due.map(dueCard).join('');
+    document.getElementById('todayList').innerHTML = due.filter(zoneOk).map(dueCard).join('');
 
-    document.getElementById('soonLabel').style.display = soon.length ? 'block' : 'none';
-    document.getElementById('soonList').innerHTML = soon.slice(0, 20).map(soonCard).join('') +
-      (soon.length > 20 ? '<div class="hint" style="text-align:center;">외 ' + (soon.length - 20) + '문제는 [전체]에서 볼 수 있어요</div>' : '');
+    const soonV = soon.filter(zoneOk);
+    document.getElementById('soonLabel').style.display = soonV.length ? 'block' : 'none';
+    document.getElementById('soonList').innerHTML = soonV.slice(0, 20).map(soonCard).join('') +
+      (soonV.length > 20 ? '<div class="hint" style="text-align:center;">외 ' + (soonV.length - 20) + '문제는 [전체]에서 볼 수 있어요</div>' : '');
 
     const b = document.getElementById('todayBadge');
     b.textContent = due.length; b.style.display = due.length ? 'flex' : 'none';
@@ -450,6 +477,7 @@
   renderAll();
   updatePreview();
   loadIndex().then(renderAll);
+  SsenReview.loadZones().then(z => { if(z){ ZONES = z; renderAll(); } });
 
   // 번호 칩을 누르면 앱 문제풀이로 이동
   document.addEventListener('click', function(e){
@@ -476,6 +504,6 @@
   // 서버와 합친 결과가 오면 다시 그린다
   window.addEventListener('ssenc-review-synced', function(){ load(); renderAll(); });
 </script>
-<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.75 · 2026-12-02</div>
+<div style="text-align:center;font-size:11px;opacity:.5;margin:18px 0 28px;">쎈C 복습 · v2.76 · 2026-12-03</div>
 </body>
 </html>

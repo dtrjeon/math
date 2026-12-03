@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.76 (2026-12-03): 쎈C 행렬 문제(1300~1316) 번호 옆에 유형 태그(Zone 1~4·이차식 융합·기본 계산)와 「전술 힌트」 버튼 추가 — 눌러야 열리고 정답·풀이는 보여 주지 않음. 데이터는 data/ssenc-zones.json -->
 <!-- v2.75 (2026-12-02): 복습 등록·기록을 서버와 동기화(공용 모듈) — 서버에서 받은 결과로 칩 표시를 다시 그림 -->
 <!-- v2.74 (2026-12-02): 복습 등록 칩·복습 바 코드를 공용 모듈 ../js/ssenc-review.js로 옮김(동작은 그대로) -->
 <!-- v2.73 (2026-12-02): 쎈C 복습에서 들어온 경우(?rv=1) 화면 아래에 복습 바 — ✕ 또 틀림/○ 맞음 기록(review.html과 같은 규칙) 후 다음 복습 문제로 자동 이동, 「건너뛰기」도 가능 -->
@@ -375,6 +376,10 @@
 
   .rvchip{ margin-left:auto; display:inline-flex; align-items:center; gap:5px; font:inherit; font-size:13px; font-weight:700; padding:5px 12px; border-radius:999px; border:1px solid #cfc9b8; background:transparent; color:#6b6558; cursor:pointer; }
   .rvchip.on{ background:#fdeccb; border-color:#d9962a; color:#8a5a06; }
+  .ztag{ display:inline-block; font-size:11.5px; font-weight:700; padding:2px 9px; border-radius:999px; white-space:nowrap; margin-left:6px; }
+  .zhintbtn{ font:inherit; font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:999px; border:1px dashed #b9b29d; background:transparent; color:#6b6558; cursor:pointer; margin:6px 0 0; }
+  .zhintbox{ margin:8px 0 2px; padding:10px 12px; border-radius:10px; background:#f3f0e6; border:1px solid #e0dac8; font-size:14px; line-height:1.65; color:#2a2e38; }
+  .zhintbox b{ font-size:12px; color:#6b6558; display:block; margin-bottom:2px; }
   .rvpick{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0 2px; }
   .rvpick button{ font:inherit; font-size:13px; padding:6px 12px; border-radius:8px; border:1px solid #cfc9b8; background:#fff; color:#1f2430; cursor:pointer; text-align:left; }
   .rvpick button small{ display:block; font-size:11px; color:#6b6558; }
@@ -3628,6 +3633,7 @@
     if(!R) return;
     const qs = new URLSearchParams(location.search);
     let IDX = null;   // loadIndex 결과
+    let ZN = null;    // loadZones 결과(행렬 유형 태그)
 
     // --- 등록 칩 ---
     function ident(card){
@@ -3662,13 +3668,37 @@
         };
       };
     }
+    // --- 유형 태그 + 전술 힌트(행렬) ---
+    function zpaint(card, id){
+      const head = card.querySelector('.pcard-head');
+      if(!head || !ZN || card.querySelector('.zhintbtn')) return;
+      const zs = ZN.of(id); if(!zs.length) return;
+      const chip = head.querySelector('.rvchip');
+      const tags = document.createElement('span');
+      tags.className = 'ztags';
+      tags.innerHTML = zs.map(k => R.zoneTag(ZN, k)).join('');
+      if(chip) head.insertBefore(tags, chip); else head.appendChild(tags);
+      const hint = ZN.hint(id); if(!hint) return;
+      const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'zhintbtn'; btn.textContent = '전술 힌트 보기';
+      head.insertAdjacentElement('afterend', btn);
+      btn.onclick = function(){
+        const old = card.querySelector('.zhintbox');
+        if(old){ old.remove(); btn.textContent = '전술 힌트 보기'; return; }
+        const box = document.createElement('div'); box.className = 'zhintbox';
+        const b = document.createElement('b'); b.textContent = '전술 힌트';
+        box.appendChild(b); box.appendChild(document.createTextNode(hint));
+        btn.insertAdjacentElement('afterend', box); btn.textContent = '전술 힌트 닫기';
+      };
+    }
     let busy = false;
     function refresh(){
       if(!IDX || busy) return; busy = true;
       try{ document.querySelectorAll('.pcard[data-num]').forEach(card => {
         const h = card.querySelector('.pcard-head');
-        if(!h || h.querySelector('.rvchip')) return;
-        const id = ident(card); if(id) paint(card, id);
+        if(!h) return;
+        const id = ident(card); if(!id) return;
+        if(!h.querySelector('.rvchip')) paint(card, id);
+        zpaint(card, id);
       }); }finally{ busy = false; }
     }
 
@@ -3706,6 +3736,7 @@
     R.loadIndex().then(idx => {
       if(!idx) return;
       IDX = idx;
+      R.loadZones().then(z => { ZN = z; refresh(); });
       refresh();
       new MutationObserver(refresh).observe(document.body, { childList: true, subtree: true });
       rvBar();

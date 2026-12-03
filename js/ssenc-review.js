@@ -1,4 +1,5 @@
-/* v1.1 (2026-12-02): 서버(GAS, 시트 Reviews 탭) 동기화 추가 — 이 기기에 먼저 저장하고 뒤에서 서버와 합친다(같은 문제는 최근 수정이 이김). 서버가 안 되면 기기 저장만으로 계속 동작.
+/* v1.2 (2026-12-03): 행렬 유형 태그 loadZones() 추가 — data/ssenc-zones.json(번호별 Zone·전술 힌트)
+   v1.1 (2026-12-02): 서버(GAS, 시트 Reviews 탭) 동기화 추가 — 이 기기에 먼저 저장하고 뒤에서 서버와 합친다(같은 문제는 최근 수정이 이김). 서버가 안 되면 기기 저장만으로 계속 동작.
    v1.0 (2026-12-02): 쎈C 복습 공용 모듈 — review.html·worksheets/player.html·index_mathc1.html이 같이 쓴다.
    복습 간격 규칙, 저장(localStorage ssen_review_<학생ID>), 날짜, 목차(data/ssenc-index.json), ○/✕ 판정, 문제 화면 주소를 한곳에 둔다. */
 (function(){
@@ -152,6 +153,21 @@
       j.sets.forEach(u => { out.nums[u.id] = new Set(u.p.map(x => x[0])); u.p.forEach(x => { out.diff[x[0]] = S.diffLv(x[1]); out.setOf[x[0]] = u.id; }); });
       return out;
     }).catch(() => null);
+  };
+
+  // ===== 유형 태그 (data/ssenc-zones.json, 지금은 행렬 1300~1316만) =====
+  let zonesP = null;
+  S.loadZones = function(){
+    if(zonesP) return zonesP;
+    zonesP = fetch(ROOT + 'data/ssenc-zones.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => {
+      if(!j || !j.zones || !j.p) return null;
+      return { meta: j.zones, p: j.p, keys: Object.keys(j.zones), of: id => (j.p[id] && j.p[id].z) || [], hint: id => (j.p[id] && j.p[id].hint) || '' };
+    }).catch(() => null);
+    return zonesP;
+  };
+  S.zoneTag = function(Z, k){
+    const m = Z.meta[k]; if(!m) return '';
+    return '<span class="ztag" style="background:' + m.bg + ';color:' + m.fg + ';">' + m.full.replace(/&/g,'&amp;').replace(/</g,'&lt;') + '</span>';
   };
 
   // ===== 주소 =====
