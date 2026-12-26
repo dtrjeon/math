@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- v2.77 (2026-12-26): 문항에 section 값(B유형 Master·실전 Training)이 있으면 번호 옆에 구분 칩 표시 -->
 <!-- v2.76 (2026-12-03): 쎈C 행렬 문제(1300~1316) 번호 옆에 유형 태그(Zone 1~4·이차식 융합·기본 계산)와 「전술 힌트」 버튼 추가 — 눌러야 열리고 정답·풀이는 보여 주지 않음. 데이터는 data/ssenc-zones.json -->
 <!-- v2.75 (2026-12-02): 복습 등록·기록을 서버와 동기화(공용 모듈) — 서버에서 받은 결과로 칩 표시를 다시 그림 -->
 <!-- v2.74 (2026-12-02): 복습 등록 칩·복습 바 코드를 공용 모듈 ../js/ssenc-review.js로 옮김(동작은 그대로) -->
@@ -374,6 +375,7 @@
     color:var(--num);
   }
 
+  .sec-chip{ font-size:12px; font-weight:700; padding:2px 9px; border-radius:999px; border:1px solid #cfc9b8; color:#6b6558; white-space:nowrap; }
   .rvchip{ margin-left:auto; display:inline-flex; align-items:center; gap:5px; font:inherit; font-size:13px; font-weight:700; padding:5px 12px; border-radius:999px; border:1px solid #cfc9b8; background:transparent; color:#6b6558; cursor:pointer; }
   .rvchip.on{ background:#fdeccb; border-color:#d9962a; color:#8a5a06; }
   .ztag{ display:inline-block; font-size:11.5px; font-weight:700; padding:2px 9px; border-radius:999px; white-space:nowrap; margin-left:6px; }
@@ -3175,6 +3177,7 @@
       <div class="pcard-head">
         <span class="pnum">${n}</span>
         <span class="diff-badge ${diffCls}">${diffLabel}</span>
+        ${p.section ? `<span class="sec-chip">${escapeHtml(p.section)}</span>` : ''}
       </div>
       <div class="pquestion">${escapeHtml(p.question)}</div>
       ${Array.isArray(p.images) && p.images.length ? `<div class="pimg-wrap">${p.images.map(src => `<img src="${escapeAttr(src)}" alt="문제 ${n} 첨부 이미지">`).join('')}</div>` : ''}
