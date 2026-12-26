@@ -805,6 +805,17 @@
       "group": "tb",
       "grade": "m1",
       "source": "쎈C 공통수학1"
+    },
+    {
+      "id": "m1_2612_s2_tb_senmath_q0553-0960",
+      "file": "m1_2612_s2_tb_senmath_q0553-0960.json",
+      "category": "tb",
+      "title": "집합과 명제 0553~0960",
+      "unit": "II. 집합과 명제",
+      "count": 280,
+      "group": "II. 집합과 명제",
+      "grade": "m1",
+      "source": "쎈 라이트 공통수학2"
     }
   ],
   "categories": {
