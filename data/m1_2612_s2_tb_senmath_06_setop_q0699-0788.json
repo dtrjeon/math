@@ -1,0 +1,1921 @@
+{
+  "id": "m1_2612_s2_tb_senmath_06_setop_q0699-0788",
+  "title": "집합의 연산 0699~0788",
+  "unit": "II. 집합과 명제 - 06 집합의 연산",
+  "category": "textbook",
+  "examType": "workbook",
+  "source": "쎈 라이트 공통수학2 B·실전 p.99~111",
+  "group": "쎈 라이트 공통수학2",
+  "grade": "m1",
+  "semester": "s2",
+  "problems": [
+    {
+      "id": "0699",
+      "num": 699,
+      "number": "0699",
+      "diff": "mid",
+      "type": "mc",
+      "question": "세 집합\n\\(A=\\{1,\\,2,\\,4,\\,6\\},\\ B=\\{x\\mid x\\text{는 }3\\le x\\le5\\text{인 정수}\\}\\), \\(C=\\{x\\mid x\\text{는 12의 양의 약수}\\}\\)\n에 대하여 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(A\\cap B=\\{4\\}\\)",
+        "\\(B\\cup C=\\{1,\\,2,\\,3,\\,4,\\,5,\\,6,\\,12\\}\\)",
+        "\\(A\\cap(B\\cap C)=\\{3,\\,4\\}\\)",
+        "\\((A\\cup B)\\cap C=\\{1,\\,2,\\,3,\\,4,\\,6\\}\\)",
+        "\\(A\\cup B\\cup C=\\{1,\\,2,\\,3,\\,4,\\,5,\\,6,\\,12\\}\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(A\\cap(B\\cap C)=\\{3,\\,4\\}\\)",
+      "solution": [
+        "\\(A=\\{1,2,4,6\\}\\), \\(B=\\{3,4,5\\}\\), \\(C=\\{1,2,3,4,6,12\\}\\)",
+        "\\(B\\cap C=\\{3,4\\}\\)이므로 \\(A\\cap(B\\cap C)=\\{4\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0700",
+      "num": 700,
+      "number": "0700",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{4,\\,8,\\,12,\\,\\cdots\\},\\ B=\\{6,\\,12,\\,18,\\,\\cdots\\}\\)\n에 대하여 \\(A\\cap B=\\{x\\mid x\\text{는 }k\\text{의 양의 배수}\\}\\)이다. 이때 자연수 \\(k\\)의 값을 구하시오.",
+      "answer": "12",
+      "solution": [
+        "\\(A\\)는 4의 배수, \\(B\\)는 6의 배수의 집합이므로 \\(A\\cap B\\)는 12의 배수의 집합",
+        "\\(k=12\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0701",
+      "num": 701,
+      "number": "0701",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합 \\(A,\\ B\\)에 대하여\n\\(A=\\{a,\\,b,\\,c,\\,d\\},\\ A\\cap B=\\{c,\\,d\\}\\)\n일 때, 다음 중 집합 \\(B\\)가 될 수 있는 것은?",
+      "choices": [
+        "\\(\\{a,\\,b,\\,c\\}\\)",
+        "\\(\\{a,\\,c,\\,d\\}\\)",
+        "\\(\\{b,\\,c,\\,d\\}\\)",
+        "\\(\\{b,\\,d,\\,e\\}\\)",
+        "\\(\\{c,\\,d,\\,e\\}\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(\\{c,\\,d,\\,e\\}\\)",
+      "solution": [
+        "\\(B\\)는 \\(c,\\,d\\)를 갖고 \\(a,\\,b\\)는 갖지 않아야 한다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0702",
+      "num": 702,
+      "number": "0702",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 두 집합 \\(A,\\ B\\)가 서로소인 것은?",
+      "choices": [
+        "\\(A=\\{x\\mid x+1=0\\},\\ B=\\{x\\mid x^2-1=0\\}\\)",
+        "\\(A=\\{x\\mid x>6\\},\\ B=\\{x\\mid x^2=9\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 음이 아닌 정수}\\},\\ B=\\{x\\mid x\\text{는 자연수}\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 짝수인 자연수}\\}\\), \\(B=\\{x\\mid x\\text{는 양의 약수가 2개인 자연수}\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 4의 양의 배수}\\}\\), \\(B=\\{x\\mid x\\text{는 7의 양의 배수}\\}\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(A=\\{x\\mid x>6\\},\\ B=\\{x\\mid x^2=9\\}\\)",
+      "solution": [
+        "\\(B=\\{-3,\\,3\\}\\)은 6보다 큰 원소가 없으므로 \\(A\\cap B=\\varnothing\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0703",
+      "num": 703,
+      "number": "0703",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A,\\ B\\)에 대하여\n\\(B=\\{7,\\,10\\},\\ A\\cup B=\\{3,\\,6,\\,7,\\,10,\\,14\\}\\)\n일 때, 집합 \\(B\\)와 서로소인 집합 \\(A\\)의 모든 원소의 합을 구하시오.",
+      "answer": "23",
+      "solution": [
+        "\\(A=(A\\cup B)-B=\\{3,\\,6,\\,14\\}\\)",
+        "합은 23"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0704",
+      "num": 704,
+      "number": "0704",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{\\text{도},\\,\\text{레},\\,\\text{미},\\,\\text{파},\\,\\text{솔},\\,\\text{라},\\,\\text{시}\\}\\)의 부분집합 중에서 집합 \\(B=\\{\\text{도},\\,\\text{미}\\}\\)와 서로소인 집합의 개수를 구하시오.",
+      "answer": "32",
+      "solution": [
+        "도, 미를 제외한 5개 원소의 부분집합이므로 \\(2^5=32\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0705",
+      "num": 705,
+      "number": "0705",
+      "diff": "high",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{x\\mid x<2a-1\\},\\ B=\\{x\\mid x>a+1\\}\\)\n이 서로소일 때, 실수 \\(a\\)의 최댓값을 구하시오.",
+      "answer": "2",
+      "solution": [
+        "\\(A\\cap B=\\varnothing\\)이려면 \\(2a-1\\le a+1\\), 즉 \\(a\\le2\\)",
+        "최댓값은 2"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0706",
+      "num": 706,
+      "number": "0706",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 10 이하의 자연수}\\}\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(A^C=\\{2,\\,4,\\,6,\\,8,\\,10\\},\\ B=\\{1,\\,5,\\,8,\\,10\\}\\)\n일 때, 집합 \\((A\\cup B)^C\\)를 구하시오.",
+      "answer": "{2, 4, 6}",
+      "solution": [
+        "\\(A=\\{1,3,5,7,9\\}\\)이므로 \\(A\\cup B=\\{1,3,5,7,8,9,10\\}\\)",
+        "\\((A\\cup B)^C=\\{2,\\,4,\\,6\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0707",
+      "num": 707,
+      "number": "0707",
+      "diff": "low",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid 1\\le x\\le8,\\ x\\text{는 자연수}\\}\\)의 부분집합\n\\(A=\\{x\\mid x\\text{는 3으로 나누었을 때의 나머지가 2인 수}\\}\\)\n에 대하여 \\(n(A^C)-n(A)\\)의 값은?",
+      "choices": [
+        "\\(-4\\)",
+        "\\(-2\\)",
+        "\\(0\\)",
+        "\\(2\\)",
+        "\\(4\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(2\\)",
+      "solution": [
+        "\\(A=\\{2,5,8\\}\\)이므로 \\(n(A)=3\\), \\(n(A^C)=5\\)",
+        "\\(n(A^C)-n(A)=2\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0708",
+      "num": 708,
+      "number": "0708",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 12 이하의 자연수}\\}\\)의 세 부분집합 \\(A,\\ B,\\ C\\)에 대하여\n\\(A=\\{x\\mid x\\text{는 12의 약수}\\},\\ B=\\{x\\mid x\\text{는 소수}\\}\\),\n\\(C=\\{x\\mid x\\text{는 10과 서로소인 수}\\}\\)\n일 때, 집합 \\((A\\cup B\\cup C)^C\\cup(A\\cap B\\cap C)\\)의 모든 원소의 합을 구하시오.",
+      "answer": "21",
+      "solution": [
+        "\\(A=\\{1,2,3,4,6,12\\}\\), \\(B=\\{2,3,5,7,11\\}\\), \\(C=\\{1,3,7,9,11\\}\\)",
+        "\\((A\\cup B\\cup C)^C=\\{8,10\\}\\), \\(A\\cap B\\cap C=\\{3\\}\\)",
+        "합은 \\(8+10+3=21\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0709",
+      "num": 709,
+      "number": "0709",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{1,\\,2,\\,3,\\,4,\\,5,\\,6,\\,7,\\,8\\}\\)의 두 부분집합\n\\(A=\\{x\\mid x\\text{는 짝수}\\},\\ B=\\{x\\mid x\\text{는 3의 배수}\\}\\)\n에 대하여 집합 \\((A-B)^C\\)는?",
+      "choices": [
+        "\\(\\{3\\}\\)",
+        "\\(\\{5,\\,7\\}\\)",
+        "\\(\\{2,\\,4,\\,8\\}\\)",
+        "\\(\\{1,\\,3,\\,5,\\,7\\}\\)",
+        "\\(\\{1,\\,3,\\,5,\\,6,\\,7\\}\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(\\{1,\\,3,\\,5,\\,6,\\,7\\}\\)",
+      "solution": [
+        "\\(A-B=\\{2,4,8\\}\\)이므로 \\((A-B)^C=\\{1,3,5,6,7\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0710",
+      "num": 710,
+      "number": "0710",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)의 세 부분집합 \\(A,\\ B,\\ C\\)를 벤 다이어그램으로 나타내면 오른쪽 그림과 같을 때, 집합 \\(A-(B-C)\\)를 구하시오.",
+      "answer": "{4, 6, 7}",
+      "solution": [
+        "\\(A=\\{4,5,6,7\\}\\), \\(B=\\{5,7\\}\\), \\(C=\\{1,3,4,7\\}\\)",
+        "\\(B-C=\\{5\\}\\)이므로 \\(A-(B-C)=\\{4,\\,6,\\,7\\}\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0711",
+      "num": 711,
+      "number": "0711",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{1,\\,2,\\,3,\\,4\\}\\),\n\\(B=\\{x\\mid x\\text{는 짝수인 한 자리 자연수}\\}\\)\n에 대하여 집합 \\((A-B)\\cup(B-A)\\)의 모든 원소의 합을 구하시오.",
+      "answer": "18",
+      "solution": [
+        "\\(B=\\{2,4,6,8\\}\\)",
+        "\\((A-B)\\cup(B-A)=\\{1,3,6,8\\}\\), 합은 18"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0712",
+      "num": 712,
+      "number": "0712",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A,\\ B\\)에 대하여\n\\(A=\\{1,\\,2,\\,3,\\,4,\\,6\\},\\ A\\cap B=\\{3,\\,6\\}\\),\n\\(A\\cup B=\\{1,\\,2,\\,3,\\,4,\\,5,\\,6,\\,7\\}\\)\n일 때, 집합 \\(B\\)를 구하시오.",
+      "answer": "{3, 5, 6, 7}",
+      "solution": [
+        "\\(B=(A\\cup B)-A\\)에 \\(A\\cap B\\)를 합친다.",
+        "\\(B=\\{3,\\,5,\\,6,\\,7\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0713",
+      "num": 713,
+      "number": "0713",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{1,\\,3,\\,5,\\,7\\},\\ B\\)에 대하여\n\\((A\\cup B)-(A\\cap B)=\\{2,\\,3,\\,4,\\,5\\}\\)\n일 때, 집합 \\(B\\)를 구하시오.",
+      "answer": "{1, 2, 4, 7}",
+      "solution": [
+        "\\(2,\\,4\\)는 \\(A\\)에 없으므로 \\(B\\)의 원소이고, \\(3,\\,5\\)는 \\(A\\)에 있으므로 \\(B\\)의 원소가 아니다.",
+        "\\(1,\\,7\\)은 \\(A\\cap B\\)의 원소이므로 \\(B=\\{1,\\,2,\\,4,\\,7\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0714",
+      "num": 714,
+      "number": "0714",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 16 미만의 짝수인 자연수}\\}\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(A\\cap B=\\{4,\\,8\\},\\ A\\cup B=U\\),\n\\(A^C\\cup B=\\{4,\\,6,\\,8,\\,12\\}\\)\n일 때, \\(n(A)\\)는?",
+      "choices": [
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)",
+        "\\(6\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(5\\)",
+      "solution": [
+        "\\(A-B=(A^C\\cup B)^C=\\{2,10,14\\}\\)",
+        "\\(A=(A-B)\\cup(A\\cap B)=\\{2,4,8,10,14\\}\\), \\(n(A)=5\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0715",
+      "num": 715,
+      "number": "0715",
+      "diff": "high",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(A\\cap B=\\{3,\\,7\\},\\ A\\cup B=\\{3,\\,5,\\,7,\\,8,\\,9,\\,10\\}\\),\n\\(A^C=\\{2,\\,5,\\,6,\\,8,\\,10\\}\\)\n일 때, 집합 \\(B-A\\)의 모든 원소의 합을 구하시오.",
+      "answer": "23",
+      "solution": [
+        "\\(B-A=(A\\cup B)\\cap A^C=\\{5,8,10\\}\\)",
+        "합은 23"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0716",
+      "num": 716,
+      "number": "0716",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{1,\\,3,\\,a^2-a\\},\\ B=\\{a+1,\\,a^2,\\,a^2+1\\}\\)에 대하여 \\(A\\cap B=\\{1,\\,2\\}\\)일 때, 상수 \\(a\\)의 값을 구하시오.",
+      "answer": "-1",
+      "solution": [
+        "\\(2\\in A\\)이므로 \\(a^2-a=2\\), \\(a=2\\) 또는 \\(a=-1\\)",
+        "\\(a=-1\\)일 때 \\(B=\\{0,1,2\\}\\)이고 \\(A\\cap B=\\{1,2\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0717",
+      "num": 717,
+      "number": "0717",
+      "diff": "low",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{1,\\,2,\\,a\\},\\ B=\\{b-1,\\,4,\\,5\\}\\)에 대하여 \\(A\\cap B=\\{2,\\,5\\}\\)일 때, \\(ab\\)의 값을 구하시오. (단, \\(a,\\ b\\)는 상수이다.)",
+      "answer": "15",
+      "solution": [
+        "\\(5\\in A\\)이므로 \\(a=5\\), \\(2\\in B\\)이므로 \\(b=3\\)",
+        "\\(ab=15\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0718",
+      "num": 718,
+      "number": "0718",
+      "diff": "low",
+      "type": "mc",
+      "question": "두 집합 \\(A=\\{2,\\,4,\\,a\\},\\ B=\\{a-1,\\,3,\\,5\\}\\)에 대하여 \\(B-A=\\{5\\}\\)일 때, 다음 중 옳지 않은 것은? (단, \\(a\\)는 상수이다.)",
+      "choices": [
+        "\\(A=\\{2,\\,3,\\,4\\}\\)",
+        "\\(B=\\{2,\\,3,\\,5\\}\\)",
+        "\\(A\\cap B=\\{2,\\,3\\}\\)",
+        "\\(A\\cup B=\\{2,\\,3,\\,4,\\,5\\}\\)",
+        "\\(A-B=\\{2\\}\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(A-B=\\{2\\}\\)",
+      "solution": [
+        "\\(B-A=\\{5\\}\\)이므로 \\(3\\in A\\), 즉 \\(a=3\\)",
+        "\\(A=\\{2,3,4\\}\\), \\(B=\\{2,3,5\\}\\)이므로 \\(A-B=\\{4\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0719",
+      "num": 719,
+      "number": "0719",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{0,\\,2,\\,a+3\\},\\ B=\\{3,\\,a^2+1\\}\\)에 대하여 \\(A\\cup B=\\{0,\\,2,\\,3,\\,5\\}\\)일 때, 집합 \\(B\\)의 모든 원소의 합을 구하시오. (단, \\(a\\)는 상수이다.)",
+      "answer": "8",
+      "solution": [
+        "\\(a=2\\)일 때 \\(A=\\{0,2,5\\}\\), \\(B=\\{3,5\\}\\)로 조건을 만족시킨다.",
+        "\\(B\\)의 원소의 합은 8"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0720",
+      "num": 720,
+      "number": "0720",
+      "diff": "high",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{2,\\,a-1,\\,a+2\\},\\ B=\\{1,\\,2,\\,a+6\\}\\)에 대하여 \\((A-B)\\cup(B-A)=\\{-2,\\,5\\}\\)일 때, 상수 \\(a\\)의 값을 구하시오.",
+      "answer": "-1",
+      "solution": [
+        "\\(1\\in B\\)는 차집합의 합집합에 없으므로 \\(1\\in A\\)",
+        "\\(a=-1\\)이면 \\(A=\\{-2,1,2\\}\\), \\(B=\\{1,2,5\\}\\)로 성립"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0721",
+      "num": 721,
+      "number": "0721",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 공집합이 아닌 두 부분집합 \\(A,\\ B\\)에 대하여 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(U-A^C=A\\)",
+        "\\(A^C\\cap A=\\varnothing\\)",
+        "\\(A\\subset U^C\\)",
+        "\\(A\\cap(A\\cup A^C)=A\\)",
+        "\\((A\\cap B)\\subset(A\\cup B)\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(A\\subset U^C\\)",
+      "solution": [
+        "\\(U^C=\\varnothing\\)이므로 \\(A\\subset U^C\\)는 \\(A\\ne\\varnothing\\)에 모순"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0722",
+      "num": 722,
+      "number": "0722",
+      "diff": "low",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 다음 중 집합 \\(B-A^C\\)와 항상 같은 집합은?",
+      "choices": [
+        "\\(A\\cap B\\)",
+        "\\(A\\cup B\\)",
+        "\\(A^C\\)",
+        "\\(B-A\\)",
+        "\\(A\\cap B^C\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(A\\cap B\\)",
+      "solution": [
+        "\\(B-A^C=B\\cap(A^C)^C=A\\cap B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0723",
+      "num": 723,
+      "number": "0723",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 서로 다른 두 부분집합 \\(A,\\ B\\)에 대하여 다음 중 나머지 넷과 다른 하나는?",
+      "choices": [
+        "\\(A-B\\)",
+        "\\(A\\cap B^C\\)",
+        "\\(B^C-A^C\\)",
+        "\\((U\\cap B)-A\\)",
+        "\\(A\\cap(U\\cap B^C)\\)"
+      ],
+      "correct": 3,
+      "answer": "\\((U\\cap B)-A\\)",
+      "solution": [
+        "①, ②, ③, ⑤는 모두 \\(A-B\\)이고 ④는 \\(B-A\\)이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0724",
+      "num": 724,
+      "number": "0724",
+      "diff": "high",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 실수}\\}\\)의 두 부분집합\n\\(A=\\{x\\mid -3<x<1\\},\\ B=\\{x\\mid x\\le0\\text{ 또는 }x\\ge2\\}\\)\n에 대하여 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(A^C=\\{x\\mid x\\le-3\\text{ 또는 }x\\ge1\\}\\)",
+        "\\(B^C=\\{x\\mid 0<x<2\\}\\)",
+        "\\(A-B=\\{x\\mid 0<x<1\\}\\)",
+        "\\(B-A=\\{x\\mid x\\le0\\text{ 또는 }x\\ge1\\}\\)",
+        "\\((A\\cup B)^C=\\{x\\mid 1\\le x<2\\}\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(B-A=\\{x\\mid x\\le0\\text{ 또는 }x\\ge1\\}\\)",
+      "solution": [
+        "\\(B-A=B\\cap A^C=\\{x\\mid x\\le-3 \\text{ 또는 } x\\ge2\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0725",
+      "num": 725,
+      "number": "0725",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 서로 다른 두 부분집합 \\(A,\\ B\\)에 대하여 \\(A\\cap B=B\\)일 때, 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(A\\cup B=A\\)",
+        "\\((A\\cup B)\\subset A\\)",
+        "\\(A-B=\\varnothing\\)",
+        "\\(A^C\\subset B^C\\)",
+        "\\(A^C-B^C=\\varnothing\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(A-B=\\varnothing\\)",
+      "solution": [
+        "\\(A\\cap B=B\\)이면 \\(B\\subset A\\)",
+        "\\(A\\ne B\\)이므로 \\(A-B\\ne\\varnothing\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0726",
+      "num": 726,
+      "number": "0726",
+      "diff": "low",
+      "type": "mc",
+      "question": "서로 다른 두 집합 \\(A,\\ B\\)에 대하여 \\(A\\subset B\\)일 때, 다음 중 나머지 넷과 다른 하나는?",
+      "choices": [
+        "\\(A\\cup B\\)",
+        "\\(A\\cap(A\\cup B)\\)",
+        "\\((A\\cap B)\\cup B\\)",
+        "\\((A\\cap\\varnothing)\\cup B\\)",
+        "\\((A\\cap B)\\cup(A\\cup B)\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(A\\cap(A\\cup B)\\)",
+      "solution": [
+        "\\(A\\subset B\\)이면 ②는 \\(A\\)이고 나머지는 모두 \\(B\\)이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0727",
+      "num": 727,
+      "number": "0727",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 자연수}\\}\\)의 두 부분집합\n\\(A=\\{x\\mid x\\text{는 5의 배수}\\},\\ B=\\{x\\mid x\\text{는 10의 배수}\\}\\)\n에 대하여 옳은 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. \\(A-B=\\varnothing\\)\nㄴ. \\(B\\cap A^C=\\varnothing\\)\nㄷ. \\(B\\subset(A\\cap B)\\)\nㄹ. \\(A\\cup B^C=U\\)",
+      "choices": [
+        "ㄱ, ㄴ",
+        "ㄴ, ㄷ",
+        "ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄴ, ㄷ, ㄹ"
+      ],
+      "correct": 4,
+      "answer": "ㄴ, ㄷ, ㄹ",
+      "solution": [
+        "\\(B\\subset A\\)",
+        "ㄱ. \\(5\\in A-B\\) (거짓)",
+        "ㄴ, ㄷ, ㄹ은 \\(B\\subset A\\)에서 참"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0728",
+      "num": 728,
+      "number": "0728",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합 \\(A=\\{1,\\,4,\\,7,\\,10,\\,13,\\,16\\},\\ B=\\{1,\\,4,\\,16\\}\\)에 대하여\n\\(A\\cap X=X,\\ (A-B)\\cup X=X\\)\n를 만족시키는 집합 \\(X\\)의 개수는?",
+      "choices": [
+        "\\(2\\)",
+        "\\(4\\)",
+        "\\(8\\)",
+        "\\(16\\)",
+        "\\(32\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(8\\)",
+      "solution": [
+        "\\(X\\subset A\\)이고 \\(A-B=\\{7,10,13\\}\\subset X\\)",
+        "\\(1,4,16\\)은 자유이므로 \\(2^3=8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0729",
+      "num": 729,
+      "number": "0729",
+      "diff": "low",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 20 이하의 소수}\\}\\)의 두 부분집합\n\\(A=\\{2,\\,3,\\,11,\\,13,\\,17,\\,19\\},\\ B=\\{3,\\,5,\\,7,\\,11,\\,17,\\,19\\}\\)\n에 대하여 \\(B^C\\subset X\\subset A\\)를 만족시키는 집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "16",
+      "solution": [
+        "\\(U=\\{2,3,5,7,11,13,17,19\\}\\), \\(B^C=\\{2,13\\}\\)",
+        "\\(2,13\\)을 갖는 \\(A\\)의 부분집합이므로 \\(2^{6-2}=16\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0730",
+      "num": 730,
+      "number": "0730",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{1,\\,2,\\,4\\},\\ B=\\{x\\mid x\\text{는 16의 양의 약수}\\}\\)에 대하여 \\(A-X=\\varnothing,\\ B\\cap X=X\\)를 만족시키는 집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\(A\\subset X\\subset B\\), \\(B=\\{1,2,4,8,16\\}\\)",
+        "\\(2^{5-3}=4\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0731",
+      "num": 731,
+      "number": "0731",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{1,\\,2,\\,3,\\,4,\\,5,\\,6,\\,7\\}\\)의 두 부분집합 \\(X,\\ Y\\)에 대하여 \\(X=\\{2,\\,5\\}\\)일 때, \\(X-(X\\cap Y)=X\\)를 만족시키는 집합 \\(Y\\)의 개수는?",
+      "choices": [
+        "\\(8\\)",
+        "\\(12\\)",
+        "\\(16\\)",
+        "\\(24\\)",
+        "\\(32\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(32\\)",
+      "solution": [
+        "\\(X-(X\\cap Y)=X\\)이면 \\(X\\cap Y=\\varnothing\\)",
+        "\\(Y\\)는 \\(\\{1,3,4,6,7\\}\\)의 부분집합이므로 \\(2^5=32\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0732",
+      "num": 732,
+      "number": "0732",
+      "diff": "high",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 15의 양의 약수}\\}\\)의 두 부분집합 \\(A=\\{1,\\,3\\},\\ B=\\{3,\\,5\\}\\)에 대하여 \\(A\\cup X=B\\cup X\\)를 만족시키는 집합 \\(U\\)의 부분집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\(U=\\{1,3,5,15\\}\\)",
+        "\\(X\\)는 1, 5를 반드시 가져야 하므로 \\(2^2=4\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0733",
+      "num": 733,
+      "number": "0733",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 9보다 작은 자연수}\\}\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 \\(A-B=\\{6,\\,7\\},\\ B-A=\\{3,\\,4\\},\\ A\\cap B=\\{5\\}\\)일 때, 집합 \\(A^C\\cap B^C\\)의 모든 원소의 합은?",
+      "choices": [
+        "\\(11\\)",
+        "\\(14\\)",
+        "\\(17\\)",
+        "\\(21\\)",
+        "\\(25\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(11\\)",
+      "solution": [
+        "\\(A\\cup B=\\{3,4,5,6,7\\}\\)",
+        "\\(A^C\\cap B^C=(A\\cup B)^C=\\{1,2,8\\}\\), 합은 11"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0734",
+      "num": 734,
+      "number": "0734",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{0,\\,1,\\,3,\\,5,\\,7,\\,9\\}\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 \\(A=\\{0,\\,5,\\,9\\},\\ A-B=\\{0\\}\\)일 때, 집합 \\(A^C\\cup B^C\\)를 구하시오.",
+      "answer": "{0, 1, 3, 7}",
+      "solution": [
+        "\\(A\\cap B=A-(A-B)=\\{5,9\\}\\)",
+        "\\(A^C\\cup B^C=(A\\cap B)^C=\\{0,1,3,7\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0735",
+      "num": 735,
+      "number": "0735",
+      "diff": "high",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 10 이하의 자연수}\\}\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(A=\\{2,\\,4,\\,6,\\,8,\\,10\\},\\ A^C\\cap B^C=\\{1,\\,3,\\,5\\}\\)\n를 만족시키는 집합 \\(B\\)의 모든 원소의 합의 최솟값을 구하시오.",
+      "answer": "16",
+      "solution": [
+        "\\(A\\cup B=\\{2,4,6,7,8,9,10\\}\\)",
+        "\\(B\\)는 7, 9를 반드시 가지므로 합의 최솟값은 16"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0736",
+      "num": 736,
+      "number": "0736",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 집합 \\((A\\cap B^C)\\cup(A-B^C)\\)를 간단히 하시오.",
+      "answer": "A",
+      "solution": [
+        "\\((A\\cap B^C)\\cup(A\\cap B)=A\\cap(B^C\\cup B)=A\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0737",
+      "num": 737,
+      "number": "0737",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 다음 중 집합 \\((A-B)^C\\cap B\\)와 항상 같은 집합은?",
+      "choices": [
+        "\\((A\\cap B)\\cup A\\)",
+        "\\(A-(A\\cap B)\\)",
+        "\\((A\\cup B)-A\\)",
+        "\\((A\\cup B)-(A-B)\\)",
+        "\\(A\\cap(B-A)^C\\)"
+      ],
+      "correct": 3,
+      "answer": "\\((A\\cup B)-(A-B)\\)",
+      "solution": [
+        "\\((A-B)^C\\cap B=(A^C\\cup B)\\cap B=B\\)",
+        "\\((A\\cup B)-(A-B)=B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0738",
+      "num": 738,
+      "number": "0738",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(A\\cup\\{(A\\cap B)\\cup(B-A)\\}=B\\)\n가 성립할 때, 항상 옳은 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(A\\cap B=B\\)\nㄴ. \\(A-B=\\varnothing\\)\nㄷ. \\(A^C\\cup B=U\\)\nㄹ. \\(B^C-A^C=\\varnothing\\)",
+      "answer": "ㄴ, ㄷ, ㄹ",
+      "solution": [
+        "\\((A\\cap B)\\cup(B-A)=B\\)이므로 \\(A\\cup B=B\\), 즉 \\(A\\subset B\\)",
+        "ㄱ은 \\(A\\cap B=A\\)이므로 거짓"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0739",
+      "num": 739,
+      "number": "0739",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 자연수}\\}\\)의 두 부분집합\n\\(A=\\{1,\\,2,\\,3,\\,4,\\,5\\},\\ B=\\{1,\\,2,\\,8\\}\\)\n에 대하여 집합 \\((A\\cup B)\\cap(A^C\\cup B^C)\\)의 원소의 개수를 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\((A\\cup B)\\cap(A\\cap B)^C=\\{3,4,5,8\\}\\)",
+        "원소의 개수는 4"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0740",
+      "num": 740,
+      "number": "0740",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 다음 중 집합 \\(\\{(A\\cup B^C)\\cap B\\}\\cup(A\\cap B)^C\\)를 벤 다이어그램으로 바르게 나타낸 것은?",
+      "choices": [
+        "그림 1",
+        "그림 2",
+        "그림 3",
+        "그림 4",
+        "그림 5"
+      ],
+      "correct": 4,
+      "answer": "그림 5",
+      "solution": [
+        "\\((A\\cup B^C)\\cap B=A\\cap B\\)",
+        "\\((A\\cap B)\\cup(A\\cap B)^C=U\\)이므로 전체가 색칠된 ⑤"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0741",
+      "num": 741,
+      "number": "0741",
+      "diff": "high",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 8 이하의 자연수}\\}\\)의 세 부분집합 \\(A,\\ B,\\ C\\)에 대하여 \\(A=\\{1,\\,3,\\,5,\\,6,\\,8\\}\\), \\((A-B)\\cup(A-C)=\\{3,\\,5,\\,8\\}\\)일 때, 다음 중 반드시 집합 \\(B\\cap C\\)의 원소인 것은?",
+      "choices": [
+        "\\(1\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(7\\)",
+        "\\(8\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(1\\)",
+      "solution": [
+        "\\((A-B)\\cup(A-C)=A-(B\\cap C)=\\{3,5,8\\}\\)",
+        "따라서 \\(1,\\,6\\in B\\cap C\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0742",
+      "num": 742,
+      "number": "0742",
+      "diff": "mid",
+      "type": "mc",
+      "question": "자연수 \\(n\\)의 양의 배수의 집합을 \\(A_n\\)이라 할 때, 다음 중 집합 \\((A_3\\cup A_8)\\cap A_{12}\\)와 같은 집합은?",
+      "choices": [
+        "\\(A_3\\)",
+        "\\(A_6\\)",
+        "\\(A_8\\)",
+        "\\(A_{12}\\)",
+        "\\(A_{24}\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(A_{12}\\)",
+      "solution": [
+        "\\((A_3\\cup A_8)\\cap A_{12}=A_{12}\\cup A_{24}=A_{12}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0743",
+      "num": 743,
+      "number": "0743",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "자연수 \\(k\\)의 양의 약수의 집합을 \\(P_k\\)라 할 때, 집합 \\(P_{36}\\cap(P_{12}\\cup P_8)\\)의 모든 원소의 합을 구하시오.",
+      "answer": "28",
+      "solution": [
+        "\\(P_{36}\\cap P_{12}=\\{1,2,3,4,6,12\\}\\), \\(P_{36}\\cap P_8=\\{1,2,4\\}\\)",
+        "합집합의 원소의 합은 28"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0744",
+      "num": 744,
+      "number": "0744",
+      "diff": "mid",
+      "type": "mc",
+      "question": "자연수 \\(k\\)의 양의 배수의 집합을 \\(A_k\\)라 할 때, 옳은 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. \\(A_4\\cap A_5=A_{20}\\)\nㄴ. \\((A_6\\cup A_{15})\\cap(A_{10}\\cup A_{15})=A_{15}\\)\nㄷ. \\(A_3\\cap(A_2\\cup A_8)=A_6\\)",
+      "choices": [
+        "ㄱ",
+        "ㄴ",
+        "ㄱ, ㄴ",
+        "ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄷ"
+      ],
+      "correct": 4,
+      "answer": "ㄱ, ㄴ, ㄷ",
+      "solution": [
+        "ㄱ. 4와 5의 공배수는 20의 배수 (참)",
+        "ㄴ. \\((A_6\\cap A_{10})\\cup A_{15}=A_{30}\\cup A_{15}=A_{15}\\) (참)",
+        "ㄷ. \\(A_8\\subset A_2\\)이므로 \\(A_3\\cap A_2=A_6\\) (참)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0745",
+      "num": 745,
+      "number": "0745",
+      "diff": "high",
+      "type": "fillin",
+      "question": "자연수 \\(k\\)에 대하여 집합 \\(A_k=\\{x\\mid x\\text{는 }k\\text{의 양의 배수}\\}\\)라 할 때, \\(A_m\\subset(A_2\\cap A_5),\\ (A_8\\cup A_{12})\\subset A_n\\)을 만족시키는 \\(m\\)의 최솟값과 \\(n\\)의 최댓값의 합을 구하시오. (단, \\(m,\\ n\\)은 자연수이다.)",
+      "answer": "14",
+      "solution": [
+        "\\(A_m\\subset A_{10}\\)이므로 \\(m\\)의 최솟값은 10",
+        "\\(A_8\\cup A_{12}\\subset A_n\\)이므로 \\(n\\)은 8과 12의 공약수, 최댓값 4",
+        "\\(10+4=14\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0746",
+      "num": 746,
+      "number": "0746",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{x\\mid x^2-6x+8\\ge0\\}\\), \\(B=\\{x\\mid 3x^2-5x-12<0\\}\\)에 대하여 집합 \\(A\\cap B\\)를 구하시오.",
+      "answer": "{x | -4/3<x≤2}",
+      "solution": [
+        "\\(A=\\{x\\mid x\\le2 \\text{ 또는 } x\\ge4\\}\\), \\(B=\\left\\{x\\mid -\\dfrac43<x<3\\right\\}\\)",
+        "\\(A\\cap B=\\left\\{x\\mid -\\dfrac43<x\\le2\\right\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0747",
+      "num": 747,
+      "number": "0747",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{x\\mid x+8\\ge-3x\\},\\ B=\\{x\\mid 4x<2x+\\sqrt{a}\\}\\)에 대하여 집합 \\(A\\cap B\\)의 원소 중 정수의 개수가 \\(4\\)일 때, 양수 \\(a\\)의 값의 범위를 구하시오.",
+      "answer": "4<a≤16",
+      "solution": [
+        "\\(A=\\{x\\mid x\\ge-2\\}\\), \\(B=\\left\\{x\\mid x<\\dfrac{\\sqrt a}{2}\\right\\}\\)",
+        "정수가 \\(-2,-1,0,1\\)이므로 \\(1<\\dfrac{\\sqrt a}{2}\\le2\\)",
+        "\\(4<a\\le16\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0748",
+      "num": 748,
+      "number": "0748",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 실수}\\}\\)의 두 부분집합\n\\(A=\\{x\\mid x+2>0\\},\\ B=\\{x\\mid x-5<0\\}\\)\n에 대하여 다음 중 부등식 \\(x^2-3x-10\\ge0\\)의 해의 집합을 \\(A,\\ B\\)로 나타낸 것은?",
+      "choices": [
+        "\\(A\\cap B\\)",
+        "\\(A\\cup B\\)",
+        "\\(A-B\\)",
+        "\\((A\\cap B)^C\\)",
+        "\\((A\\cup B)^C\\)"
+      ],
+      "correct": 3,
+      "answer": "\\((A\\cap B)^C\\)",
+      "solution": [
+        "\\(x^2-3x-10\\ge0\\)에서 \\(x\\le-2\\) 또는 \\(x\\ge5\\)",
+        "\\(A^C\\cup B^C=(A\\cap B)^C\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0749",
+      "num": 749,
+      "number": "0749",
+      "diff": "high",
+      "type": "mc",
+      "question": "두 집합\n\\(A=\\{x\\mid (x-5)(x-21)\\ge0\\}\\),\n\\(B=\\{x\\mid (x-k)(x-2k)\\le0\\}\\)\n에 대하여 \\(A\\cap B=\\varnothing\\)이 되도록 하는 자연수 \\(k\\)의 개수는?",
+      "choices": [
+        "\\(4\\)",
+        "\\(5\\)",
+        "\\(6\\)",
+        "\\(7\\)",
+        "\\(8\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(5\\)",
+      "solution": [
+        "\\(B=\\{x\\mid k\\le x\\le2k\\}\\), \\(A=\\{x\\mid x\\le5 \\text{ 또는 } x\\ge21\\}\\)",
+        "\\(k>5,\\ 2k<21\\)에서 \\(k=6,7,8,9,10\\)의 5개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0750",
+      "num": 750,
+      "number": "0750",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 연산 \\(☆\\)를\n\\(A☆B=(A\\cup B)-(A\\cap B)\\)\n라 할 때, 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(A☆\\varnothing=A\\)",
+        "\\(A☆A=A\\)",
+        "\\(U☆\\varnothing=U\\)",
+        "\\(U☆A=A^C\\)",
+        "\\(A☆B=B☆A\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(A☆A=A\\)",
+      "solution": [
+        "\\(A☆A=(A\\cup A)-(A\\cap A)=\\varnothing\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0751",
+      "num": 751,
+      "number": "0751",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 자연수}\\}\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 연산 \\(\\triangle\\)를\n\\(A\\triangle B=(A\\cap B)\\cup(A^C\\cap B)\\)\n라 하자. \\(A=\\{x\\mid x\\text{는 18의 약수}\\},\\ B=\\{x\\mid x\\text{는 홀수}\\}\\)일 때, 집합 \\((A\\triangle B)\\triangle A\\)의 원소의 개수를 구하시오.",
+      "answer": "6",
+      "solution": [
+        "\\(A\\triangle B=(A\\cup A^C)\\cap B=B\\)",
+        "\\(B\\triangle A=(B\\cup B^C)\\cap A=A\\)",
+        "\\(A=\\{1,2,3,6,9,18\\}\\)이므로 6개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0752",
+      "num": 752,
+      "number": "0752",
+      "diff": "high",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 연산 \\(*\\)를\n\\(A*B=(A-B)\\cup(B-A)\\)\n라 할 때, 옳은 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. \\(A^C*B^C=A*B\\)\nㄴ. \\(A*A^C=\\varnothing\\)\nㄷ. \\((A*B)*C=A*(B*C)\\) (단, \\(C\\)는 전체집합 \\(U\\)의 부분집합이다.)",
+      "choices": [
+        "ㄱ",
+        "ㄴ",
+        "ㄱ, ㄴ",
+        "ㄱ, ㄷ",
+        "ㄱ, ㄴ, ㄷ"
+      ],
+      "correct": 3,
+      "answer": "ㄱ, ㄷ",
+      "solution": [
+        "ㄱ. 참",
+        "ㄴ. \\(A*A^C=U\\) (거짓)",
+        "ㄷ. 대칭차집합은 결합법칙이 성립한다. (참)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0753",
+      "num": 753,
+      "number": "0753",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(n(U)=30,\\ n(A)=20,\\ n(B)=15\\),\n\\(n(A\\cap B)=9\\)\n일 때, \\(n(A^C\\cap B^C)\\)는?",
+      "choices": [
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)",
+        "\\(6\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(4\\)",
+      "solution": [
+        "\\(n(A\\cup B)=20+15-9=26\\)",
+        "\\(n(A^C\\cap B^C)=30-26=4\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0754",
+      "num": 754,
+      "number": "0754",
+      "diff": "low",
+      "type": "mc",
+      "question": "서로소인 두 집합 \\(A,\\ B\\)에 대하여 \\(n(A)=15,\\ n(B)=12\\)일 때, \\(n(A\\cup B)\\)는?",
+      "choices": [
+        "\\(24\\)",
+        "\\(25\\)",
+        "\\(27\\)",
+        "\\(28\\)",
+        "\\(30\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(27\\)",
+      "solution": [
+        "서로소이므로 \\(n(A\\cup B)=15+12=27\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0755",
+      "num": 755,
+      "number": "0755",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 \\(n(U)=30,\\ n(A-B)=12\\)일 때, \\(n(A^C\\cup B)\\)를 구하시오.",
+      "answer": "18",
+      "solution": [
+        "\\(A^C\\cup B=(A-B)^C\\)이므로 \\(30-12=18\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0756",
+      "num": 756,
+      "number": "0756",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합 \\(A,\\ B\\)에 대하여 \\(n(A)=16,\\ n(B)=20,\\ n(A\\cup B)=28\\)일 때, \\(n(A-B)+n(B-A)\\)의 값은?",
+      "choices": [
+        "\\(20\\)",
+        "\\(21\\)",
+        "\\(22\\)",
+        "\\(23\\)",
+        "\\(24\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(20\\)",
+      "solution": [
+        "\\(n(A\\cap B)=16+20-28=8\\)",
+        "\\((16-8)+(20-8)=20\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0757",
+      "num": 757,
+      "number": "0757",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 자연수}\\}\\)의 두 부분집합\n\\(A=\\{2x\\mid x\\text{는 30 이하의 자연수}\\}\\),\n\\(B=\\{3x\\mid x\\text{는 20 이하의 자연수}\\}\\)\n에 대하여 \\(n(A\\cap B^C)\\)를 구하시오.",
+      "answer": "20",
+      "solution": [
+        "\\(A\\)는 60 이하의 짝수 30개",
+        "\\(A\\cap B\\)는 60 이하의 6의 배수 10개",
+        "\\(n(A\\cap B^C)=30-10=20\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0758",
+      "num": 758,
+      "number": "0758",
+      "diff": "high",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(n(U)=40,\\ n(A)=12\\),\n\\(n(B)=15,\\ n(A\\cap B^C)=9\\)\n일 때, 위의 벤 다이어그램에서 색칠한 부분이 나타내는 집합의 원소의 개수는?",
+      "choices": [
+        "\\(16\\)",
+        "\\(17\\)",
+        "\\(18\\)",
+        "\\(19\\)",
+        "\\(20\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(19\\)",
+      "solution": [
+        "\\(n(A\\cap B)=12-9=3\\), \\(n(A\\cup B)=12+15-3=24\\)",
+        "색칠한 부분은 \\((A\\cup B)^C\\)와 \\(A\\cap B\\)이므로 \\(16+3=19\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0759",
+      "num": 759,
+      "number": "0759",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 20 이하의 자연수}\\}\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(n(A)=15,\\ n(B)=8\\)\n일 때, \\(n(A\\cap B)\\)의 최댓값을 \\(M\\), 최솟값을 \\(m\\)이라 하자. 이때 \\(M+m\\)의 값은?",
+      "choices": [
+        "\\(8\\)",
+        "\\(9\\)",
+        "\\(10\\)",
+        "\\(11\\)",
+        "\\(12\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(11\\)",
+      "solution": [
+        "\\(M=8\\), \\(m=15+8-20=3\\)",
+        "\\(M+m=11\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0760",
+      "num": 760,
+      "number": "0760",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(n(U)=50,\\ n(A)=32,\\ n(B)=27\\)\n일 때, \\(n(A-B)\\)의 최댓값은?",
+      "choices": [
+        "\\(5\\)",
+        "\\(13\\)",
+        "\\(18\\)",
+        "\\(23\\)",
+        "\\(32\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(23\\)",
+      "solution": [
+        "\\(n(A-B)=n(A\\cup B)-n(B)\\le50-27=23\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0761",
+      "num": 761,
+      "number": "0761",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A,\\ B\\)에 대하여\n\\(n(A)=34,\\ n(B)=27,\\ n(B-A)\\ge6\\)\n일 때, \\(n(A\\cup B)\\)의 최댓값과 최솟값의 차를 구하시오.",
+      "answer": "21",
+      "solution": [
+        "\\(n(B-A)=27-n(A\\cap B)\\ge6\\)에서 \\(0\\le n(A\\cap B)\\le21\\)",
+        "\\(n(A\\cup B)=61-n(A\\cap B)\\)의 최댓값 61, 최솟값 40",
+        "차는 21"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0762",
+      "num": 762,
+      "number": "0762",
+      "diff": "mid",
+      "type": "mc",
+      "question": "어느 영화 동아리 회원 중에서 이번 달에 로맨스 영화를 관람한 회원은 \\(20\\)명, 공포 영화를 관람한 회원은 \\(17\\)명, 로맨스 또는 공포 영화를 관람한 회원은 \\(29\\)명이었다. 이때 로맨스와 공포 영화를 모두 관람한 회원은 몇 명인가?",
+      "choices": [
+        "\\(8\\)명",
+        "\\(9\\)명",
+        "\\(10\\)명",
+        "\\(11\\)명",
+        "\\(12\\)명"
+      ],
+      "correct": 0,
+      "answer": "\\(8\\)명",
+      "solution": [
+        "\\(20+17-29=8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0763",
+      "num": 763,
+      "number": "0763",
+      "diff": "mid",
+      "type": "mc",
+      "question": "건우네 반 학생들을 대상으로 좋아하는 색깔을 조사하였더니 빨간색을 좋아하는 학생은 \\(17\\)명, 파란색을 좋아하는 학생은 \\(13\\)명, 빨간색과 파란색을 모두 좋아하는 학생은 \\(8\\)명이었다. 이때 빨간색 또는 파란색을 좋아하는 학생은 몇 명인가?",
+      "choices": [
+        "\\(21\\)명",
+        "\\(22\\)명",
+        "\\(23\\)명",
+        "\\(24\\)명",
+        "\\(25\\)명"
+      ],
+      "correct": 1,
+      "answer": "\\(22\\)명",
+      "solution": [
+        "\\(17+13-8=22\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0764",
+      "num": 764,
+      "number": "0764",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "재현이네 반 학생 \\(28\\)명 중에서 거울을 소지한 학생은 \\(13\\)명, 빗을 소지한 학생은 \\(7\\)명, 거울과 빗을 모두 소지한 학생은 \\(3\\)명이었다. 이때 거울과 빗 중 어느 것도 소지하지 않은 학생 수를 구하시오.",
+      "answer": "11",
+      "solution": [
+        "\\(28-(13+7-3)=11\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0765",
+      "num": 765,
+      "number": "0765",
+      "diff": "mid",
+      "type": "mc",
+      "question": "석현이네 반 학생 중에서 스키를 타 본 학생은 \\(21\\)명, 스노보드를 타 본 학생은 \\(19\\)명, 스키와 스노보드를 모두 타 본 학생은 \\(8\\)명이었다. 이때 스키와 스노보드 중 하나만 타 본 학생은 몇 명인가?",
+      "choices": [
+        "\\(21\\)명",
+        "\\(22\\)명",
+        "\\(23\\)명",
+        "\\(24\\)명",
+        "\\(25\\)명"
+      ],
+      "correct": 3,
+      "answer": "\\(24\\)명",
+      "solution": [
+        "\\((21-8)+(19-8)=24\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0766",
+      "num": 766,
+      "number": "0766",
+      "diff": "high",
+      "type": "fillin",
+      "question": "여행 동호회 회원 \\(40\\)명 중에서 제주도를 가 본 회원은 \\(32\\)명, 울릉도를 가 본 회원은 \\(15\\)명, 제주도와 울릉도 중 어느 곳도 가 본 적이 없는 회원은 \\(7\\)명이었다. 이때 제주도와 울릉도를 모두 가 본 회원 수를 구하시오.",
+      "answer": "14",
+      "solution": [
+        "\\(n(A\\cup B)=40-7=33\\)",
+        "\\(32+15-33=14\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0767",
+      "num": 767,
+      "number": "0767",
+      "diff": "high",
+      "type": "fillin",
+      "question": "지수네 반 학생 \\(30\\)명을 대상으로 운동회에서 참여하는 종목을 조사하였더니 줄다리기에 참여하는 학생은 \\(17\\)명, 단체 줄넘기에 참여하는 학생은 \\(15\\)명이었다. 이때 줄다리기와 단체 줄넘기에 모두 참여하는 학생 수의 최댓값과 최솟값을 구하시오.",
+      "answer": "최댓값 15, 최솟값 2",
+      "solution": [
+        "모두 참여하는 학생 수의 최댓값은 15",
+        "\\(17+15-x\\le30\\)에서 \\(x\\ge2\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0768",
+      "num": 768,
+      "number": "0768",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{1,\\,2,\\,3,\\,4,\\,5,\\,6\\}\\)의 두 부분집합\n\\(A=\\{1,\\,3,\\,6\\},\\ B=\\{3,\\,4,\\,5\\}\\)\n에 대하여 다음 중 옳은 것은?",
+      "choices": [
+        "\\(A\\cap B=\\{2,\\,3\\}\\)",
+        "\\(A^C=\\{2,\\,3,\\,4,\\,5\\}\\)",
+        "\\(A-B=\\{1,\\,3,\\,6\\}\\)",
+        "\\(A-B^C=\\{3\\}\\)",
+        "\\(A\\cup B=\\{1,\\,2,\\,3,\\,4,\\,5,\\,6\\}\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(A-B^C=\\{3\\}\\)",
+      "solution": [
+        "\\(A-B^C=A\\cap B=\\{3\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0769",
+      "num": 769,
+      "number": "0769",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 10 이하의 자연수}\\}\\)의 두 부분집합\n\\(A=\\{x\\mid x\\text{는 6의 약수}\\},\\ B=\\{2,\\,3,\\,5,\\,7\\}\\)\n에 대하여 보기에서 옳은 것만을 있는 대로 고른 것은?\n|보기|\nㄱ. \\(5\\notin A\\cap B\\)\nㄴ. \\(n(B-A)=2\\)\nㄷ. \\(U\\)의 부분집합 중 집합 \\(A\\cup B\\)와 서로소인 집합의 개수는 \\(16\\)이다.",
+      "choices": [
+        "ㄱ",
+        "ㄷ",
+        "ㄱ, ㄴ",
+        "ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄷ"
+      ],
+      "correct": 4,
+      "answer": "ㄱ, ㄴ, ㄷ",
+      "solution": [
+        "\\(A=\\{1,2,3,6\\}\\)",
+        "ㄱ. \\(5\\notin A\\) (참)",
+        "ㄴ. \\(B-A=\\{5,7\\}\\) (참)",
+        "ㄷ. \\((A\\cup B)^C=\\{4,8,9,10\\}\\)의 부분집합 16개 (참)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0770",
+      "num": 770,
+      "number": "0770",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 8 이하의 자연수}\\}\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(A\\cap B=\\{2,\\,5\\},\\ A\\cap B^C=\\{4,\\,7\\},\\ A^C\\cap B^C=\\{1\\}\\)\n일 때, 집합 \\(B-A\\)의 모든 원소의 합은?",
+      "choices": [
+        "\\(14\\)",
+        "\\(15\\)",
+        "\\(16\\)",
+        "\\(17\\)",
+        "\\(18\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(17\\)",
+      "solution": [
+        "\\(B-A=U-\\{1,2,4,5,7\\}=\\{3,6,8\\}\\)",
+        "합은 17"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0771",
+      "num": 771,
+      "number": "0771",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 20 이하의 자연수}\\}\\)의 두 부분집합\n\\(A=\\{1,\\,3,\\,a-1\\},\\ B=\\{a^2-4a-7,\\,a+2\\}\\)\n에 대하여 \\((A\\cap B^C)\\cup(A^C\\cap B)=\\{1,\\,3,\\,8\\}\\)일 때, 상수 \\(a\\)의 값은?",
+      "choices": [
+        "\\(5\\)",
+        "\\(6\\)",
+        "\\(7\\)",
+        "\\(8\\)",
+        "\\(9\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(6\\)",
+      "solution": [
+        "\\(a=6\\)이면 \\(A=\\{1,3,5\\}\\), \\(B=\\{5,8\\}\\)",
+        "\\((A-B)\\cup(B-A)=\\{1,3,8\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0772",
+      "num": 772,
+      "number": "0772",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 공집합이 아닌 두 부분집합 \\(X,\\ Y\\)에 대하여 \\(X\\subset Y\\)일 때, 다음 중 항상 옳은 것은?",
+      "choices": [
+        "\\(X\\cup Y=X\\)",
+        "\\(X\\cap Y=Y\\)",
+        "\\(X^C\\subset Y^C\\)",
+        "\\(X\\cap Y^C=\\varnothing\\)",
+        "\\(Y\\cap X^C=\\varnothing\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(X\\cap Y^C=\\varnothing\\)",
+      "solution": [
+        "\\(X\\subset Y\\)이면 \\(X-Y=X\\cap Y^C=\\varnothing\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0773",
+      "num": 773,
+      "number": "0773",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)의 공집합이 아닌 두 부분집합 \\(A,\\ B\\)에 대하여 \\(A-B=A\\)일 때, 항상 옳은 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(A\\cap B=\\varnothing\\)\nㄴ. \\(B-A=\\varnothing\\)\nㄷ. \\(A\\subset B\\)\nㄹ. \\(B\\subset A^C\\)",
+      "answer": "ㄱ, ㄹ",
+      "solution": [
+        "\\(A-B=A\\)이면 \\(A\\cap B=\\varnothing\\), 즉 \\(B\\subset A^C\\)",
+        "\\(B-A=B\\ne\\varnothing\\)이므로 ㄴ은 거짓"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0774",
+      "num": 774,
+      "number": "0774",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "자연수 전체의 집합 \\(U\\)의 두 부분집합\n\\(A=\\{1,\\,2,\\,4,\\,8,\\,16\\},\\ B=\\{x\\mid x^2-4x+3=0\\}\\)\n에 대하여\n\\(n(X)=2,\\ X-(A-B)=\\varnothing\\)\n을 만족시키는 \\(U\\)의 모든 부분집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "6",
+      "solution": [
+        "\\(B=\\{1,3\\}\\), \\(A-B=\\{2,4,8,16\\}\\)",
+        "\\(X\\subset A-B\\), \\(n(X)=2\\)이므로 \\({}_4\\mathrm{C}_2=6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0775",
+      "num": 775,
+      "number": "0775",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 오른쪽 벤 다이어그램의 색칠한 부분이 나타내는 집합과 항상 같은 것은?",
+      "choices": [
+        "\\((A\\cup B)^C\\)",
+        "\\((A\\cap B)\\cup B^C\\)",
+        "\\((A-B)\\cup A^C\\)",
+        "\\((A^C\\cup B)\\cap A\\)",
+        "\\((A\\cap B)\\cup(A\\cup B^C)^C\\)"
+      ],
+      "correct": 2,
+      "answer": "\\((A-B)\\cup A^C\\)",
+      "solution": [
+        "색칠한 부분은 \\((A\\cap B)^C\\)",
+        "\\((A-B)\\cup A^C=(A\\cap B^C)\\cup A^C=A^C\\cup B^C\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCACCAK8DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6mLY603d7frXnPxX8a6rpd7pXhPwy6R65rJYi4cbltIF+/Jj19K4e4+HtpnzNT8XeKL+7/wCWsqXrxhj7AcAV5eJxkKLtI7sNgp1ldHv2aQvjr0rwL/hX2m3EQI8TeMI1Hb+03xXQeCdKj8GNdGz1nV75Jhu2385l2kc8Zrl/tOk9EdEsqqROi8NePdc17x/4g8Oto9nFp+iuiNerMS0hYZA244OKvW3ibxFc/EC80NNNsDo1rCkrXnnHzdzA/LtxjtXl/wAH9ZuJfDOt+IZrlYrzUtXmmuHkP3QuAqn0wO1bXhqe+1G21/Uri6kifWpSqSRna6xKu1SpHT1qqmYxhKzCOWzaueyZP/180BjjpXhUvwz014ireJfF3/gzkqvD8M9FQD/if+LmbP3hqkg/rUrNKPcFldTue+5NGT/k14PL8OdPZQD4n8ZBD0A1STFRL8PtLjXEXinxnECO2qyc01mtHuH9lVO579uPoaN59DXgC/DjTw+//hLfGDHrk6m+asHwFDKNieOPGaKOqf2i3+FV/alLuJ5VUXU93DHuDS7q8HHgSKNgkfjnxqm4f9BFj/MUsPw5hjYufG/jRm9RqTDH6U/7Updxf2ZUPdi3HQ59KRWyOQR9a8Euvh5BId8njbxpKR/e1Jhj8gKT/hW1jdABvFvjFsdjqb0v7Vo9xrK6tr3PfNzc/L+tKGJrwR/htpkYEZ8S+MgD3GrSYp8fwr0NUOdc8Vkn+L+1JMmk80o9w/sup1Z7xuOeho3gdTXgEPwv8OiZlbVvFbSf3v7UkBH60Xfwv0SMbn1/xgVz31WQ4p/2rR7i/supc9+8091wKkBzXzzc+Gdd8LWEuteB/FWvSXlkhnbTdTuTcQ3aDkrhuQcdK9o8DeKoPG3hLSvENvGYkv4BKY+uxujL+BBFd1CvGtHmicdfDyoytI818aMF+PmnE4yvhyZlPofNPNQmVpMrnOT+dO8bgn4+ad/2Lk3/AKNNJAmZB9ea+bzv+KkfT5LpTuWbfKptqeDcjblUA/ShI+OKkCYrxrWPTlK5jnwVoTXc10to8Znk82WNJWWN37kqDjmtlgiokcaBFQYUDgAU8JmgoFxVubluYqyGeYRkHqRUSI4OcZ9KnEat1p7CKCMySsEjQbmYnoPWpihuaQhjZoV3r8xHQVA1uFxntxXN+F/E2s6v8SrrSbkIui3WlG+sU2/MQrBd2fc5rsZo13FV5xxmtqtD2dm+phSxCbcTPdWIAUd6RUKNu61b8sEHbSmEDgj8azOn2iIMfOG9KV2OTzwOvFWI4QWxkHnB9q4uz1DxHq/j7xDolrrFjbaZpcUT75IAWRnGcZzzjmuijRdVO3QxnXjHc6e6OI88Y9ucUsLMseRWJ4C1i88U6RqB1BopXsb+S0ju4FKx3SDGGUenOK6AQGNdvpWNWnKnLlkaU60ZxIJ3LKDt5BqeGUtGpNHlbhgj8KVYtoxjisym01YryDbPuUYB6mlvmL22Bzk1OYVI5FP8seUBikwc1oVtPlO7G0f6t+3+yat/s2MzfCLSd2cLLcAc9vOam2VsBKSMklW4/A0fs18fCmyTpsu7pf8AyM1fTZG/ckjwM6s2mjJ8bA/8NAaX6Hw7N/6NNSxRLvJPc1F41/5OD0nPQeHZv/Rpqyfv4HrXJnf8VHZk7/dFleBTgMmolOe9TIex/OvEep6ctCRRgY7npVTW9V0zw9pz6hq15Ha2685Y/M3so7mqfijxTZ+EdLW8kja6vbhhDZWkf355T2A9PU1k6H4DlvL1PEvjl11DWG+aCy629iOyhehb3Oa66GHjy89Tb8zinVd7RKUXizxf4rz/AMIf4dW2sT93UdVygceqp1xVrWLu+1iSx8EPqdqusTwedqE0I+UIMZVfc/yrtWunOACFUdFXgCoY7a0S6N4LWAXOMecEG/H1rR16e0Y2Qck92cnbTpo3xy0aC6u4ir+HpLaMgYwwkGBj8Cabdy/Ezw1cTTPZad4p00OxAgbyblUz2HQkCuultbKa4S6ks7d7lPuzFAXX8asRSSvLiNju9M1o8YpcsXG5gsO03O5z/hLxro3iuZ7W1M1pqcY/faddr5cyevB6j6Zqp4n8f6Zod2dNs7efWNXzxY2fzFT/ALZ6LWV4s8Pw/F/xRD4f8PBLafSW8y/8RxZDwNggQRkY3E9Tzxipfhfp0Hgi+vfBGq2Udr4kiLzR3zZP9rRE5Eik/wAQHVc12Sy+EYe2S+Rzxxt58hb0TU/Gi3J1fxPb6Tomiwo0j2+7fL0OMtnAPTtXH+GLTw3qfgTxF4i1nUGW51u4uJiIpiJFRWIRQBz2/WvWbyOO5RoLqFJ4j95JBuB+o71Uj0bSEKvHpVlGV4G2IAAfSuOGLSi9LHY6Llqzk/C9l4wk+F/h9NIey03U4Vw8V1FhZo+cbvQkYzQPiDqfhyVY/HXhmbTIi23+07M+da+mTjlea7p5SxyTnAx9KBMs0bwTxpPE4Kukg3Aj3BqHioSbU46MfsZRXukdq9ve2sd5YzxXNtMMpLE25W+hqQxnFcBqGhXvwzuJvEfhGOW40Zm3aloeSQiE8yQ+hHpXeaZqthrmk2uraXOLizu0DxuOo9QR2I6YrOth1Fe0g7oUKzvyy3F2460uOMU9hzTNwPeuRo6U7kluAGP+6f5Gq37No/4tZaAf8/l3/wCjmqzAwBY+it/I1X/ZuH/Fq7Jv711dN/5GavpMj+GR4ub7IxfHLY/aD0QY6+Hp/wD0YasQnJzUHjkE/tBaDj/oX7jP/fZq1DFtzzxmuXOv4q9Dtyd/uywmMZqZXjhjeaVgkUamR2PQKBkk1Wyqd65v4o38sHhGPSbQkXWt3MdhHjrtc/N+ma8zD0+eaiehXlaNyr4FifxdrV1491GP90pa10eFhxHGDgyAeretdxJM7tuJyait7CHR7O20u3VUgtIliUL04HX+v40pA496uvV55WWyM6MFa7HA01mpAfWjr2rna7G4IxDe1YnjzVrvTtKttL0Z8a5rsws7NcZ2A43yfRQSa2gP3ijBwSBVPwbbL4l+MOralIN9t4Ys0srfI48+UbpCPcAAV6OV0PaVLvoefmNb2cNDvPBPg3T/AAF4bttD09MiMb5pTy08p5Z2Pck1j/FfwNJ4y0CO40thB4g0l/tmmXAHIkXnYT/dYAjFduRTThCD75r6dabnzN3e/U8l8OeJ08ZeG7XW4oPJnfMF3AesE6cOp/EfrWhvcLg1hQWo8LfFzxNoEaBbTW7ddatlHAEg+WUAe5Ga21xt5HNfL4+kqdVpbM+owFX2lJXDLbTg4OabGWbJB+tJgEe1Kuedlee1c9C2hNFMUl3A5B6qe/GK4nT8fDnx2ulJmLw54ocvbKPu2d53UegbsPeuwbhua574maO+ueAdQMGReabjULRx95ZI+ePwzXVg6nv+zlszjxdNcvOuh10imNinORxVVWwr84NLo2rL4h8OaXrK4zeWkcrY/vEc/rmmwoTC+eu4muarD2cnEujLmjdklsxZWBb+Fs/lTv2cMf8ACqdPx0+03WP+/wA9NtVUu+OpVh+hp/7N4/4tPpv/AF8XX/o56+hyT4ZHk5z0Mbx0MftAeHWBwW0K5U/TcavKuOKz/Hn/ACcF4d9tDuP/AEI1pMea5c6/iR9Dpyj+GHlg1yni3/SfiL4DsRj5Jp7kjt8qcV1o5rkvFwNp8RPAV+cbZJ57Qn1LJxXFgV+8+R24r4TsJ8vcyOQeTxRjipbldkxBOSKiycVy9WaQfuoZ+BpRRmk4FSzQmt+ZkGf4gKi+BG25svFmo4+a71+5z7hdq1Ja5+0JzjJqL4Ct5Vj4tsDjfa+IboEezbSK93JdWzxc3+A9QxxUbrmpaCMgV7fS54CdmeRfFCJLX4r/AA+vFGJZ1vbR2HUr5YYD86uzt+8IXjBIqt8T3S4+LPgG1HL28d7dMB2XywoP51Yb53LY6mvBziynFH0WUfA2MCsBjNOQFQaXHFNrxz2NwPzNmrMaiWCa3IBE0TxkHoQVNQDrUskwtLS5uWIxBC8nPspNXT0mmjGt8LTOT+DtxJL8MNKgf71pJPa5/wByRv6V1aqwBrmPhDbPb/DPTHkADXUk10Po7kiurHQ1rjUnWbMMPpCwtsNrsf8AZP8AI0n7OQK/CjTfee6P/kd6db5DMf8AZP8AI0v7O3Pwn0r3luT/AOR3r2cl+GR5ecdDA8djP7Qfh3/sB3H/AKEa02IBwOazfHpI/aA8M4OP+JLc/jyavtKrN0xXNnX8Reh1ZR/DJFHNcr8WLCeXwlHq9oha70O6j1CMDrtU/MB+FdSrDtViNIp45YJ0EkMyNG4PRlIwa8vD1PZ1Ez0MRHmiMTUINX0+z1S2IMF7CkysvOARn/61IOnNcT4DuX8Ka5efDjVHKrGWudGmbpLATnywfVTmuzEDxTsC3A6D0rbE0eSbtszPDTTjbsOIpMdKcaAua5tDouLGQsgYdcis3wTcL4Z+M+taXJ8tr4ms01C39DNF8sij3IOfwq4+4Soo4Hc1l+N9E1DU9Js9X0RQfEGgTi9sececB9+L6MuRXo5TW9nVs9medmVHnp3R7RjmlxnFYPgjxlp3j3w3aa7pj/u51xJGfvQyD7yN7g5rI+KfjseCvDp+yL9o1rUG+yadajlpZW6HHoM5Jr6Zqx8wotvlOLiuP+Em+LniTXIyHs9HtF0eBuo80ndJj88GtcrgnJql4X0P/hE/DtvpjyedesTcXsx6yzucsSfr/Kr7jKk18nj6vtax9XgaXs4WI9/OByPWio4kGNyHgmplGK5Gd9wArnPibqkmneDLq1t+bvVGWxgXOCWkOD+Qya6ZB83zEKgBJYngAcn9K4fRJD8QPGp14rnQtCLQ2Oek9x/FIPUDoK6MPGz9o9kc9aV9Edtp+nxaLo+n6XEAEs7dIcD1Awf1qcfdpjOXYk9+aXPFcspubcmOEOVWHxkAOf8AZY/oaP2dRn4TaP8A9dLn/wBHPSRYKv8A7jfyNS/s84/4VLohHrP/AOjnr6LJfhkeNm+yOe8fgN8fvCwHX+xrrP5mraplGyeQeKq+Oxn9oHwyDj/kCXR/U1osi7jgYrlzr+JH0OrJ3+7GxDAqdG2nINRqKGOTx2rxUmetLVmX418KWvjTToY/ONlqtm3m2F9H96GQdBn+6e4rL8MeP2nvl8NeMYRpXiOL5d7/ACw3oH8aN79ce9dYpyuD0NUfEHhzR/Fll9i1uzjuEX/VydJIT6qw5FehTrxcfZ1Fp+RwzouL5omm8RQncuO9RqdxOK4eHwz488JDZ4d8QWmuaaoyllqoIkQegcdfxp8PjrxJZjbqnw41pZB957J1lQ/Sh4Rv+G7oqNb+Y7J8CQEnFXIpDFiRCc54x39q4A/ELUpmK2Xw78RSz46ThYwPx5pfs/xO8TqI3On+FLJ+HKnzbgr6expwwsou8nYU6qasVvEvif8A4U54sTXfDqpdxa1Js1Hw6jYeSXBxNGAPlPrxjmtD4e3b+Oru4+IGr3cN1qcheC0sFbI0uLJGwr/fPc1reF/A2jeEZTeQ+bqGqPzJf3bb5Ce+Cen4VS174dWOqXx1jRL+bw5rZO43VoPklP8Atp0Nd7xsZQ9i38zhWESl7Sx00m9mLEhh60yTISuMbVfiX4ewNQ0Gw8TW68efp0vlTEepU8Z9qQ/Ee9Zdkvw98VI/90RKQT9f61wPBzezud8cQup2EKqUyMCka7hs4ZJ7ySO3gjBLTSsFUAVxo8SeO9U+TSPBR0vjmfVLgAL9FFOtvhnda1dJf+ONafVip3Jp8HyWyn3HehYdR1mypVW1oVbvV734q3D6R4eM9n4ajbbfaoQVN0veOL2967qysLLR9Pg03ToFgtLZdkaAdv8AGpY0jt7dLS3ijgt4hhIolCqo+gpSMis69XmXJDRDp0+shB1pw70hFA45rn5UjYeh2xTN6ROf/HTVr9nxcfCPQfdZj/5GeqfW3uTkf6iTj/gJq/8AAAD/AIVF4dI7xSH/AMivXv5N8Mjwc46I5zxxGT+0B4YbGA2iXYB+h/8Ar1b3YYj0PNXfi34V1i5vdH8aeGIftWraEZA9nnH2u3cDfGD/AHuMiuCl+Lnhwvm7sPEFhcNy8EunuSh7jI9KWaYSpVlGUEXleJhCLUmdoD+VKFGM1xi/FvwiQSbnUlHobCQf0qJ/jJ4QXgXGqMB3Fi+K8n6jW/lPV+t0u53YIx1pCQPxrjR8WfCWxXFzqOCM82En+FQt8YPCBYL52osT2WzfP5U/qdb+UPrNJ9TuDhiG6kdD6U7zZBwJG/OuMT4r+GhGT5esqB3Onyc1Xf4weFww41g9sLYvVLB1ukWQ8RR7neiaUjBdj60b25yTz15ri0+K/hoLuZNZUdRu0+TmkHxc8OO21bbWz7iwej6pW7MPrFLudmW6ikHUfpXHH4seGYm/eR6yv10+T/Co4vjJ4TmkMajWSw9NPc/ypfUqv8ofWqW1ztgWX7rEfSkM9xgjznx9a4yf4v8AhWJckauT6f2fID+tNj+LXhx4xJ9m14Kf4v7Ocj9KawldaJMXt6PVnaeZIw+ZyeMZpVHYd64n/hbnh5ztitNflPT5NOc08/E/TUIP9jeJSvc/2c9P6nW6oaxNLoztAMU/jHSuPh+JtnOP3PhrxXIP7w01sUv/AAsa3LBB4a8Ulz2GntT+p1f5Q+tU31OsZsDNRmQbfauVl+IUSBvN8MeKo8dM6c3NCePYJIS58NeJ8Y4AsG5rOWErfymir097nTGQJa3bn7q20pJ6Y+Q1sfAAFfg94Zzz/o7Hp/00avOJb7xP8Qbd9A8M+G9S02G6/dXmp6inlCKP+IKOpOK928M6Fa+GNAsNFshi3sYFhT3AHX8ete9ldCdKD51ueBmtaNSS5WXT9z/gOaBBE6hmjRm9SoJoor0onmLYGtLc9YIj/wAAFRGwtOf9Fg/79iiigsl+zQbNvkx4HbaKhNjaFgTbQE+vliiipGifyIgvESD/AICKabaAjmGM/VRRRTJHCGLb/q0/75FJ9mgyD5MefXaKKKgYvkxNwY0P1UU0QRK/ESD6KKKKcRCSQxOfmjRvqoNHlRou1UVR6AYoopMoeIoxghFB+lV5Sdx570UUmJbisSrgAkZ9KkTk80UUIXUkfoKgX7340UU5BDYcrHHU/eP86sCiitF8JnLc/9k="
+      ],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0776",
+      "num": 776,
+      "number": "0776",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 공집합이 아닌 서로 다른 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(\\{(A-B)\\cup(A\\cup B)^C\\}\\cup A^C=B^C\\)\n일 때, 두 집합 \\(A,\\ B\\)의 포함 관계를 벤 다이어그램으로 바르게 나타낸 것은?",
+      "choices": [
+        "그림 1",
+        "그림 2",
+        "그림 3",
+        "그림 4",
+        "그림 5"
+      ],
+      "correct": 0,
+      "answer": "그림 1",
+      "solution": [
+        "\\((A-B)\\cup(A\\cup B)^C=B^C\\)이므로 좌변은 \\(B^C\\cup A^C\\)",
+        "\\(B^C\\cup A^C=B^C\\)에서 \\(A^C\\subset B^C\\), 즉 \\(B\\subset A\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0777",
+      "num": 777,
+      "number": "0777",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합 \\(A=\\{x\\mid x\\text{는 18의 양의 약수}\\}\\), \\(B=\\{x\\mid x\\text{는 }k\\text{의 양의 약수}\\}\\)에 대하여 \\(A\\cap B=\\{x\\mid x\\text{는 9의 양의 약수}\\}\\)일 때, 다음 중 자연수 \\(k\\)의 값이 될 수 있는 것은?",
+      "choices": [
+        "\\(6\\)",
+        "\\(12\\)",
+        "\\(27\\)",
+        "\\(54\\)",
+        "\\(90\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(27\\)",
+      "solution": [
+        "\\(A\\cap B\\)는 18과 \\(k\\)의 공약수의 집합이므로 18과 \\(k\\)의 최대공약수가 9",
+        "\\(k=27\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0778",
+      "num": 778,
+      "number": "0778",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "세 집합 \\(A=\\{x\\mid x^2-4x-5<0\\}\\), \\(B=\\{x\\mid x^2-5x+6>0\\}\\), \\(C=\\{x\\mid x^2-7x+10\\le0\\}\\)에 대하여 집합 \\((A\\cap B)\\cup C\\)의 원소 중 정수의 개수를 구하시오.",
+      "answer": "6",
+      "solution": [
+        "\\(A=\\{x\\mid -1<x<5\\}\\), \\(B=\\{x\\mid x<2 \\text{ 또는 } x>3\\}\\), \\(C=\\{x\\mid 2\\le x\\le5\\}\\)",
+        "\\((A\\cap B)\\cup C=\\{x\\mid -1<x\\le5\\}\\), 정수는 6개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0779",
+      "num": 779,
+      "number": "0779",
+      "diff": "top",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 연산 \\(\\circledcirc\\)를\n\\(A\\circledcirc B=(A^C\\cup B)\\cap(A\\cup B^C)\\)\n라 할 때, 다음 중 \\((A\\circledcirc \\varnothing)\\circledcirc (B\\circledcirc U)\\)와 항상 같은 집합은?",
+      "choices": [
+        "\\(A-B\\)",
+        "\\(B-A\\)",
+        "\\(A^C-B\\)",
+        "\\(B^C-A\\)",
+        "\\((A-B)\\cup(B-A)\\)"
+      ],
+      "correct": 4,
+      "answer": "\\((A-B)\\cup(B-A)\\)",
+      "solution": [
+        "\\(A\\circledcirc\\varnothing=A^C\\), \\(B\\circledcirc U=B\\)",
+        "\\(A^C\\circledcirc B=(A\\cup B)\\cap(A^C\\cup B^C)=(A-B)\\cup(B-A)\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0780",
+      "num": 780,
+      "number": "0780",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A,\\ B\\)에 대하여\n\\(n(A)=20,\\ n(B)=17\\),\n\\(n(A\\cup B)=29\\)\n일 때, 오른쪽 벤 다이어그램에서 색칠한 부분이 나타내는 집합의 원소의 개수를 구하시오.",
+      "answer": "8",
+      "solution": [
+        "색칠한 부분은 \\(A\\cap B\\)",
+        "\\(20+17-29=8\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0781",
+      "num": 781,
+      "number": "0781",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여\n\\(n(U)=30,\\ n(A)=16,\\ n(B)=18\\),\n\\(n(A-B)=12\\)\n일 때, 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(n(A\\cap B)=4\\)",
+        "\\(n(A\\cup B)=30\\)",
+        "\\(n(A^C)=14\\)",
+        "\\(n(B-A)=12\\)",
+        "\\(n(A^C\\cup B)=18\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(n(B-A)=12\\)",
+      "solution": [
+        "\\(n(A\\cap B)=16-12=4\\)이므로 \\(n(B-A)=18-4=14\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0782",
+      "num": 782,
+      "number": "0782",
+      "diff": "top",
+      "type": "mc",
+      "question": "두 자연수 \\(k,\\ m\\,(k\\ge m)\\)에 대하여 전체집합\n\\(U=\\{x\\mid x\\text{는 }k\\text{ 이하의 자연수}\\}\\)\n의 두 부분집합 \\(A=\\{x\\mid x\\text{는 }m\\text{의 약수}\\}\\), \\(B\\)가 다음 조건을 만족시킨다.\n(가) \\(B-A=\\{4,\\,7\\},\\ n(A\\cup B^C)=7\\)\n(나) 집합 \\(A\\)의 모든 원소의 합과 집합 \\(B\\)의 모든 원소의 합은 서로 같다.\n집합 \\(A^C\\cap B^C\\)의 모든 원소의 합은?",
+      "choices": [
+        "\\(18\\)",
+        "\\(19\\)",
+        "\\(20\\)",
+        "\\(21\\)",
+        "\\(22\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(22\\)",
+      "solution": [
+        "\\(n(A\\cup B^C)=k-n(B-A)=7\\)에서 \\(k=9\\)",
+        "원소의 합이 같으므로 \\(A-B\\)의 원소의 합은 \\(4+7=11\\), 따라서 \\(m=6\\)",
+        "\\(A=\\{1,2,3,6\\}\\), \\(B=\\{1,4,7\\}\\)",
+        "\\(A^C\\cap B^C=\\{5,8,9\\}\\), 합은 22"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0783",
+      "num": 783,
+      "number": "0783",
+      "diff": "mid",
+      "type": "mc",
+      "question": "\\(100\\) 이하의 자연수 중에서 \\(5\\)의 배수도 아니고 \\(7\\)의 배수도 아닌 자연수의 개수는?",
+      "choices": [
+        "\\(65\\)",
+        "\\(68\\)",
+        "\\(71\\)",
+        "\\(74\\)",
+        "\\(77\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(68\\)",
+      "solution": [
+        "\\(100-(20+14-2)=68\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0784",
+      "num": 784,
+      "number": "0784",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "어느 회사에서 소비자 \\(100\\)명을 대상으로 \\(A\\), \\(B\\) 두 제품의 사용 여부를 조사하였더니 \\(A\\) 제품을 사용하는 사람은 \\(39\\)명, \\(B\\) 제품을 사용하는 사람은 \\(52\\)명이었다. 이때 \\(A\\) 제품 또는 \\(B\\) 제품을 사용하는 사람의 수의 최댓값과 최솟값을 구하시오.",
+      "answer": "최댓값 91, 최솟값 52",
+      "solution": [
+        "\\(n(A\\cap B)\\)의 최솟값은 0, 최댓값은 39",
+        "\\(91-n(A\\cap B)\\)이므로 최댓값 91, 최솟값 52"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0785",
+      "num": 785,
+      "number": "0785",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{1,\\,k^2-3k-1\\},\\ B=\\{2-k,\\,k-3\\}\\)에 대하여 \\(A\\cap B=\\{3\\}\\)일 때, 상수 \\(k\\)의 값을 구하시오.",
+      "answer": "-1",
+      "solution": [
+        "\\(3\\in A\\)이므로 \\(k^2-3k-1=3\\), \\(k=4\\) 또는 \\(-1\\)",
+        "\\(3\\in B\\)인 것은 \\(k=-1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0786",
+      "num": 786,
+      "number": "0786",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{x\\mid x^3+3x^2-x-3=0\\}\\),\n\\(B=\\{x\\mid x^2+ax+b=0\\}\\)\n에 대하여 \\(A-B=\\{1\\}\\)일 때, \\(a+b\\)의 값을 구하시오. (단, \\(a,\\ b\\)는 상수이다.)",
+      "answer": "7",
+      "solution": [
+        "\\((x+3)(x+1)(x-1)=0\\)에서 \\(A=\\{-3,-1,1\\}\\)",
+        "\\(B=\\{-3,-1\\}\\)이므로 \\(x^2+4x+3=0\\), \\(a+b=7\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0787",
+      "num": 787,
+      "number": "0787",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{1,\\,2,\\,3,\\,4\\},\\ B=\\{4y-3\\mid y\\in A\\}\\)에 대하여 \\((B-A)\\cap X=X\\)를 만족시키는 집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "8",
+      "solution": [
+        "\\(B=\\{1,5,9,13\\}\\), \\(B-A=\\{5,9,13\\}\\)",
+        "\\(X\\subset B-A\\)이므로 \\(2^3=8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    },
+    {
+      "id": "0788",
+      "num": 788,
+      "number": "0788",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "어느 중국 음식점에서 \\(30\\)명의 손님을 대상으로 짜장면과 짬뽕의 선호도를 조사하였더니 짜장면을 좋아하는 손님은 \\(18\\)명, 짬뽕을 좋아하는 손님은 \\(13\\)명, 짜장면과 짬뽕 중 어느 것도 좋아하지 않는 손님은 \\(6\\)명이었다. 이때 짜장면만 좋아하는 손님의 수를 구하시오.",
+      "answer": "11",
+      "solution": [
+        "\\(n(A\\cup B)=30-6=24\\)",
+        "짜장면만 좋아하는 손님은 \\(24-13=11\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "06 집합의 연산"
+    }
+  ]
+}

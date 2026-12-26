@@ -1,0 +1,1725 @@
+{
+  "id": "m1_2612_s2_tb_senmath_05_set_q0553-0634",
+  "title": "집합의 뜻과 표현 0553~0634",
+  "unit": "II. 집합과 명제 - 05 집합의 뜻과 표현",
+  "category": "textbook",
+  "examType": "workbook",
+  "source": "쎈 라이트 공통수학2 B·실전 p.82~93",
+  "group": "쎈 라이트 공통수학2",
+  "grade": "m1",
+  "semester": "s2",
+  "problems": [
+    {
+      "id": "0553",
+      "num": 553,
+      "number": "0553",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 집합인 것은?",
+      "choices": [
+        "큰 자연수의 모임",
+        "\\(3\\)에 가까운 유리수의 모임",
+        "농구를 잘하는 사람의 모임",
+        "미술에 소질이 있는 학생의 모임",
+        "키가 \\(170\\,\\mathrm{cm}\\) 이상인 사람의 모임"
+      ],
+      "correct": 4,
+      "answer": "키가 \\(170\\,\\mathrm{cm}\\) 이상인 사람의 모임",
+      "solution": [
+        "'키가 170 cm 이상'은 기준이 분명해 대상을 정할 수 있다.",
+        "나머지는 '큰', '가까운', '잘하는', '소질'의 기준이 분명하지 않다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0554",
+      "num": 554,
+      "number": "0554",
+      "diff": "low",
+      "type": "mc",
+      "question": "다음 중 집합이 아닌 것은?",
+      "choices": [
+        "짝수인 소수의 모임",
+        "목소리가 큰 사람의 모임",
+        "우리나라 국경일의 모임",
+        "신발 사이즈가 \\(240\\,\\mathrm{mm}\\) 이상인 사람의 모임",
+        "세계에서 가장 높은 건물의 모임"
+      ],
+      "correct": 1,
+      "answer": "목소리가 큰 사람의 모임",
+      "solution": [
+        "'목소리가 큰'은 기준이 분명하지 않으므로 집합이 아니다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0555",
+      "num": 555,
+      "number": "0555",
+      "diff": "mid",
+      "type": "mc",
+      "question": "\\(5\\)의 양의 배수의 집합을 \\(A\\), \\(6\\)의 양의 약수의 집합을 \\(B\\)라 할 때, 다음 중 옳은 것은?",
+      "choices": [
+        "\\(1\\in A\\)",
+        "\\(6\\in A\\)",
+        "\\(30\\notin A\\)",
+        "\\(2\\in B\\)",
+        "\\(4\\in B\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(2\\in B\\)",
+      "solution": [
+        "\\(A=\\{5,\\,10,\\,15,\\,\\cdots\\}\\), \\(B=\\{1,\\,2,\\,3,\\,6\\}\\)",
+        "따라서 \\(2\\in B\\)가 옳다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0556",
+      "num": 556,
+      "number": "0556",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "이차부등식 \\(x^2-2x-15>0\\)의 해의 집합을 \\(A\\)라 할 때, 옳은 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(-4\\notin A\\)\nㄴ. \\(0\\in A\\)\nㄷ. \\(7\\notin A\\)\nㄹ. \\(10\\in A\\)",
+      "answer": "ㄹ",
+      "solution": [
+        "\\((x+3)(x-5)>0\\)에서 \\(A=\\{x\\mid x<-3 \\text{ 또는 } x>5\\}\\)",
+        "\\(-4\\in A,\\ 0\\notin A,\\ 7\\in A,\\ 10\\in A\\)이므로 옳은 것은 ㄹ이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0557",
+      "num": 557,
+      "number": "0557",
+      "diff": "mid",
+      "type": "mc",
+      "question": "정수 전체의 집합을 \\(Z\\), 유리수 전체의 집합을 \\(Q\\), 실수 전체의 집합을 \\(R\\)라 할 때, 다음 중 옳지 않은 것은? (단, \\(i=\\sqrt{-1}\\))",
+      "choices": [
+        "\\(\\sqrt{9}\\in Z\\)",
+        "\\(\\sqrt{8}\\notin Q\\)",
+        "\\(\\dfrac{i}{3}\\notin Q\\)",
+        "\\(\\sqrt{2}+1\\in R\\)",
+        "\\(i^3\\in R\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(i^3\\in R\\)",
+      "solution": [
+        "\\(i^3=-i\\)는 실수가 아니므로 \\(i^3\\notin R\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0558",
+      "num": 558,
+      "number": "0558",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(A=\\left\\{\\begin{pmatrix}3a&3b\\\\4c&0\\end{pmatrix}\\middle|\\,a,\\ b,\\ c\\text{는 정수}\\right\\}\\)에 대하여 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(\\begin{pmatrix}3&6\\\\4&0\\end{pmatrix}\\in A\\)",
+        "\\(\\begin{pmatrix}6&12\\\\12&0\\end{pmatrix}\\in A\\)",
+        "\\(\\begin{pmatrix}0&3\\\\-4&0\\end{pmatrix}\\notin A\\)",
+        "\\(\\begin{pmatrix}-9&8\\\\12&0\\end{pmatrix}\\notin A\\)",
+        "\\(\\begin{pmatrix}-18&0\\\\-18&0\\end{pmatrix}\\notin A\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(\\begin{pmatrix}0&3\\\\-4&0\\end{pmatrix}\\notin A\\)",
+      "solution": [
+        "\\(\\begin{pmatrix}0&3\\\\-4&0\\end{pmatrix}\\)은 \\(a=0,\\ b=1,\\ c=-1\\)인 경우이므로 \\(A\\)의 원소이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0559",
+      "num": 559,
+      "number": "0559",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 오른쪽 그림과 같은 집합 \\(A\\)를 조건제시법으로 바르게 나타낸 것은?",
+      "choices": [
+        "\\(A=\\{x\\mid x\\text{는 6의 양의 약수}\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 12의 양의 약수}\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 18의 양의 약수}\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 12 이하의 3의 양의 배수}\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 12 이하의 6의 양의 배수}\\}\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(A=\\{x\\mid x\\text{는 12의 양의 약수}\\}\\)",
+      "solution": [
+        "원소가 \\(1,\\,2,\\,3,\\,4,\\,6,\\,12\\)이므로 12의 양의 약수의 집합이다."
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0560",
+      "num": 560,
+      "number": "0560",
+      "diff": "low",
+      "type": "mc",
+      "question": "다음 중 집합을 원소나열법으로 나타낸 것은 조건제시법으로, 조건제시법으로 나타낸 것은 원소나열법으로 나타낸 것으로 옳지 않은 것은?",
+      "choices": [
+        "\\(\\{x\\mid x\\text{는 9의 양의 약수}\\}\\) ➡ \\(\\{1,\\,3,\\,9\\}\\)",
+        "\\(\\{x\\mid x\\text{는 요일}\\}\\) ➡ \\(\\{\\text{월요일},\\,\\text{화요일},\\,\\cdots,\\,\\text{일요일}\\}\\)",
+        "\\(\\{50,\\,51,\\,52,\\,\\cdots\\}\\) ➡ \\(\\{x\\mid x\\text{는 50 이상의 자연수}\\}\\)",
+        "\\(\\{2,\\,4,\\,6\\}\\) ➡ \\(\\{x\\mid x\\text{는 6 이하의 짝수인 자연수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 100 미만의 5의 양의 배수}\\}\\) ➡ \\(\\{5,\\,10,\\,15,\\,\\cdots,\\,100\\}\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(\\{x\\mid x\\text{는 100 미만의 5의 양의 배수}\\}\\) ➡ \\(\\{5,\\,10,\\,15,\\,\\cdots,\\,100\\}\\)",
+      "solution": [
+        "100은 100 미만이 아니므로 \\(\\{5,\\,10,\\,15,\\,\\cdots,\\,95\\}\\)이어야 한다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0561",
+      "num": 561,
+      "number": "0561",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 집합 중 원소가 나머지 넷과 다른 하나는?",
+      "choices": [
+        "\\(\\{x\\mid x\\text{는 }0<x<10\\text{인 홀수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 홀수인 한 자리 자연수}\\}\\)",
+        "\\(\\{2x-1\\mid x\\text{는 5 이하의 자연수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 10보다 작은 45의 양의 약수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 2로 나누어떨어지지 않는 한 자리 자연수}\\}\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(\\{x\\mid x\\text{는 10보다 작은 45의 양의 약수}\\}\\)",
+      "solution": [
+        "10보다 작은 45의 양의 약수의 집합은 \\(\\{1,\\,3,\\,5,\\,9\\}\\)이다.",
+        "나머지는 모두 \\(\\{1,\\,3,\\,5,\\,7,\\,9\\}\\)이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0562",
+      "num": 562,
+      "number": "0562",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 유한집합인 것은?",
+      "choices": [
+        "\\(\\{1,\\,4,\\,9,\\,16,\\,25,\\,\\cdots\\}\\)",
+        "\\(\\{x\\mid x\\text{는 자연수}\\}\\)",
+        "\\(\\{x\\mid x^2=0\\}\\)",
+        "\\(\\{x\\mid x\\text{는 100보다 큰 짝수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 3으로 나누어떨어지는 자연수}\\}\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(\\{x\\mid x^2=0\\}\\)",
+      "solution": [
+        "\\(x^2=0\\)의 해는 \\(x=0\\)뿐이므로 \\(\\{0\\}\\)은 유한집합이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0563",
+      "num": 563,
+      "number": "0563",
+      "diff": "low",
+      "type": "mc",
+      "question": "다음 중 공집합이 아닌 것은?",
+      "choices": [
+        "\\(\\{x\\mid x\\text{는 }x^2<0\\text{인 실수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 3 이상 4 미만인 짝수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 1보다 크고 3보다 작은 소수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 9보다 크고 10보다 작은 자연수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 홀수인 6의 배수}\\}\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(\\{x\\mid x\\text{는 1보다 크고 3보다 작은 소수}\\}\\)",
+      "solution": [
+        "1보다 크고 3보다 작은 소수는 2이므로 \\(\\{2\\}\\)이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0564",
+      "num": 564,
+      "number": "0564",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A\\)에 대하여 집합 \\(B=\\left\\{x\\,\\middle|\\,-2\\le\\dfrac{1}{2}x-2<\\dfrac{3}{2},\\ x\\in A\\right\\}\\)일 때, 옳은 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. 집합 \\(A\\)가 자연수 전체의 집합이면 집합 \\(B\\)는 유한집합이다.\nㄴ. 집합 \\(A\\)가 정수 전체의 집합이면 집합 \\(B\\)는 무한집합이다.\nㄷ. 집합 \\(A\\)가 유리수 전체의 집합이면 집합 \\(B\\)는 유한집합이다.",
+      "answer": "ㄱ",
+      "solution": [
+        "\\(-2\\le\\dfrac12x-2<\\dfrac32\\)에서 \\(0\\le x<7\\)",
+        "ㄱ. \\(B=\\{1,\\,2,\\,\\cdots,\\,6\\}\\)이므로 유한집합 (참)",
+        "ㄴ. \\(B=\\{0,\\,1,\\,\\cdots,\\,6\\}\\)이므로 유한집합 (거짓)",
+        "ㄷ. 0 이상 7 미만의 유리수는 무수히 많다. (거짓)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0565",
+      "num": 565,
+      "number": "0565",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A,\\ B\\)에 대하여\n\\(A=\\{x\\mid x\\text{는 }x^2\\le50\\text{인 자연수}\\}\\),\n\\(B=\\{x\\mid x\\text{는 100보다 작은 11의 양의 배수}\\}\\)\n일 때, \\(n(B)-n(A)\\)의 값을 구하시오.",
+      "answer": "2",
+      "solution": [
+        "\\(A=\\{1,\\,2,\\,\\cdots,\\,7\\}\\)에서 \\(n(A)=7\\)",
+        "\\(B=\\{11,\\,22,\\,\\cdots,\\,99\\}\\)에서 \\(n(B)=9\\)",
+        "\\(n(B)-n(A)=2\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0566",
+      "num": 566,
+      "number": "0566",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(n(\\{0\\})=1\\)",
+        "\\(n(\\{3,\\,6,\\,9\\})-n(\\{3,\\,6\\})=1\\)",
+        "\\(n(\\{x\\mid x\\text{는 4의 양의 약수}\\})=3\\)",
+        "\\(n(\\{1\\})=n(\\{2\\})\\)",
+        "\\(n(\\varnothing)+n(\\{\\varnothing\\})=0\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(n(\\varnothing)+n(\\{\\varnothing\\})=0\\)",
+      "solution": [
+        "\\(n(\\varnothing)=0,\\ n(\\{\\varnothing\\})=1\\)이므로 \\(n(\\varnothing)+n(\\{\\varnothing\\})=1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0567",
+      "num": 567,
+      "number": "0567",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 4와 서로소인 한 자리 자연수}\\}\\)에 대하여 집합 \\(B=\\{x\\mid x^2-10x+16<0,\\ x\\in A\\}\\)일 때, \\(n(B)\\)를 구하시오.",
+      "answer": "3",
+      "solution": [
+        "\\(A=\\{1,\\,3,\\,5,\\,7,\\,9\\}\\)",
+        "\\((x-2)(x-8)<0\\)에서 \\(2<x<8\\)이므로 \\(B=\\{3,\\,5,\\,7\\}\\), \\(n(B)=3\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0568",
+      "num": 568,
+      "number": "0568",
+      "diff": "high",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{x\\mid x\\text{는 10보다 작은 2의 양의 배수}\\}\\),\n\\(B=\\{x\\mid x\\text{는 }k\\text{의 양의 약수}\\}\\)\n에 대하여 \\(n(A)=n(B)\\)일 때, 가장 작은 자연수 \\(k\\)의 값을 구하시오.",
+      "answer": "6",
+      "solution": [
+        "\\(A=\\{2,\\,4,\\,6,\\,8\\}\\)에서 \\(n(A)=4\\)",
+        "양의 약수가 4개인 가장 작은 자연수는 \\(k=6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0569",
+      "num": 569,
+      "number": "0569",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{1,\\,3\\},\\ B=\\{-2,\\,0\\}\\)에 대하여 집합 \\(X=\\{ab\\mid a\\in A,\\ b\\in B\\}\\)의 모든 원소의 합을 구하시오.",
+      "answer": "-8",
+      "solution": [
+        "\\(ab\\)의 값은 \\(-2,\\ 0,\\ -6,\\ 0\\)이므로 \\(X=\\{-6,\\,-2,\\,0\\}\\)",
+        "원소의 합은 \\(-8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0570",
+      "num": 570,
+      "number": "0570",
+      "diff": "low",
+      "type": "mc",
+      "question": "두 집합 \\(A=\\{a,\\,b,\\,c\\},\\ B=\\{d,\\,e\\}\\)에 대하여 집합 \\(X=\\{(x,\\,y)\\mid x\\in A,\\ y\\in B\\}\\)일 때, \\(n(X)\\)는?",
+      "choices": [
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)",
+        "\\(6\\)",
+        "\\(7\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(6\\)",
+      "solution": [
+        "\\(x\\)는 3가지, \\(y\\)는 2가지이므로 \\(n(X)=3\\times2=6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0571",
+      "num": 571,
+      "number": "0571",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{-3,\\,0,\\,3\\}\\)에 대하여 집합\n\\(X=\\{a^2+b^2\\mid a\\in A,\\ b\\in A\\}\\)\n를 원소나열법으로 나타내시오.",
+      "answer": "{0, 9, 18}",
+      "solution": [
+        "\\(a^2,\\ b^2\\)의 값은 0 또는 9이다.",
+        "\\(X=\\{0,\\,9,\\,18\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0572",
+      "num": 572,
+      "number": "0572",
+      "diff": "high",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{0,\\,1,\\,2,\\,4\\}\\)에 대하여 집합\n\\(X=\\{{}_a\\mathrm{C}_b\\mid a\\in A,\\ b\\in A,\\ a\\ne0,\\ a\\ge b\\}\\)\n일 때, \\(n(X)\\)를 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\({}_1\\mathrm{C}_0=1,\\ {}_1\\mathrm{C}_1=1,\\ {}_2\\mathrm{C}_0=1,\\ {}_2\\mathrm{C}_1=2,\\ {}_2\\mathrm{C}_2=1\\)",
+        "\\({}_4\\mathrm{C}_0=1,\\ {}_4\\mathrm{C}_1=4,\\ {}_4\\mathrm{C}_2=6,\\ {}_4\\mathrm{C}_4=1\\)",
+        "\\(X=\\{1,\\,2,\\,4,\\,6\\}\\)이므로 \\(n(X)=4\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0573",
+      "num": 573,
+      "number": "0573",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 두 집합 \\(A,\\ B\\)에 대하여 \\(A\\subset B\\)인 것은?",
+      "choices": [
+        "\\(A=\\{1,\\,2,\\,3,\\,4\\},\\ B=\\{1,\\,2,\\,3\\}\\)",
+        "\\(A=\\{a,\\,b,\\,c\\},\\ B=\\{a,\\,b,\\,d\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 9의 양의 약수}\\}\\), \\(B=\\{x\\mid x\\text{는 3의 양의 약수}\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 5의 양의 배수}\\}\\), \\(B=\\{x\\mid x\\text{는 10의 양의 배수}\\}\\)",
+        "\\(A=\\{2n-1\\mid n\\text{은 3 이하의 자연수}\\}\\), \\(B=\\{x\\mid x\\text{는 5 이하의 자연수}\\}\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(A=\\{2n-1\\mid n\\text{은 3 이하의 자연수}\\}\\), \\(B=\\{x\\mid x\\text{는 5 이하의 자연수}\\}\\)",
+      "solution": [
+        "\\(A=\\{1,\\,3,\\,5\\},\\ B=\\{1,\\,2,\\,3,\\,4,\\,5\\}\\)이므로 \\(A\\subset B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0574",
+      "num": 574,
+      "number": "0574",
+      "diff": "mid",
+      "type": "mc",
+      "question": "세 집합\n\\(A=\\{0,\\,1,\\,2,\\,3\\}\\)\n\\(B=\\{x\\mid x\\text{는 5 미만의 소수}\\}\\),\n\\(C=\\{a-b\\mid a\\in A,\\ b\\in A\\}\\)\n사이의 포함 관계를 바르게 나타낸 것은?",
+      "choices": [
+        "\\(A\\subset B\\subset C\\)",
+        "\\(B\\subset A\\subset C\\)",
+        "\\(B\\subset C\\subset A\\)",
+        "\\(C\\subset A\\subset B\\)",
+        "\\(C\\subset B\\subset A\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(B\\subset A\\subset C\\)",
+      "solution": [
+        "\\(A=\\{0,\\,1,\\,2,\\,3\\},\\ B=\\{2,\\,3\\},\\ C=\\{-3,\\,-2,\\,\\cdots,\\,3\\}\\)",
+        "\\(B\\subset A\\subset C\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0575",
+      "num": 575,
+      "number": "0575",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{x\\mid x\\text{는 16의 양의 약수}\\}\\),\n\\(B=\\{x\\mid x\\text{는 }k\\text{의 양의 약수}\\}\\)\n사이의 포함 관계를 벤 다이어그램으로 나타내면 오른쪽 그림과 같을 때, 이를 만족시키는 한 자리 자연수 \\(k\\)의 개수를 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\(B\\subset A\\)이므로 \\(k\\)의 양의 약수가 모두 16의 양의 약수이다.",
+        "한 자리 자연수 \\(k=1,\\,2,\\,4,\\,8\\)의 4개"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0576",
+      "num": 576,
+      "number": "0576",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 12의 양의 약수}\\}\\)에 대하여 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(2\\in A\\)",
+        "\\(4\\in A\\)",
+        "\\(\\{3\\}\\subset A\\)",
+        "\\(\\{2,\\,9\\}\\not\\subset A\\)",
+        "\\(\\{2,\\,8,\\,12\\}\\subset A\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(\\{2,\\,8,\\,12\\}\\subset A\\)",
+      "solution": [
+        "\\(A=\\{1,\\,2,\\,3,\\,4,\\,6,\\,12\\}\\)",
+        "\\(8\\notin A\\)이므로 \\(\\{2,\\,8,\\,12\\}\\not\\subset A\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0577",
+      "num": 577,
+      "number": "0577",
+      "diff": "low",
+      "type": "mc",
+      "question": "두 집합 \\(A=\\{2,\\,4\\},\\ B=\\{0,\\,2,\\,4\\}\\)에 대하여 다음 중 옳은 것은?",
+      "choices": [
+        "\\(2\\subset A\\)",
+        "\\(0\\in A\\)",
+        "\\(\\{4\\}\\in A\\)",
+        "\\(\\{0,\\,2\\}\\subset B\\)",
+        "\\(A\\in B\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(\\{0,\\,2\\}\\subset B\\)",
+      "solution": [
+        "\\(0,\\ 2\\)는 모두 \\(B\\)의 원소이므로 \\(\\{0,\\,2\\}\\subset B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0578",
+      "num": 578,
+      "number": "0578",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(A=\\{1,\\,5,\\,\\{5\\}\\}\\)에 대하여 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(1\\in A\\)",
+        "\\(\\{5\\}\\in A\\)",
+        "\\(\\{5\\}\\subset A\\)",
+        "\\(\\{1,\\,5\\}\\subset A\\)",
+        "\\(\\{1,\\,\\{5\\}\\}\\in A\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(\\{1,\\,\\{5\\}\\}\\in A\\)",
+      "solution": [
+        "\\(\\{1,\\,\\{5\\}\\}\\)는 \\(A\\)의 원소가 아니라 부분집합이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0579",
+      "num": 579,
+      "number": "0579",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{\\varnothing,\\,a,\\,b,\\,\\{a,\\,c\\}\\}\\)에 대하여 옳은 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(\\varnothing\\in A\\)\nㄴ. \\(\\{\\varnothing\\}\\subset A\\)\nㄷ. \\(c\\in A\\)\nㄹ. \\(\\{\\varnothing,\\,b\\}\\subset A\\)\nㅁ. \\(\\{a,\\,c\\}\\subset A\\)\nㅂ. \\(\\{b,\\,\\{c\\}\\}\\subset A\\)",
+      "answer": "ㄱ, ㄴ, ㄹ",
+      "solution": [
+        "\\(A\\)의 원소는 \\(\\varnothing,\\ a,\\ b,\\ \\{a,\\,c\\}\\)이다.",
+        "\\(c,\\ \\{c\\}\\)는 원소가 아니므로 ㄷ, ㅁ, ㅂ은 거짓이다.",
+        "옳은 것은 ㄱ, ㄴ, ㄹ"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0580",
+      "num": 580,
+      "number": "0580",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{a-1,\\,4\\},\\ B=\\{0,\\,2,\\,a+1,\\,3a-8\\}\\)에 대하여 \\(A\\subset B\\)가 성립하도록 하는 상수 \\(a\\)의 값을 구하시오.",
+      "answer": "3",
+      "solution": [
+        "\\(4\\in B\\)이어야 한다.",
+        "\\(a+1=4\\), 즉 \\(a=3\\)이면 \\(A=\\{2,\\,4\\},\\ B=\\{0,\\,1,\\,2,\\,4\\}\\) (성립)",
+        "\\(3a-8=4\\), 즉 \\(a=4\\)이면 \\(3\\notin B\\) (불성립)",
+        "\\(a=3\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0581",
+      "num": 581,
+      "number": "0581",
+      "diff": "mid",
+      "type": "mc",
+      "question": "세 집합 \\(A=\\{x\\mid x\\le-1\\},\\ B=\\{x\\mid x\\le a\\},\\ C=\\{x\\mid x<3\\}\\)에 대하여 \\(A\\subset B\\subset C\\)가 성립하도록 하는 정수 \\(a\\)의 개수는?",
+      "choices": [
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)",
+        "\\(6\\)",
+        "\\(7\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(4\\)",
+      "solution": [
+        "\\(A\\subset B\\)에서 \\(a\\ge-1\\), \\(B\\subset C\\)에서 \\(a<3\\)",
+        "정수 \\(a=-1,\\,0,\\,1,\\,2\\)의 4개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0582",
+      "num": 582,
+      "number": "0582",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{k,\\,2k\\},\\ B=\\{x\\mid x\\text{는 18의 양의 약수}\\}\\)에 대하여 \\(A\\subset B\\)가 성립하도록 하는 모든 실수 \\(k\\)의 값의 합을 구하시오.",
+      "answer": "13",
+      "solution": [
+        "\\(k,\\ 2k\\)가 모두 18의 양의 약수이어야 하므로 \\(k=1,\\,3,\\,9\\)",
+        "합은 13"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0583",
+      "num": 583,
+      "number": "0583",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합 \\(A=\\{x\\mid 0<x<2\\},\\ B=\\{x\\mid a<x\\le 3a+5\\}\\)에 대하여 \\(A\\subset B\\)가 성립할 때, 실수 \\(a\\)의 최솟값은?",
+      "choices": [
+        "\\(-2\\)",
+        "\\(-\\dfrac{3}{2}\\)",
+        "\\(-1\\)",
+        "\\(-\\dfrac{1}{2}\\)",
+        "\\(0\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(-1\\)",
+      "solution": [
+        "\\(a\\le0\\)이고 \\(3a+5\\ge2\\)이어야 하므로 \\(-1\\le a\\le0\\)",
+        "최솟값은 \\(-1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0584",
+      "num": 584,
+      "number": "0584",
+      "diff": "high",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{-2,\\,a^2-2\\},\\ B=\\{2,\\,a,\\,a+1,\\,a+2\\}\\)에 대하여 \\(A\\subset B\\)가 성립할 때, 집합 \\(B\\)를 구하시오. (단, \\(a\\)는 상수이다.)",
+      "answer": "{-2, -1, 0, 2}",
+      "solution": [
+        "\\(-2\\in B\\)이어야 하므로 \\(a=-2,\\,-3,\\,-4\\)를 차례로 확인한다.",
+        "\\(a^2-2\\in B\\)를 만족시키는 것은 \\(a=-2\\)뿐이다.",
+        "\\(B=\\{-2,\\,-1,\\,0,\\,2\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0585",
+      "num": 585,
+      "number": "0585",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 }|x|\\le1\\text{인 정수}\\}\\)의 부분집합을 모두 구하시오.",
+      "answer": "∅, {-1}, {0}, {1}, {-1, 0}, {-1, 1}, {0, 1}, {-1, 0, 1}",
+      "solution": [
+        "\\(A=\\{-1,\\,0,\\,1\\}\\)",
+        "부분집합은 \\(\\varnothing,\\ \\{-1\\},\\ \\{0\\},\\ \\{1\\},\\ \\{-1,0\\},\\ \\{-1,1\\},\\ \\{0,1\\},\\ \\{-1,0,1\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0586",
+      "num": 586,
+      "number": "0586",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 40 이하의 9의 양의 배수}\\}\\)에 대하여 \\(B\\subset A\\)이고 \\(n(B)=2\\)를 만족시키는 집합 \\(B\\)의 개수를 구하시오.",
+      "answer": "6",
+      "solution": [
+        "\\(A=\\{9,\\,18,\\,27,\\,36\\}\\)",
+        "원소 2개를 택하는 경우의 수는 \\({}_4\\mathrm{C}_2=6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0587",
+      "num": 587,
+      "number": "0587",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{4,\\,7a,\\,2b\\},\\ B=\\{c,\\,3c+2,\\,8\\}\\)에 대하여 \\(A=B\\)일 때, \\(a+b+c\\)의 값을 구하시오. (단, \\(a,\\ b,\\ c\\)는 자연수이다.)",
+      "answer": "10",
+      "solution": [
+        "\\(3c+2=8\\)이면 \\(c=2\\)가 되어 \\(B\\)의 원소가 2개뿐이므로 \\(c=8\\) 또는 \\(7a,\\,2b\\) 중 8이 되는 경우를 확인한다.",
+        "\\(2b=8\\)에서 \\(b=4\\), 이때 \\(4\\in B\\)이므로 \\(c=4\\)이고 \\(B=\\{4,\\,14,\\,8\\}\\)",
+        "\\(7a=14\\)에서 \\(a=2\\)",
+        "\\(a+b+c=10\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0588",
+      "num": 588,
+      "number": "0588",
+      "diff": "low",
+      "type": "mc",
+      "question": "다음 중 두 집합 \\(A,\\ B\\)에 대하여 \\(A=B\\)인 것은?",
+      "choices": [
+        "\\(A=\\{1,\\,2,\\,4\\},\\ B=\\{1,\\,2,\\,6\\}\\)",
+        "\\(A=\\varnothing,\\ B=\\{x\\mid x\\text{는 1 이하의 자연수}\\}\\)",
+        "\\(A=\\{3,\\,4,\\,5\\}\\), \\(B=\\{x\\mid x\\text{는 3 이상 5 미만인 자연수}\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 4 이하의 홀수인 자연수}\\}\\), \\(B=\\{x\\mid (x-1)(x-3)=0\\}\\)",
+        "\\(A=\\{x\\mid x\\text{는 20의 양의 약수}\\}\\), \\(B=\\{x\\mid x\\text{는 20 미만의 4의 양의 배수}\\}\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(A=\\{x\\mid x\\text{는 4 이하의 홀수인 자연수}\\}\\), \\(B=\\{x\\mid (x-1)(x-3)=0\\}\\)",
+      "solution": [
+        "\\(A=\\{1,\\,3\\}\\), \\(B=\\{1,\\,3\\}\\)이므로 \\(A=B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0589",
+      "num": 589,
+      "number": "0589",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{x\\mid x^2+4x-a=0\\},\\ B=\\{1,\\,b\\}\\)\n에 대하여 \\(A\\subset B\\)이고 \\(B\\subset A\\)일 때, \\(a-b\\)의 값을 구하시오. (단, \\(a,\\ b\\)는 상수이다.)",
+      "answer": "10",
+      "solution": [
+        "\\(A=B\\)이므로 \\(1\\in A\\)에서 \\(1+4-a=0\\), \\(a=5\\)",
+        "\\(x^2+4x-5=0\\)의 해는 \\(1,\\,-5\\)이므로 \\(b=-5\\)",
+        "\\(a-b=10\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0590",
+      "num": 590,
+      "number": "0590",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{x,\\,3x-2,\\,3\\},\\ B=\\{x^2-1,\\,2,\\,4\\}\\)에 대하여 \\(A=B\\)일 때, 상수 \\(x\\)의 값을 구하시오.",
+      "answer": "2",
+      "solution": [
+        "\\(3\\in B\\)이므로 \\(x^2-1=3\\), \\(x=\\pm2\\)",
+        "\\(x=2\\)이면 \\(A=B=\\{2,\\,3,\\,4\\}\\), \\(x=-2\\)이면 성립하지 않는다.",
+        "\\(x=2\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0591",
+      "num": 591,
+      "number": "0591",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(\\{1,\\,2,\\,3,\\,4\\}\\)의 진부분집합인 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. \\(\\varnothing\\)\nㄴ. \\(\\{x\\mid x\\text{는 }0<x<4\\text{인 자연수}\\}\\)\nㄷ. \\(\\{x\\mid x\\text{는 4 이하의 자연수}\\}\\)\nㄹ. \\(\\{x\\mid x\\text{는 2의 양의 약수}\\}\\)",
+      "choices": [
+        "ㄱ, ㄴ",
+        "ㄱ, ㄷ",
+        "ㄴ, ㄹ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄴ, ㄷ, ㄹ"
+      ],
+      "correct": 3,
+      "answer": "ㄱ, ㄴ, ㄹ",
+      "solution": [
+        "ㄴ은 \\(\\{1,\\,2,\\,3\\}\\), ㄹ은 \\(\\{1,\\,2\\}\\)이므로 진부분집합이다.",
+        "ㄷ은 자기 자신이므로 진부분집합이 아니다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0592",
+      "num": 592,
+      "number": "0592",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid x^2-6x+5<0,\\ x\\text{는 정수}\\}\\)의 진부분집합을 모두 구하시오.",
+      "answer": "∅, {2}, {3}, {4}, {2, 3}, {2, 4}, {3, 4}",
+      "solution": [
+        "\\((x-1)(x-5)<0\\)에서 \\(A=\\{2,\\,3,\\,4\\}\\)",
+        "자기 자신을 제외한 부분집합 7개를 쓴다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0593",
+      "num": 593,
+      "number": "0593",
+      "diff": "high",
+      "type": "fillin",
+      "question": "집합 \\(X\\)의 모든 원소의 합을 \\(S(X)\\)라 하자. 집합 \\(A\\)는 집합 \\(U=\\{x\\mid x\\text{는 12의 양의 약수}\\}\\)의 진부분집합일 때, \\(S(A)\\)의 최댓값을 구하시오.",
+      "answer": "27",
+      "solution": [
+        "\\(U=\\{1,\\,2,\\,3,\\,4,\\,6,\\,12\\}\\), \\(S(U)=28\\)",
+        "가장 작은 원소 1만 뺀 진부분집합에서 최댓값 27"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0594",
+      "num": 594,
+      "number": "0594",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 부분집합의 개수가 \\(32\\)인 집합은?",
+      "choices": [
+        "\\(\\{a,\\,b,\\,c\\}\\)",
+        "\\(\\{x\\mid x\\text{는 11 이하의 소수인 자연수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 6보다 작은 홀수인 자연수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 30의 양의 약수}\\}\\)",
+        "\\(\\{x\\mid x\\text{는 32 이하의 자연수}\\}\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(\\{x\\mid x\\text{는 11 이하의 소수인 자연수}\\}\\)",
+      "solution": [
+        "부분집합이 32개이려면 원소가 5개이어야 한다.",
+        "\\(\\{2,\\,3,\\,5,\\,7,\\,11\\}\\)의 원소는 5개이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0595",
+      "num": 595,
+      "number": "0595",
+      "diff": "low",
+      "type": "fillin",
+      "question": "집합 \\(A\\)의 부분집합의 개수가 \\(16\\)이고 집합 \\(B\\)의 진부분집합의 개수가 \\(63\\)일 때, \\(n(B)-n(A)\\)의 값을 구하시오.",
+      "answer": "2",
+      "solution": [
+        "\\(2^{n(A)}=16\\)에서 \\(n(A)=4\\)",
+        "\\(2^{n(B)}-1=63\\)에서 \\(n(B)=6\\)",
+        "\\(n(B)-n(A)=2\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0596",
+      "num": 596,
+      "number": "0596",
+      "diff": "mid",
+      "type": "mc",
+      "question": "자연수 \\(n\\)의 양의 약수의 개수를 \\(f(n)\\)이라 할 때, 집합 \\(A=\\{n\\mid f(n)=3,\\ n\\text{은 50 이하의 자연수}\\}\\)의 진부분집합의 개수는?",
+      "choices": [
+        "\\(7\\)",
+        "\\(15\\)",
+        "\\(31\\)",
+        "\\(63\\)",
+        "\\(127\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(15\\)",
+      "solution": [
+        "\\(f(n)=3\\)인 \\(n\\)은 소수의 제곱이므로 \\(A=\\{4,\\,9,\\,25,\\,49\\}\\)",
+        "진부분집합의 개수는 \\(2^4-1=15\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0597",
+      "num": 597,
+      "number": "0597",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{-1,\\,0,\\,1,\\,2\\}\\)에 대하여 집합\n\\(B=\\{ab\\mid a\\in A,\\ b\\in A\\}\\)\n일 때, 집합 \\(B\\)의 부분집합의 개수를 구하시오.",
+      "answer": "64",
+      "solution": [
+        "\\(B=\\{-2,\\,-1,\\,0,\\,1,\\,2,\\,4\\}\\)",
+        "부분집합의 개수는 \\(2^6=64\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0598",
+      "num": 598,
+      "number": "0598",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 25 이하의 4의 양의 배수}\\}\\)의 부분집합 중에서 \\(4\\), \\(16\\)을 반드시 원소로 갖고, \\(12\\)를 원소로 갖지 않는 집합의 개수는?",
+      "choices": [
+        "\\(4\\)",
+        "\\(6\\)",
+        "\\(8\\)",
+        "\\(12\\)",
+        "\\(16\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(8\\)",
+      "solution": [
+        "\\(A=\\{4,\\,8,\\,12,\\,16,\\,20,\\,24\\}\\)",
+        "4, 16, 12를 제외한 8, 20, 24를 넣거나 빼므로 \\(2^3=8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0599",
+      "num": 599,
+      "number": "0599",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(A=\\{1,\\,3,\\,5,\\,7,\\,9\\}\\)에 대하여 \\(X\\subset A\\)이고 \\(X\\ne A\\)인 집합 \\(X\\) 중에서 \\(1\\), \\(3\\)을 반드시 원소로 갖는 집합의 개수는?",
+      "choices": [
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(7\\)",
+        "\\(8\\)",
+        "\\(15\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(7\\)",
+      "solution": [
+        "1, 3을 반드시 갖는 부분집합은 \\(2^3=8\\)개",
+        "\\(A\\) 자신을 빼면 7개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0600",
+      "num": 600,
+      "number": "0600",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 }k\\text{ 이하의 자연수}\\}\\)의 부분집합 중에서 \\(1\\), \\(2\\)를 원소로 갖지 않는 집합의 개수가 \\(16\\)일 때, 자연수 \\(k\\)의 값을 구하시오.",
+      "answer": "6",
+      "solution": [
+        "\\(2^{k-2}=16\\)이므로 \\(k-2=4\\), \\(k=6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0601",
+      "num": 601,
+      "number": "0601",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid 2x^2-5x-12<0,\\ x\\text{는 정수}\\}\\)에 대하여 다음에 답하시오.\n(1) 집합 \\(A\\)를 원소나열법으로 나타내시오.\n(2) 집합 \\(A\\)의 부분집합 중에서 음수를 원소로 갖지 않는 집합의 개수를 구하시오.",
+      "answer": "(1) {-1, 0, 1, 2, 3} (2) 16",
+      "solution": [
+        "\\((2x+3)(x-4)<0\\)에서 \\(-\\dfrac32<x<4\\)이므로 \\(A=\\{-1,\\,0,\\,1,\\,2,\\,3\\}\\)",
+        "\\(-1\\)을 제외한 원소 4개의 부분집합이므로 \\(2^4=16\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0602",
+      "num": 602,
+      "number": "0602",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid {}_x\\mathrm{P}_2<90,\\ x\\text{는 2 이상의 자연수}\\}\\)의 부분집합 중에서 가장 큰 원소가 \\(5\\)인 집합의 개수를 구하시오.",
+      "answer": "8",
+      "solution": [
+        "\\(x(x-1)<90\\)에서 \\(A=\\{2,\\,3,\\,\\cdots,\\,9\\}\\)",
+        "5를 갖고 \\(2,\\,3,\\,4\\)를 넣거나 빼므로 \\(2^3=8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0603",
+      "num": 603,
+      "number": "0603",
+      "diff": "high",
+      "type": "mc",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 30의 양의 약수}\\}\\)의 공집합이 아닌 부분집합 중에서 모든 원소가 짝수로만 이루어진 집합의 개수는?",
+      "choices": [
+        "\\(7\\)",
+        "\\(8\\)",
+        "\\(15\\)",
+        "\\(16\\)",
+        "\\(31\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(15\\)",
+      "solution": [
+        "30의 약수 중 짝수는 \\(2,\\,6,\\,10,\\,30\\)의 4개",
+        "\\(2^4-1=15\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0604",
+      "num": 604,
+      "number": "0604",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합\n\\(A=\\{x\\mid x^2-5x+6=0\\}\\),\n\\(B=\\{x\\mid x\\text{는 24의 양의 약수}\\}\\)\n에 대하여 \\(A\\subset X\\subset B\\)를 만족시키는 집합 \\(X\\)의 개수는?",
+      "choices": [
+        "\\(4\\)",
+        "\\(8\\)",
+        "\\(16\\)",
+        "\\(32\\)",
+        "\\(64\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(64\\)",
+      "solution": [
+        "\\(A=\\{2,\\,3\\}\\), \\(n(B)=8\\)",
+        "\\(X\\)의 개수는 \\(2^{8-2}=64\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0605",
+      "num": 605,
+      "number": "0605",
+      "diff": "low",
+      "type": "fillin",
+      "question": "\\(\\{1,\\,3\\}\\subset X\\subset\\{1,\\,3,\\,5,\\,7,\\,9,\\,11\\}\\)을 만족시키는 집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "16",
+      "solution": [
+        "1, 3을 반드시 가지므로 \\(2^{6-2}=16\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0606",
+      "num": 606,
+      "number": "0606",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합\n\\(A=\\{1,\\,2,\\,3\\},\\ B=\\{1,\\,2,\\,3,\\,\\cdots,\\,n\\}\\)\n에 대하여 \\(A\\subset X\\subset B\\)를 만족시키는 집합 \\(X\\)의 개수가 \\(32\\)일 때, 자연수 \\(n\\)의 값은? (단, \\(n\\ge3\\))",
+      "choices": [
+        "\\(6\\)",
+        "\\(7\\)",
+        "\\(8\\)",
+        "\\(9\\)",
+        "\\(10\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(8\\)",
+      "solution": [
+        "\\(2^{n-3}=32\\)에서 \\(n-3=5\\), \\(n=8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0607",
+      "num": 607,
+      "number": "0607",
+      "diff": "high",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{x\\mid x\\text{는 10 이하의 자연수}\\}\\),\n\\(B=\\{2x\\mid x\\text{는 5 이하의 자연수}\\}\\)\n에 대하여 \\(B\\subset X\\subset A,\\ X\\ne A,\\ X\\ne B\\)를 만족시키는 집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "30",
+      "solution": [
+        "\\(B=\\{2,\\,4,\\,6,\\,8,\\,10\\}\\), \\(n(A)=10\\)",
+        "\\(2^{5}-2=30\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0608",
+      "num": 608,
+      "number": "0608",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 20 이하의 3의 양의 배수}\\}\\)의 부분집합 중에서 적어도 한 개의 짝수를 원소로 갖는 집합의 개수를 구하시오.",
+      "answer": "56",
+      "solution": [
+        "\\(A=\\{3,\\,6,\\,9,\\,12,\\,15,\\,18\\}\\)",
+        "전체 \\(2^6=64\\)에서 짝수가 없는 \\(2^3=8\\)을 빼면 56"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0609",
+      "num": 609,
+      "number": "0609",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid x\\text{는 }16<x^2<100\\text{인 자연수}\\}\\)의 진부분집합 중에서 한 개 이상의 소수를 원소로 갖는 집합의 개수를 구하시오.",
+      "answer": "23",
+      "solution": [
+        "\\(A=\\{5,\\,6,\\,7,\\,8,\\,9\\}\\)",
+        "소수 5, 7이 하나도 없는 부분집합은 \\(2^3=8\\)개",
+        "\\(2^5-8-1=23\\) (\\(A\\) 자신 제외)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0610",
+      "num": 610,
+      "number": "0610",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(A=\\{3x+1\\mid x\\text{는 6 이하의 자연수}\\}\\)의 부분집합 중에서 \\(7\\) 또는 \\(10\\)을 원소로 갖는 집합의 개수는?",
+      "choices": [
+        "\\(6\\)",
+        "\\(12\\)",
+        "\\(24\\)",
+        "\\(36\\)",
+        "\\(48\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(48\\)",
+      "solution": [
+        "\\(A=\\{4,\\,7,\\,10,\\,13,\\,16,\\,19\\}\\)",
+        "\\(2^6-2^4=48\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0611",
+      "num": 611,
+      "number": "0611",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(S\\)의 모든 원소가 자연수이고\n'\\(a\\in S,\\ b\\in S\\)이면 \\(ab\\in S\\)'\n가 성립한다. \\(2\\in S,\\ 3\\in S\\)일 때, 다음 중 반드시 집합 \\(S\\)의 원소라고 할 수 없는 것은?",
+      "choices": [
+        "\\(4\\)",
+        "\\(6\\)",
+        "\\(7\\)",
+        "\\(9\\)",
+        "\\(12\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(7\\)",
+      "solution": [
+        "\\(4=2\\cdot2,\\ 6=2\\cdot3,\\ 9=3\\cdot3,\\ 12=4\\cdot3\\)은 \\(S\\)의 원소이다.",
+        "7은 2와 3의 곱으로 나타낼 수 없다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0612",
+      "num": 612,
+      "number": "0612",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "모든 원소가 자연수인 집합 \\(X\\)가 조건\n'\\(x\\in X\\)이면 \\(\\dfrac{4}{x}\\in X\\)'\n를 만족시킬 때, 다음에 답하시오.\n(1) \\(n(X)=1\\)인 집합 \\(X\\)를 구하시오.\n(2) \\(n(X)=2\\)인 집합 \\(X\\)를 구하시오.\n(3) \\(n(X)=3\\)인 집합 \\(X\\)를 구하시오.",
+      "answer": "(1) {2} (2) {1, 4} (3) {1, 2, 4}",
+      "solution": [
+        "\\(x\\)와 \\(\\dfrac4x\\)가 모두 자연수이므로 \\(X\\)의 원소는 \\(1,\\,2,\\,4\\) 중에서 정해진다.",
+        "1과 4는 함께 속하고, 2는 혼자 짝을 이룬다.",
+        "(1) \\(\\{2\\}\\) (2) \\(\\{1,\\,4\\}\\) (3) \\(\\{1,\\,2,\\,4\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0613",
+      "num": 613,
+      "number": "0613",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(S\\)의 모든 원소가 자연수이고\n'\\(k\\in S\\)이면 \\(k+3\\in S\\)'\n가 성립할 때, 옳은 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(2\\in S\\)이면 \\(11\\in S\\)이다.\nㄴ. \\(x\\in S\\)이면 \\(x+6\\in S\\)이다.\nㄷ. \\(x\\in S\\)이면 \\(3x\\in S\\)이다.",
+      "answer": "ㄱ, ㄴ",
+      "solution": [
+        "ㄱ. \\(2,\\,5,\\,8,\\,11\\in S\\) (참)",
+        "ㄴ. \\(x+3\\in S\\)이므로 \\(x+6\\in S\\) (참)",
+        "ㄷ. \\(S=\\{1,\\,4,\\,7,\\,\\cdots\\}\\)이면 \\(1\\in S\\)이지만 \\(3\\notin S\\) (거짓)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0614",
+      "num": 614,
+      "number": "0614",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{x\\mid -2\\le 3x+1\\le13,\\ x\\text{는 정수}\\}\\)의 모든 원소의 합을 구하시오.",
+      "answer": "9",
+      "solution": [
+        "\\(-1\\le x\\le4\\)이므로 \\(A=\\{-1,\\,0,\\,1,\\,2,\\,3,\\,4\\}\\)",
+        "합은 9"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0615",
+      "num": 615,
+      "number": "0615",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(X=\\{x\\mid x^2-kx+3\\le0,\\ x\\text{는 실수}\\}\\)가 유한집합이 되도록 하는 실수 \\(k\\)의 최댓값은?",
+      "choices": [
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(2\\sqrt{3}\\)",
+        "\\(4\\)",
+        "\\(2\\sqrt{5}\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(2\\sqrt{3}\\)",
+      "solution": [
+        "\\(X\\)가 유한집합이려면 해가 없거나 하나이어야 하므로 \\(D=k^2-12\\le0\\)",
+        "\\(-2\\sqrt3\\le k\\le2\\sqrt3\\), 최댓값은 \\(2\\sqrt3\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0616",
+      "num": 616,
+      "number": "0616",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합\n\\(A=\\{x\\mid x\\text{는 72와 108의 양의 공약수}\\}\\),\n\\(B=\\{x\\mid x\\text{는 }k\\text{ 미만의 자연수}\\}\\)\n에 대하여 \\(n(A)+n(B)=15\\)일 때, 자연수 \\(k\\)의 값은?",
+      "choices": [
+        "\\(6\\)",
+        "\\(7\\)",
+        "\\(8\\)",
+        "\\(9\\)",
+        "\\(10\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(7\\)",
+      "solution": [
+        "72와 108의 최대공약수는 36이므로 \\(n(A)=9\\)",
+        "\\(n(B)=6\\)이므로 \\(k=7\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0617",
+      "num": 617,
+      "number": "0617",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{z\\mid z=i^n,\\ n\\text{은 자연수}\\}\\)에 대하여 집합 \\(B=\\{z_1{}^2+z_2{}^2\\mid z_1\\in A,\\ z_2\\in A\\}\\)일 때, 집합 \\(B\\)의 원소의 개수를 구하시오. (단, \\(i=\\sqrt{-1}\\))",
+      "answer": "3",
+      "solution": [
+        "\\(A=\\{i,\\,-1,\\,-i,\\,1\\}\\)이므로 \\(z^2\\)의 값은 \\(-1,\\,1\\)",
+        "\\(B=\\{-2,\\,0,\\,2\\}\\), 원소의 개수는 3"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0618",
+      "num": 618,
+      "number": "0618",
+      "diff": "top",
+      "type": "fillin",
+      "question": "서로 다른 세 자연수 \\(a,\\ b,\\ c\\,(a<b<c)\\)를 원소로 하는 집합 \\(A=\\{a,\\,b,\\,c\\}\\)에 대하여 집합\n\\(B=\\{x+y\\mid x\\in A,\\ y\\in A\\}\\)\n라 하면 집합 \\(B\\)의 원소 중 최솟값은 \\(6\\)이고 최댓값은 \\(18\\)이다. \\(n(B)=5\\)일 때, \\(b\\)의 값을 구하시오.",
+      "answer": "6",
+      "solution": [
+        "\\(2a=6\\)에서 \\(a=3\\), \\(2c=18\\)에서 \\(c=9\\)",
+        "\\(n(B)=5\\)이려면 \\(a+c=2b\\)이어야 하므로 \\(b=6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0619",
+      "num": 619,
+      "number": "0619",
+      "diff": "mid",
+      "type": "mc",
+      "question": "세 집합\n\\(A=\\{-1,\\,0,\\,1\\}\\),\n\\(B=\\{x+y\\mid x\\in A,\\ y\\in A\\}\\),\n\\(C=\\{x^2\\mid x\\in A\\}\\)\n사이의 포함 관계를 바르게 나타낸 것은?",
+      "choices": [
+        "\\(A\\subset B\\subset C\\)",
+        "\\(A\\subset C\\subset B\\)",
+        "\\(B\\subset A\\subset C\\)",
+        "\\(C\\subset A\\subset B\\)",
+        "\\(C\\subset B\\subset A\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(C\\subset A\\subset B\\)",
+      "solution": [
+        "\\(B=\\{-2,\\,-1,\\,0,\\,1,\\,2\\}\\), \\(C=\\{0,\\,1\\}\\)",
+        "\\(C\\subset A\\subset B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0620",
+      "num": 620,
+      "number": "0620",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합 \\(A,\\ B\\)를 벤 다이어그램으로 나타내면 오른쪽 그림과 같을 때, 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(10\\notin A\\)",
+        "\\(2\\in B\\)",
+        "\\(\\{8\\}\\not\\subset A\\)",
+        "\\(\\{8,\\,10\\}\\subset B\\)",
+        "\\(\\{2,\\,4,\\,8\\}\\not\\subset B\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(\\{2,\\,4,\\,8\\}\\not\\subset B\\)",
+      "solution": [
+        "\\(A=\\{2,\\,4,\\,6\\}\\), \\(B=\\{2,\\,4,\\,6,\\,8,\\,10\\}\\)",
+        "\\(\\{2,\\,4,\\,8\\}\\subset B\\)이므로 ⑤가 옳지 않다."
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0621",
+      "num": 621,
+      "number": "0621",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(A=\\{7a+4b\\mid a,\\ b\\text{는 음이 아닌 정수}\\}\\)에 대하여 다음 중 옳지 않은 것은?",
+      "choices": [
+        "\\(8\\in A\\)",
+        "\\(10\\notin A\\)",
+        "\\(\\{19\\}\\not\\subset A\\)",
+        "\\(\\{7k\\mid k\\text{는 음이 아닌 정수}\\}\\subset A\\)",
+        "\\(\\{11l\\mid l\\in A\\}\\subset A\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(\\{19\\}\\not\\subset A\\)",
+      "solution": [
+        "\\(19=7\\times1+4\\times3\\)이므로 \\(19\\in A\\), 즉 \\(\\{19\\}\\subset A\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0622",
+      "num": 622,
+      "number": "0622",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합\n\\(A=\\{x\\mid (x-5)(x-a)=0\\}\\)\n\\(B=\\{-3,\\,5\\}\\)\n에 대하여 \\(A\\subset B\\)를 만족시키는 양수 \\(a\\)의 값을 구하시오.",
+      "answer": "5",
+      "solution": [
+        "\\(-3,\\,5\\) 중에서 \\(A=\\{5,\\,a\\}\\subset B\\)이고 \\(a>0\\)이므로 \\(a=5\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0623",
+      "num": 623,
+      "number": "0623",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "자연수 \\(n\\)에 대하여 자연수 전체 집합의 부분집합 \\(A_n\\)을\n\\(A_n=\\{x\\mid x\\text{는 }\\sqrt{n}\\text{ 이하의 홀수}\\}\\)\n라 하자. \\(A_n\\subset A_{25}\\)를 만족시키는 \\(n\\)의 최댓값을 구하시오.",
+      "answer": "48",
+      "solution": [
+        "\\(A_{25}=\\{1,\\,3,\\,5\\}\\)",
+        "\\(\\sqrt n<7\\)이어야 하므로 \\(n<49\\), 최댓값은 48"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0624",
+      "num": 624,
+      "number": "0624",
+      "diff": "mid",
+      "type": "mc",
+      "question": "집합 \\(A=\\{x\\mid 1<x<10,\\ x\\text{는 자연수}\\}\\)의 부분집합 \\(B\\)가 다음 조건을 모두 만족시킬 때, 집합 \\(B\\)의 모든 원소의 합의 최댓값은?\n(가) \\(n(B)=4\\)\n(나) 집합 \\(B\\)의 원소 중 최솟값이 \\(3\\)이다.",
+      "choices": [
+        "\\(24\\)",
+        "\\(27\\)",
+        "\\(29\\)",
+        "\\(30\\)",
+        "\\(34\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(27\\)",
+      "solution": [
+        "\\(A=\\{2,\\,3,\\,\\cdots,\\,9\\}\\)",
+        "최솟값이 3이므로 \\(B=\\{3,\\,7,\\,8,\\,9\\}\\)일 때 합이 최대 27"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0625",
+      "num": 625,
+      "number": "0625",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 옳은 것은?",
+      "choices": [
+        "\\(A\\subset B\\)이면 \\(n(A)<n(B)\\)이다.",
+        "\\(A=B\\)이면 \\(n(A)=n(B)\\)이다.",
+        "\\(n(A)>n(B)\\)이면 \\(B\\subset A\\)이다.",
+        "\\(n(A)=n(B)\\)이면 \\(A=B\\)이다.",
+        "\\(n(A)=0\\)이면 \\(A=\\{0\\}\\)이다."
+      ],
+      "correct": 1,
+      "answer": "\\(A=B\\)이면 \\(n(A)=n(B)\\)이다.",
+      "solution": [
+        "\\(A=B\\)이면 원소가 같으므로 \\(n(A)=n(B)\\)",
+        "나머지는 반례가 있다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0626",
+      "num": 626,
+      "number": "0626",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 집합\n\\(A=\\{a+2,\\,a^2-2\\},\\ B=\\{2,\\,6-a\\}\\)\n에 대하여 \\(A=B\\)일 때, \\(a\\)의 값은?",
+      "choices": [
+        "\\(-2\\)",
+        "\\(-1\\)",
+        "\\(0\\)",
+        "\\(1\\)",
+        "\\(2\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(2\\)",
+      "solution": [
+        "\\(a=2\\)이면 \\(A=\\{4,\\,2\\}\\), \\(B=\\{2,\\,4\\}\\)이므로 \\(A=B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0627",
+      "num": 627,
+      "number": "0627",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(S=\\{a,\\,b\\}\\)에 대하여 집합 \\(P(S)=\\{X\\mid X\\subset S\\}\\)라 할 때, \\(P(S)\\)의 부분집합의 개수를 구하시오.",
+      "answer": "16",
+      "solution": [
+        "\\(P(S)=\\{\\varnothing,\\,\\{a\\},\\,\\{b\\},\\,\\{a,b\\}\\}\\)의 원소는 4개",
+        "부분집합의 개수는 \\(2^4=16\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0628",
+      "num": 628,
+      "number": "0628",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "집합 \\(A=\\{2,\\,3,\\,4,\\,5,\\,6,\\,7\\}\\)의 부분집합 중에서 짝수인 원소가 \\(2\\)개인 집합의 개수를 구하시오.",
+      "answer": "24",
+      "solution": [
+        "짝수 \\(2,\\,4,\\,6\\) 중 2개: \\({}_3\\mathrm{C}_2=3\\)",
+        "홀수 \\(3,\\,5,\\,7\\)은 자유: \\(2^3=8\\)",
+        "\\(3\\times8=24\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0629",
+      "num": 629,
+      "number": "0629",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{1,\\,2,\\,3,\\,4,\\,5\\},\\ B=\\{1,\\,2\\}\\)에 대하여 \\(B\\subset X\\subset A\\)를 만족시키는 모든 집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "8",
+      "solution": [
+        "1, 2를 반드시 가지므로 \\(2^{5-2}=8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0630",
+      "num": 630,
+      "number": "0630",
+      "diff": "top",
+      "type": "mc",
+      "question": "집합 \\(X=\\{-1,\\,0,\\,1\\}\\)에 대하여 \\(A\\subset B\\subset X\\)를 만족시키는 공집합이 아닌 두 집합 \\(A,\\ B\\)의 순서쌍 \\((A,\\,B)\\)의 개수는?",
+      "choices": [
+        "\\(15\\)",
+        "\\(16\\)",
+        "\\(17\\)",
+        "\\(18\\)",
+        "\\(19\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(19\\)",
+      "solution": [
+        "공집합이 아닌 \\(B\\)마다 \\(A\\)는 \\(2^{n(B)}-1\\)개",
+        "\\(3\\times1+3\\times3+1\\times7=19\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0631",
+      "num": 631,
+      "number": "0631",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "다음 조건을 모두 만족시키는 집합 \\(X\\)를 구하시오.\n(가) \\(2\\in X,\\ 5\\in X\\)\n(나) \\(n(X)=4\\)\n(다) 집합 \\(X\\)의 원소는 모두 자연수이고, 원소의 총합은 \\(15\\)이다.\n(라) 집합 \\(X\\)의 원소 중 \\(7\\)의 배수가 한 개 있다.",
+      "answer": "{1, 2, 5, 7}",
+      "solution": [
+        "남은 두 원소의 합은 \\(15-2-5=8\\)",
+        "7의 배수가 있어야 하므로 두 원소는 1, 7",
+        "\\(X=\\{1,\\,2,\\,5,\\,7\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0632",
+      "num": 632,
+      "number": "0632",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{x\\mid x^2+kx+5k=0,\\ x\\text{는 실수}\\}\\), \\(B=\\{x\\mid 8x^2+2x-3=0\\}\\)에 대하여 \\(n(A)+n(B)=2\\)를 만족시키는 정수 \\(k\\)의 개수를 구하시오.",
+      "answer": "19",
+      "solution": [
+        "\\(B=\\left\\{-\\dfrac34,\\,\\dfrac12\\right\\}\\)에서 \\(n(B)=2\\)이므로 \\(n(A)=0\\)",
+        "\\(k^2-20k<0\\)에서 \\(0<k<20\\), 정수 \\(k\\)는 19개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0633",
+      "num": 633,
+      "number": "0633",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A=\\{x\\mid -3<x<3\\}\\), \\(B=\\{x\\mid a-2<x<2a+14\\}\\)에 대하여 \\(A\\subset B\\)가 성립하도록 하는 정수 \\(a\\)의 최댓값과 최솟값의 합을 구하시오.",
+      "answer": "-6",
+      "solution": [
+        "\\(a-2\\le-3\\)에서 \\(a\\le-1\\), \\(2a+14\\ge3\\)에서 \\(a\\ge-\\dfrac{11}{2}\\)",
+        "최댓값 \\(-1\\), 최솟값 \\(-5\\)의 합은 \\(-6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    },
+    {
+      "id": "0634",
+      "num": 634,
+      "number": "0634",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A,\\ B\\)를 벤 다이어그램으로 나타내면 오른쪽 그림과 같다. \\(B\\subset X\\subset A\\)를 만족시키는 집합 \\(X\\) 중에서 \\(7\\)을 반드시 원소로 갖는 집합의 개수를 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\(A=\\{2,\\,3,\\,5,\\,7,\\,9\\}\\), \\(B=\\{3,\\,5\\}\\)",
+        "\\(X\\)는 \\(3,\\,5,\\,7\\)을 갖고 2, 9는 자유이므로 \\(2^2=4\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCACAAI4DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6moo9qMVzFiUhOKCcCop7mKGJ5ZZEjijBZpHYBVUdSSaW4Ehb9Kq6jqljo9q93qN5b2Vun3pbiQIg/E1wbfEHVvGE8tp4AskmtYyUk16+UraIe/lL1lI/Ae5qWw+E2ktdrqfiW7u/FWqdfO1Bswxn/pnCPkUfgam6KSEl+NGiXczW/hnS9b8UTDo2m2hMJ/7avhMfQmtPw54i8Z6vqo/tPwhbaLpRVjvm1BZbgN2yijAB/wB6ujigS3iWGBEijUYVI1CqB6YHFSouOmcfWkpFOKscV4x1XVNX1610PRdO/tC0s5Fn1QiYRhTjMcXPUnqR6CqHwiuJmvfiCpt0hul8QzN5JfgFoYyoJHrXUeHPBej+FbnULjTEuUk1Gb7Rc+bM0gkk/vfNnBpdD8EaL4d1a/1bToZ4rzUXMt05nZhK5/iIPGatSsS1pY5x/HnxA0nd/bHw1luogciTR9QjnO3P9xgpz9KtaX8bfBl/dJZXl7c6HfOcC11e3a1bd6Zb5Sfoa7VlOeCR9DVHV9F03xBaNZ6tp9rqFuwwY7mMOP16Ucy6hympHMkiK8bK6NyGUggj1B704H2ry6b4XX3haU3nw61+bRZBy2k3jtPYTewVjmP6qa0fDvxTU6qnh7xlpzeGtefiJZX3Wt57wS9D/unBp2T2E4noWaM00HNOoJDNLSUtMQykzStTHbA649T6e9Q30KKeravY6LptzqWpXMdpZWyGSaeQ4VFHU/0x1zXm9pZar8X5F1PX4bjS/B4YSWWlE7JtSAPEtx3CHghO/BNJFGPjD4jN/dZbwVo9wUtIOi6rdIcGVv70SHhfUjNemAcDI+gHahtRLUSO1torWCO3t4Y4IIlCxxRqFRAOgAHSrAFNHFOH4VktXqXYMUowKQntg59O/wCVVTqthHfpp739ot9ICUtjMvmtjnhc5qrE3LRkVfvsqj3OM0qOko3IysOmVINeVfEo6drHxT8F6NdW000VlFc6rdeUpb5ANsYYDnG/J59Kf8Orn+2PiB4k13STJp/hy0hTT3spjtaS6QlmlKH7gwcD161fLYR6pSEVXsNSsdWiM+n3tteRA4LwSq4B9MirIqbCuUdU1aw0lInvrlIRK2xFIJLnuFA5NZd/pnhr4j+H2t7gWur6bMxXcpBKOP7p6qwP4iovGMWiWF1pniPUbaW51HT2eLToY3O6SWQbdqr0JPTPaqvw00B/DelX8V5NC2p399LqN7FB/q7eSU52L7ADr65p7DMCw1zVvhHqEGj+J7yXUvCc7LDYa3Lky2bE4WG5P93sr/nXqaSq4BUhgQCCOQQe/wBKo6hp1lrNhc2F/bR3VpcoY5oJBuV1PYg1wHhC+u/h54mTwLrF1LcaTebn8PXszbm2j71q7Hqy8bc9R9KtPmFJHqHenZqNWyKcKCBma8/+Kup3t0umeCtImaLUvEchilmQ4a3s1GZpPY4+Ue5r0AEEba838HH/AISX4geKfFcgLR2Ug0KwPYLH80rD6ucfhS8ykdlpWkWmh6da6Zp8Kw2VnGsMMajgKBgH6/8A16uhh60HkUgFYt3ZskLn0rO1zXNO8Oabcatq15HZ2Nsu55ZDwfQD1JPAA61oOyxozyEJGqlmZuAoHU15joVi3xV8Qf8ACXasvmeG9PlZNAsG+5cuDg3cg/iyc7OwHNNLqyW+hKJ/GPxNh86Ge68G+GZsGMhQNRvU/vc8QqR074Nb3hb4aeE/CNx9v03SEfUQD/xMLlzNcsSOcyOSea6RdwOXbJY5z61Oh4GMH3zT5h2PO9M0zxdp3xA8R+J7jQLa5TUIbe0sljvF3RQx5Pz8dCxzxmtnwJ4UvdHn8QatrL276j4guhcz28AzDCqoEVAT975Rye9dbgEc8igcVXM2hWPO9R+CfheS4a+8Oi88I6oMlbvSJTGCfV4/usPqKgt/HviP4ezx6d8RYorvTHYRweJ7KMiHPYXEY/1Z/wBofLXo7DDe1R3Vrb3dpNbXUMdzbzKUlilUMrqexB6impdwcexi+KvA+gePbewk1UTzraOZ7WW2umiILDhgyEdulWfDPhnTfCli9jpkEkcTyNK7SStI7uepLMck1wvhuaf4TeJ7XwreXDTeENZkK6LcSkk6fP1+ys39087M/SvUZDt7VMlYIgrbX4rn/iB4Ph8ceHJ9NMnkXaEXFjdDh7a4XlHB+vX2NbvYc05WIZaUZWZco9TB+HXit/F3huG7ukEOqWztZ6jB0MNzHw4x6H7w9iK6sV5rGg8H/GYKh2af4wtGcp/CL6ADJHu0Z591r0oc9K1fkYMqarerpulXl82ALaB5jn/ZUn+lcX8GLD7H8MtCkfJmvYnv5WPUvM5kJ/8AHh+VbHxPd4/hz4lMX3/7NnA/FCKn8HW6Wvg/QoIhhItPt1Ue3liok9LFRWlzWoAz/KkNKKztY0OF+MF/O+g2PhmxkaK88T3qaarL96OEjdM34IG/Ouvs9OttMtLextI1it7WNYYlXoqqMCuL8SKbz42eDLaTmKz02/vUX/pp8kYP5Ma7s54qpqyJjuZfiX+2BpTDQfsq3zyIoluPuxR7hvYepAzgeuKyPAfiDUdW1XxFp9xdR6lZaXPFDbaiihfOZkzIhA4JU4BPvWl4tfXotIEvhy2tLq9SaNpIbg4EkORvAP8Aex096wfBei6hD411zxAbB9F0q9t4YY9NcjdJMpO6YqOFOPl464yaFsDO8zQaT3ozTYxjDNNYZUinn6Uw1DKuc9448Jr4z8K6jojHZLNH5lrIODDOnzRsD2wwFR/DjxNN4w8Eabqt0nl3xVre8TH3Z4yUcfmua6ZOGH1rhvhhCbDUvG+mr/qINflmiU/wiVFcj6ZJqk7rUlrU7cKRTiDxjrS5pQKhbFXOC+MCPZaDpPiSMZm0DVra7JHXy2YRyDPYYf8ASvSFw30PP8q4b4wxiT4V+K1xkjTZXHsVGR+orq9CkabRNPkc5Z7WJiT3JUVutjGRQ8eWzX3gjX7dAS8mn3AUAZJPltiqnw/vFv8AwD4cukYMsmnQHI9dgH9DXSyRrLG0b8q4KkeoNeefBVns/Cd14cnwLjw/qNzp7Dvs3l0P4qwqWuo09LHdk80q88etIepFAHvWNjXocF4yJ0r4p+BNZY4huxd6RKSOAZEDx/iWjxXet1IrmfiX4cufE3hKeLTiF1Sxlj1CwY9p4juUfjyv41c8HeKLfxp4bsdctlKLcJ+9hP3oJRw6MOxDAitXqiFozaH/ANagIAf/AK1KBRSRVhe1Mlk8mF5MZ2KWx64FOqO4BMEuIzL8jfux1fjp+PSgDkvC/ibxTr1xbT3OiaRb6XOC/mx35kmVexKbcZz711mc88815FAlvq174Rm8MaRd6NrUF8Hv7cqy+RajIkSU9Gzxt969gYAsSO5qGmOyuCrlgO+a4f4YSrf6j411KM7objXpIo37MIkRDj2yCK3PG/imLwb4Wv8AWpBvlij8u2iHJmnb5Y0UdyWI/Wq3w28MSeDfBWm6TcHN2qNPdsOd1xId8n6sapR0uS3qdNj2pwHtQoz+eD7U7GD6+mKSQ7nG/GJxF8K/Fjn/AKBky/mMV1WgIU0PTlbhltYgf++BXE/GmR7jwla6JCR52uapaaeEHVkMgZ//AB1Gr0NEWNAiDCqAAPatlojKTFJ4rzmdT4Q+MCXBIj0zxbbCFiT8ovYR8v4tHx9RXox4rmviF4RHjTwxc6bHL9nvUIuLK4HBguE5Rvpng+xNAkbhz0xigcdelc38P/Fj+LtBEt5CLXWLKQ2mp2neG4Tg8eh+8D6Gul5AOMAjv6Vk1ZmqYo3K2QCK8w8QRXnwn8RXXivTLSW88K6o4k1mxgUs9lN0+1RqOoP8YHpmqs/gi2t/GOjaWusa7eaq0r6rfTtfSbBCr8KyZ2gEkKBjsa9XPzg5UENnOeQR6c1UdCWitpmp2Os6fb6jpt3DeWVwnmQzwtuV19c1ZzXnF18OdV8J302qfDnUYdN85jJc6HeZaxuGPUp/zyY+o4z2qZPjDaaNItr430LVPC1x3nkiM9m5/wBmaMEY+oFNrqhp2PQfwo5rC07x94R1eFZtP8UaLcxt0K3iZ/LNLfeOvCWmIZL3xPotuo/56XkY/TNRZ3Hc2ShySQOevFQajf2mlWU9/qF1FaWkCGSWeVgqoo7k/wBK4i4+Mmnan/o/gzRtU8V3ROFe2hMVqp9WmcBcfTNMtvh9rHi69h1T4j3sN2IXEttoVlkWdu3YyE8zMPfj2pqNtxczINDt7v4n+JbPxZqNtLaeGNLYvotlMCr3cvT7XIp6DH3Aee/Fdx4ok1ODwvq8ujIX1NLSVrVQMlpdp24984rRRNoAwAAMAAYCjsAOwp0qu0TqjlHKkK4Gdpx1x3obuwseL6Br1ppniT4ff2RqFzJdauJrTWIpmcl5BDvJdW6Mrg/hXtrgDOPfiuJ0fwfqkmtWGreI9Rs9Qn0vzTafZYPKDSOMNK4/vbeMDitjxn4ttfBfhu71q7BkMI2QQLy1xMxASNR3LNiq3Ezm7vHiz4w2dqh32PhG2NxKcfKbycYRfqseT/wKvRgSMcVyHw18M3Phzw+W1QiTWtSma/1KQd5352D2UYUewrrutNu5LQvXijFHSg9KoR5x460PVPC2sjx/4VtmuZ0jCaxpqf8AMQtx0Zf+mqDOPUDFdh4c8Q6X4s0e21nR7pbqzuVBRh1B7qw6hgeCO2K1ueg615nr/grWPB2sXHiv4ewxu9y3mapoDttgvvWSPskv04NFk9B3Ok07wtJZeOdd8SzXazLqVtbWsMW3mFYt2efctmuhPX9a53wZ8QNG8c28v2CSS31C2O28025Gy5tX7hkPb3HB9a6E8dRWc7lxEKg/Wo3QshjIDIeqsNwP1zUtIKi5Vjn7vwJ4Tv5jPd+FtEmmPBkazj3EfXGaLXwJ4TsnVrbwrocTL0YWUeR+lb5ApRR1GNWMJGI0ARBwqoMAD04p6qB2/SlFLnHvTJENGaTr0/Ss3X/Eek+FtMk1LWr6KztUH3nOS5/uovViemAM0LUGXb27trG1lvLyeK3tYFMkk0h2qqjqSTXnfh2Cb4n+JoPGN/DLD4c0xz/YVpKCpupOhu3U/kg9OabBperfFq4h1DxFZ3Gk+EYXEtrpMnE+pEcrJcDsncJ+fpXpcUaxoqIioqDaqKMBQOgAq9iSVBjn1p1IKWhCHGgGjrTe9FyRxpjDNSHpTDiqYI47xh8M9F8WXUepsbjS9cgA8jVtPby7hPZj0dfZs8Vip4g+IHgkCHxLo6+LdMTpqmkIEuVHrJbk8n1KH8K9JPvzUUiHcNp2+pHei+lmUlqc14f+JfhDxPKbfTdctftY62dwTBOp9Cj4OfwrptjYzisbXvBfh3xUu3W9DsL8jo8sQ3j6N1H51zg+D9hY4Ph/xH4p0ErwsdtftLEB6bJdwqHBdCr2O6I4pAMdjXEjwZ47teLP4mXMinte6XBIf020yTwj8RJl2yfEsQj1g0WEH9SaXJ3HzHeBSRwD+VY3iHxp4a8KQ+ZruuWGn+iSyje3sFHJP0Fck/wqutSkI1/4geL9SGMGKC5W0jPsVjA4rV0D4YeDvDN152neHrP7U3W7uR58x/4E+SD9KdkmGrMt/iJ4g8Vp5XgPwxO8L8DV9aU21so9UQ/O/wBOKt+H/hrbW+prr3ifUJfE+vj7tzcri3tfaCL7q/Xk+9ddcoxYSZJx2qxGQ65z+NLn6IOUco+csTlj1NSjiqzny3BPSnyyALnNK4+Un3Ang06qbho1Dq1W4mLKCe4qkyJRsf/Z"
+      ],
+      "section": "실전 Training",
+      "chapter": "05 집합의 뜻과 표현"
+    }
+  ]
+}

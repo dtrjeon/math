@@ -1,0 +1,2301 @@
+{
+  "id": "m1_2612_s2_tb_senmath_07_prop_q0853-0960",
+  "title": "명제 0853~0960",
+  "unit": "II. 집합과 명제 - 07 명제",
+  "category": "textbook",
+  "examType": "workbook",
+  "source": "쎈 라이트 공통수학2 B·실전 p.117~133",
+  "group": "쎈 라이트 공통수학2",
+  "grade": "m1",
+  "semester": "s2",
+  "problems": [
+    {
+      "id": "0853",
+      "num": 853,
+      "number": "0853",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 명제가 아닌 것은?",
+      "choices": [
+        "\\(x^2-1=(x+1)(x-1)\\)",
+        "\\(3x>x\\)",
+        "\\(x>3\\)이면 \\(x+2>5\\)이다.",
+        "\\(x<y\\)이면 \\(2x>2y\\)이다.",
+        "사각형의 대각선은 \\(4\\)개이다."
+      ],
+      "correct": 1,
+      "answer": "\\(3x>x\\)",
+      "solution": [
+        "\\(3x>x\\)는 \\(x\\)의 값에 따라 참, 거짓이 달라지므로 명제가 아니다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0854",
+      "num": 854,
+      "number": "0854",
+      "diff": "low",
+      "type": "mc",
+      "question": "다음 중 참인 명제인 것은?",
+      "choices": [
+        "\\(0.001\\)은 \\(0\\)에 가까운 수이다.",
+        "\\(10000\\)은 큰 수이다.",
+        "\\(\\sqrt{9}\\)는 무리수이다.",
+        "이등변삼각형의 세 내각의 크기는 모두 같다.",
+        "정오각형의 한 내각의 크기는 \\(108^\\circ\\)이다."
+      ],
+      "correct": 4,
+      "answer": "정오각형의 한 내각의 크기는 \\(108^\\circ\\)이다.",
+      "solution": [
+        "정오각형의 한 내각의 크기는 \\(\\dfrac{180^\\circ\\times3}{5}=108^\\circ\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0855",
+      "num": 855,
+      "number": "0855",
+      "diff": "mid",
+      "type": "mc",
+      "question": "명제인 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. \\(x+5=8\\)\nㄴ. \\(48\\div6>9\\)\nㄷ. \\(x-2x=-x\\)\nㄹ. \\(x+3<3\\)",
+      "choices": [
+        "ㄱ, ㄴ",
+        "ㄴ, ㄷ",
+        "ㄷ, ㄹ",
+        "ㄱ, ㄷ, ㄹ",
+        "ㄴ, ㄷ, ㄹ"
+      ],
+      "correct": 1,
+      "answer": "ㄴ, ㄷ",
+      "solution": [
+        "ㄴ은 거짓인 명제, ㄷ은 참인 명제이다.",
+        "ㄱ, ㄹ은 \\(x\\)의 값에 따라 달라지므로 명제가 아니다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0856",
+      "num": 856,
+      "number": "0856",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 조건\n'\\(p:\\ -3\\le x\\le1\\)', '\\(q:\\ 0<x<3\\)'\n에 대하여 조건 '\\(\\sim p\\) 또는 \\(q\\)'의 부정을 구하시오.",
+      "answer": "-3≤x≤0",
+      "solution": [
+        "\\(\\sim(\\sim p \\text{ 또는 } q)\\)는 '\\(p\\)이고 \\(\\sim q\\)'",
+        "\\(-3\\le x\\le1\\)이고 (\\(x\\le0\\) 또는 \\(x\\ge3\\))이므로 \\(-3\\le x\\le0\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0857",
+      "num": 857,
+      "number": "0857",
+      "diff": "low",
+      "type": "mc",
+      "question": "조건 '\\(x\\in A\\)이고 \\(x\\in B\\)'의 부정은?",
+      "choices": [
+        "\\(x\\notin A\\)이고 \\(x\\notin B\\)",
+        "\\(x\\in A\\) 또는 \\(x\\in B\\)",
+        "\\(x\\notin A\\) 또는 \\(x\\in B\\)",
+        "\\(x\\in A\\) 또는 \\(x\\notin B\\)",
+        "\\(x\\notin A\\) 또는 \\(x\\notin B\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(x\\notin A\\) 또는 \\(x\\notin B\\)",
+      "solution": [
+        "'이고'의 부정은 '또는'이다.",
+        "\\(x\\notin A\\) 또는 \\(x\\notin B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0858",
+      "num": 858,
+      "number": "0858",
+      "diff": "mid",
+      "type": "mc",
+      "question": "부정이 참인 명제인 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. \\(64\\)는 \\(4\\)의 배수이다.\nㄴ. \\(3^2>(-3)^2\\)\nㄷ. \\(2\\)는 합성수이다.\nㄹ. \\(1\\in\\{x\\mid x^2-2x+1\\le0\\}\\)",
+      "choices": [
+        "ㄱ, ㄴ",
+        "ㄱ, ㄹ",
+        "ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄴ, ㄷ, ㄹ"
+      ],
+      "correct": 2,
+      "answer": "ㄴ, ㄷ",
+      "solution": [
+        "부정이 참이면 원래 명제가 거짓이다.",
+        "ㄴ(\\(9>9\\))과 ㄷ이 거짓이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0859",
+      "num": 859,
+      "number": "0859",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 임의의 실수 \\(a,\\ b,\\ c\\)에 대하여 조건\n'\\((a-b)(b-c)(c-a)=0\\)'\n의 부정과 서로 같은 것은?",
+      "choices": [
+        "\\(a=b=c\\)",
+        "\\(a\\ne b\\)이고 \\(b\\ne c\\)이고 \\(c\\ne a\\)",
+        "\\(a\\ne b\\) 또는 \\(b\\ne c\\) 또는 \\(c\\ne a\\)",
+        "\\(a,\\ b,\\ c\\) 중 서로 같은 것이 적어도 하나 있다.",
+        "\\(a,\\ b,\\ c\\) 중 서로 다른 것이 적어도 하나 있다."
+      ],
+      "correct": 1,
+      "answer": "\\(a\\ne b\\)이고 \\(b\\ne c\\)이고 \\(c\\ne a\\)",
+      "solution": [
+        "\\(a=b\\) 또는 \\(b=c\\) 또는 \\(c=a\\)의 부정은 \\(a\\ne b\\)이고 \\(b\\ne c\\)이고 \\(c\\ne a\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0860",
+      "num": 860,
+      "number": "0860",
+      "diff": "high",
+      "type": "fillin",
+      "question": "정현, 민아, 수지가 각각 도서관, 영화관, 공원 중 한 곳에 다녀와서 다음과 같이 말했다.\n정현: 나는 영화관에 다녀왔어.\n민아: 나는 도서관에 다녀오지 않았어.\n수지: 나는 영화관에 다녀오지 않았어.\n세 사람이 모두 다른 곳을 다녀왔고 한 사람만 진실을 말한다고 할 때, 공원에 다녀온 사람을 말하시오.",
+      "answer": "민아",
+      "solution": [
+        "한 사람만 진실인 경우는 정현-도서관, 민아-공원, 수지-영화관뿐이다.",
+        "공원에 다녀온 사람은 민아"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0861",
+      "num": 861,
+      "number": "0861",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 한 자리 자연수}\\}\\)에 대하여 조건 \\(p\\)가 '\\(p:\\ x^2-6x-16<0\\)'일 때, 조건 \\(p\\)의 진리집합의 원소의 개수를 구하시오.",
+      "answer": "7",
+      "solution": [
+        "\\((x+2)(x-8)<0\\)에서 \\(-2<x<8\\)",
+        "진리집합은 \\(\\{1,2,\\cdots,7\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0862",
+      "num": 862,
+      "number": "0862",
+      "diff": "low",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 10 이하의 자연수}\\}\\)에 대하여 조건 \\(p\\)가\n'\\(p:\\ x\\)는 홀수 또는 \\(10\\)의 약수'\n일 때, 조건 \\(\\sim p\\)의 진리집합의 모든 원소의 합은?",
+      "choices": [
+        "\\(12\\)",
+        "\\(14\\)",
+        "\\(16\\)",
+        "\\(18\\)",
+        "\\(20\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(18\\)",
+      "solution": [
+        "\\(p\\)의 진리집합은 \\(\\{1,2,3,5,7,9,10\\}\\)",
+        "\\(\\sim p\\): \\(\\{4,6,8\\}\\), 합은 18"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0863",
+      "num": 863,
+      "number": "0863",
+      "diff": "low",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{1,\\,2,\\,3,\\,\\cdots,\\,50\\}\\)에 대하여 두 조건 \\(p,\\ q\\)가\n'\\(p:\\ x\\)는 \\(3\\)의 배수', '\\(q:\\ x\\)는 \\(4\\)의 배수'\n일 때, 조건 '\\(p\\)이고 \\(q\\)'의 진리집합을 구하시오.",
+      "answer": "{12, 24, 36, 48}",
+      "solution": [
+        "3과 4의 공배수, 즉 50 이하의 12의 배수이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0864",
+      "num": 864,
+      "number": "0864",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)에 대하여 두 조건 '\\(p:\\ x<0\\)', '\\(q:\\ x<2\\)'의 진리집합을 각각 \\(P,\\ Q\\)라 할 때, 다음 중 조건 '\\(0\\le x<2\\)'의 진리집합을 나타낸 것은?",
+      "choices": [
+        "\\(P\\cup Q\\)",
+        "\\(P\\cap Q\\)",
+        "\\(P\\cup Q^C\\)",
+        "\\(P\\cap Q^C\\)",
+        "\\(P^C\\cap Q\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(P^C\\cap Q\\)",
+      "solution": [
+        "\\(P^C=\\{x\\mid x\\ge0\\}\\)이므로 \\(P^C\\cap Q=\\{x\\mid 0\\le x<2\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0865",
+      "num": 865,
+      "number": "0865",
+      "diff": "high",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)가 정수 전체의 집합일 때, 두 조건\n'\\(p:\\ |x-3|>2\\)', '\\(q:\\ x^2+3x-10=0\\)'\n에 대하여 조건 '\\(\\sim p\\) 또는 \\(q\\)'의 진리집합의 모든 원소의 합을 구하시오.",
+      "answer": "10",
+      "solution": [
+        "\\(\\sim p\\): \\(|x-3|\\le2\\)에서 \\(\\{1,2,3,4,5\\}\\)",
+        "\\(q\\): \\(\\{-5,\\,2\\}\\)",
+        "합집합의 원소의 합은 10"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0866",
+      "num": 866,
+      "number": "0866",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 명제 중 참인 것은?",
+      "choices": [
+        "\\(x=-1\\)이면 \\(2x-3=5\\)이다.",
+        "\\(x\\)가 짝수인 자연수이면 \\(3x\\)는 홀수이다.",
+        "\\(x,\\ y\\)가 홀수인 자연수이면 \\(x+y\\)는 홀수이다.",
+        "\\(x,\\ y\\)가 자연수이면 \\(x+y\\)는 자연수이다.",
+        "\\(\\triangle\\mathrm{ABC}\\)가 이등변삼각형이면 \\(\\angle\\mathrm{A}=\\angle\\mathrm{B}\\)이다."
+      ],
+      "correct": 3,
+      "answer": "\\(x,\\ y\\)가 자연수이면 \\(x+y\\)는 자연수이다.",
+      "solution": [
+        "자연수끼리의 합은 자연수이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0867",
+      "num": 867,
+      "number": "0867",
+      "diff": "low",
+      "type": "mc",
+      "question": "다음 명제 중 거짓인 것은?",
+      "choices": [
+        "\\(|x|=0\\)이면 \\(x=0\\)이다.",
+        "실수 \\(x\\)에 대하여 \\(x^2\\le1\\)이면 \\(-1\\le x\\le1\\)이다.",
+        "\\(\\square\\mathrm{ABCD}\\)의 네 변의 길이가 모두 같으면 \\(\\square\\mathrm{ABCD}\\)는 마름모이다.",
+        "두 원의 넓이가 같으면 두 원은 합동이다.",
+        "\\(x\\)가 \\(2\\)의 양의 배수이면 \\(x\\)는 \\(4\\)의 양의 배수이다."
+      ],
+      "correct": 4,
+      "answer": "\\(x\\)가 \\(2\\)의 양의 배수이면 \\(x\\)는 \\(4\\)의 양의 배수이다.",
+      "solution": [
+        "\\(x=2\\)는 2의 배수이지만 4의 배수가 아니다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0868",
+      "num": 868,
+      "number": "0868",
+      "diff": "mid",
+      "type": "mc",
+      "question": "\\(x,\\ y\\)가 실수일 때, 참인 명제인 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. \\(x>y\\)이면 \\(x^2>y^2\\)이다.\nㄴ. \\(x>y\\)이면 \\(x-y>0\\)이다.\nㄷ. \\(xy=0\\)이면 \\(|x|+|y|=0\\)이다.",
+      "choices": [
+        "ㄱ",
+        "ㄴ",
+        "ㄷ",
+        "ㄱ, ㄷ",
+        "ㄴ, ㄷ"
+      ],
+      "correct": 1,
+      "answer": "ㄴ",
+      "solution": [
+        "ㄱ. 반례 \\(x=1,\\ y=-2\\)",
+        "ㄴ. 참",
+        "ㄷ. 반례 \\(x=0,\\ y=1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0869",
+      "num": 869,
+      "number": "0869",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)에 대하여 두 조건 \\(p,\\ q\\)의 진리집합을 각각 \\(P,\\ Q\\)라 할 때, 두 집합 \\(P,\\ Q\\)는 오른쪽 그림과 같다. 이때 명제 \\(q\\longrightarrow p\\)가 거짓임을 보이는 원소는?",
+      "choices": [
+        "\\(a\\)",
+        "\\(b\\)",
+        "\\(c\\)",
+        "\\(d\\)",
+        "\\(e\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(c\\)",
+      "solution": [
+        "\\(Q\\)의 원소이지만 \\(P\\)의 원소가 아닌 것은 \\(c\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCABzAKADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6jJwDTc7unNYPjzxjZeBPDN3rl6rSiEBYYE+9PK3CoPcmuBsfAXjrxxbDVPGXjLUtBa4UPFpGisIltkPQO/Vm9feuOxqet4OehpckckYHqTXk5+BFvKuyTx742ceh1A/4U+1+AGj288MzeKfF1w0UiuFk1ElWIOcEY6UtBlj4qatrr+MPBnhvw7rM+nT6rcSNeCKNWIto1yzHI454rS8dQ6rd634W0bSdcurBpLlpLsw4JkgRckN9TgfjXO6tPH4d+Ocmu6/Fdrpx0RLTTLhYmkiRy+ZASBw3T866jw1Bc694su/FtxbzW1mtuLKwjnG12XOWkwemf5CqYjqm1GyjGGvLZdvB3TKCMfjUD+ItFiJD6xp0f+9dRj+tcFefs8fDi8vZ7280W4uprmRpZHe8kwWJyeAcU6H9n34XW+NvhO3P+/K7fzak0khq52EnjfwtD9/xLoq/W9j/AMaqy/EvwTDw/i7QQf8Ar+j/AMayoPg18O4BtTwbpOP9qLcauxfCrwHEQyeDtEBHf7Kp/pUpoYN8WPAKtg+MdCz/ANfamo2+MXw7j4fxroSkdvtS1ej+H/hKP/V+GNGX/t0T/CrC+DPDSDC+HNGwP+nOP/CmmgsY4+NPw4PTxtoh+lwDTz8Zfh0F3Hxno+P+u4rZTwl4dQ7k8PaOreos4wf5VKfDmiEf8gXTD/27J/hTbiLlOcPxr+G2Mnxtov8A3+FKPjZ8N2HHjTSG+ktbx8MaET/yAdJP1tI/8KenhnQl6aHpS/S1Qf0obQrHOSfG/wCGsf3vGekj/toah/4Xt8MM4/4TTTM/7zY/lXVN4a0MjnRNLP1tU/wqJvC2gN97QNJP1tI/8KNB2MC2+Nfw3vJhDD400cOem+bYD+LYFdpa3MN5Ck9vLHNDIMxyRMGVx7EcGsWfwV4Yu4Whn8M6NJE4wVayjwfXtXn+m6d/wpz4iaXpGnSS/wDCJeKXeKG0dyw0+8Ubhsz0RxnjsaaSewmX/jMq3XiX4cafKA0Nxrwd0PRtkbEZH1wa9MbnOM9a8s+MEhHxE+Fqjvq8p/8AIYr1Q0pjQwKBzgZpwxQeOlJnIyMH3FKyKHEKw5UH0yM0h49u1AIpQQ3FMT0GkZrjvGfxDTwnr2j6Emi3+p32r7/s627KBleWzk8cc5qbWPip4R0PWbXRJtXiuNUuZBGlpajznBP94LnA+prjLuDUvGHx5v7jTLqGBfCmlLbJJKu9PtE/zNwD2XH5UKPcSZ13h7x9Hqviy78KX+lXOlaxb2y3gikYOksJONysPfiuxxjivP4tDj+H7av441ZtQ8Ra1cRJDI1rb7mSEHiOOMdAOvrU/hz40eDPEdytol/Npl652raalCbeQn23cfqaTS6Bc7odajurmGytprm5lWGCFDJJI5wqKBkk/lXMeLfid4W8FOkOqamrXcv+qsrUGWeT0wi//Wrz/wCIvjXWvGfwo8TTQeGdY0WyjSH97eptknhLjzCqDnAUH86YbnU6V4/8S+LLSbWvDWgQHRELfZ3vJCs18q5y0a9lOOM9a6nwd4rsPG3h211vTt6wXAYFHHzRupwyn3BzXES/FjQ/Dmlf2VBayw3MWmxyaTZoA7XiFcR7MZ79j6VmeFNWvvgl4R0rR9V8L65qEDxNe3+oWEQlSCaVyzJtHPGe3pRYR7GTignIzXPeE/Hvhrx1bGfQNWt7sp/rYs7ZovZkPINdADuHtQ9B3AmmlqU0h4qSkOVq80+LbZ8UfDVfXxEp/KJ/8a9KzXlnxnDf8JJ8NCCQf+EjQce6H/Cqg9RMPi4pf4lfCxR/0FZyfwjBr1JyqBnZgqLksScBR615t8TYvO+KfwwQDlb28k/AQ10/xI07U9Y8Eazp+jllvbiAxpt+8VJG4A+pGQKJPYSZ538UvHVl4w8LHQPDz6mbjVr+LTrS+gUpG77/AJyrdwAGr17TdPTSdLtNPiZnS2hSIOxyW2gDJPqeteP6XoPiWT4i+EF/4Raay8J6HZuLYPIo2TFcGSQDv1wPevaHI2MxYIAMlm4C465o8hmfruvab4a0q41bV7uOzsbZd0k0hwB7D1J7AV5rbr4t+NMRuHuLzwn4MYnyo4iUvtQUfxM3/LND2xzUGnWn/C8vFz63fhz4I0K4MWn2jfd1K5U/NM3qingV6+oXjbtCgAKoGAAOgxT0QtzC8K+APC/gm38rQtHtbVyPnuCu6aQ+rOckmm+GvAuj+FdQ1S/01rtrrVpfOunnnL727H2rou1Icgd/pSuO1hGdlZcHA6n6eteLePBH8cr+fwr4a0+ylsLOUR6j4jmiBELA8x25/ib1I4Fb/wATdY1LW9Usfht4fuWg1DVU83UruLg2Vnn5sHszcgV3Hh7w3pvhPQrTQ9It1gsrVdqqOrHux9STyaeyFuzxaz8AXn7PuszeI9MsD4m0C4RBeSSxh7+yx/Gp7p1yK9v0fWNL8VaJb39hPDf6fexfK3BDgjlSPX1Bq7hWRkZQykYKtyCO4OfavI4rcfBf4gQJCSvg3xTP5YQ/d06+PIx6K/8AOhe8Jm7q/wAGNDudf0vXtHuLnRL2xUxbrXDCWI/wENnb9RjFd/GPJjVFzhVCjPJobAYjGD0NB6Umykjh/GXwm0bxPcLqumO/h7xHDzb6tp42SBvRwMB1PoapeCviFq9vr3/CEePraKx8QBS9leR8W+qxjuh7P6r9a9DJ7VzfxC8DWvj7w82nyObe+t28+wvE4e2nX7rA9hxg+1ClfRhKNtTpc8n29q5Dxr49HhzWNN0Cz8g6pqCPPunJ8uCFPvOQOTzwAKi+FXjK48WaDNa6soh8Q6PKbHVIehEi9HA/usMH8ah8U/D+71XxpaeK9M1G2tbpLM2UguIPN2oTuyno31qdtxrU3/Bep6vrHh6C9121jtbx5HGyNSoZA2FbB5GRg/jXKfFdBL4j+HKEAkeIVb8onzXeaXZmwsYrdriW4ZR80sp+Zz3JrhviawPjL4bx+utO35QtST964WsiL4gPn4z/AA1i7f8AEwf/AMhKK9JY815b8QnZvjv8N41/hivnP02AV6k/3qqehMBeoz61558bdYvbXwva+HdJkZNT8S3aabC6nDIjf6xh9Fz+dehr0ry3Xmj1v9oTw/YsWZND0ie/KdhI7bVP1xSiNnfaB4fsvDOiWOiafGI7SxiWJBjrjqx9yea0lAHSjJP1pM7QWYhVAJJJwAKEyrWQ4U24uI7O3lupm2RQo0jsegUDJP6VBbalZXcjR217bTuq7mSJwzAevB6Vy3xo1SXR/hV4luoTiU2bQp7s5CD/ANCo6ktmP8FLd9YtdX8e3qZuvEV07xE9Y7VCVjUe3Gfxr0vBzjFYvgnShofg/Q9M2hTa2UMbAeoQZ/Wsn4veIbrwt8O9Y1SwvPsd8iKlvKFDESMwAAB+tUtXYNjr296534jeF4/GXgfVtHYfvZITJbsOscyfMjL6HIpfA3iOy8QaHEkGqrqd5ZJHDeybdrebt5JHbJzXRx/fApLRhujkfhZ4pk8YfD/R9WuD/pZi8m6HcTIdrZ98iurrzL4Fq1pZ+MdLwPLsPEl3HGB2DEP/ADavTDwCSQAOSewHvRLew09ANAOBWDpXjfQdc1WTS9PvWnuEVnyIm8twDglWxg/ga2wTmoehW55nrS/8Id8ctH1SLCWXi62fT7kdALiIbkb6kHFemEDkfhXm3x5BttE8NawgBk03xDZyKPUM20j9a9LYfO31py2uKOgKAK82+J8hj8dfDNj93+2JVP1MJFelCvNfikm/xx8Mk7/21I35RE0R3CWweMITJ+0D4EbsunX7fkBXpZ61574nTd8fPBZ640vUM+33f8a79id1VV6EwRID2ry2xiMf7Smrs5A87w7EY/UgSYP8q9RXNeXeP2Xwx8YPBXilwFtr5JtGuHJ4Bf5kz+OamASR6jXnnxW1GWXUvDPhc3RsdP1i5ka+uQ23MMS7jHntuOBXoZBUkY6Gq95ptnqIi+22kFz5L+ZH5qBvLb1GehoQzy74IDQ9S8Q+M9c0m3EKz3q20EYQrshjUAH/AIEea2P2gLeS4+D/AIhMXWGKOfn0SRWP8q76G2hg3+TDFGHO5tihcn1OKo+KNETxJ4a1XRpQCt9ayQc+rKQP1xT6iZY0e4W80iwuVYMs1tE4I75QGvP/AIxJBeav4PstWWRdAW+e8vnCFld4lzFG2P7zH8eKufBDW5NW+HGn2twQt9pRbTrlO6SRnbg/hg13pO4YIVh2BGaFJJha5w/ww0O9t7vxH4nv7T7BJ4guo5obMrhoYY02JuHZiOcdq7lOHHPHfNGCa5D4p+Km8HeBNV1OP5rySP7LZp3knkO1QB9TT3YWsjC+A0n9oaT4r1kD93qfiO9mjI6FAQoI/Ktv4wW+uXXw61eDw+kzXsiqpEIzIYiwEgXHOduavfDjwt/whngbRtDJzLbW4844+9I3zOT/AMCJro+evehv3riSOW8GXFnNp8EOn6LPY2VlAlvBLcw+XI4wM8HkDiukHrSsGJ5JpMYwAD+A/lUNmi0R5p8c5jdWXhLQY0LTap4htQoH92Nt7H8q9Oc/MfTNeXOw8afHW3SEmWw8F2TGVx9z7bNwF+oUZr09Rx1zTnskTHUeo71578REEnxE+GiHqNRu3/K3NehrXnfj85+LHw0XOMTX7f8AkDFOC1CTHa2+/wDaD8NR/wBzQrx/zkUf0r0Bh8x+tecasd37SOhjPCeG7g/XMwr0lvvUVehMNxBXN/EfwanjvwdfaOG8q6wJrSYdYp0O5Dn6jH410wxTk4NKJUjifhT46/4TXw7svU+z65pbfY9TtX4aOVeN2PQ4yK7bb2Irznx94G1aw1tfHvgUKmvQri9sC22PVoR/Aw/56AdD9K2PAnxO0Lx2jW9q72OqwL/pWl3Y2XEDd8g9R7itHHsRc64LSqMEeoOaU5HSl7VOwNnkGuyn4Q/ElvEEoK+E/EzrHfSY+Syu+Ash9FboTXrSgMAysGVhlWHII9c1BrOk2PiHS7nS9Uto7qzuUMcsUgyGB/rXkM3inUf2fHg03xI0+qeDJpPLstRVt9xZHk+XIp5ZR2IyelVypgnY9lZlRWZ2CKoJZmONo9fp1ryfS5v+FxeP4dZRWPhDwxMws2YfLqF50MgHdE7HuazbTxJqn7Qt1c2WizS6T4Ft38u7u1bbd6iRyY1HWNPXua9g0nSLHRNMt9N0u1S0srZBHFDGuAoFDVkCLh55xTcUuCOMGkdgiMzsqqvJZjgAe9Zoq4hArjviT49XwVpccFjEbzxFqTfZ9L09OXlkPG4jsi9SfasrxJ8YrVb9tA8D2DeK9fPylLY5trU/3pZOgA64HNXfAfw3l0TUZvFHii9TWPFl2MS3JH7q0T/nlCp+6o6Z6mtIxSVxNl74a+B/+EE8NLZ3E32rU7uRrvUro9Zp35P4DoPYV1WD360/HA+lGPaoeruNaCKM9a82+IgI+LHwzYf8/F6P/INelqBjNedeOUEvxf8AhxHn7h1CXH0hA/rVwWorlXUldv2ldGOPlHhuck/9tgP8K9LYHdXmPxRuZfBPjrw18Q5Ink0i3hl0rVHRdxt4pGDLKQOcBhg16RZahaavaR3mn3cF3byKHSWFwysp6EEZpVFohR3JkPXNSA1GnQk469zipUdCOGU49xURKkx4PGK5Hxp8LfDXjh47q/tpLXUof9TqNk5huIvo46j2NdU1zAv3poh9WH+NRnUbJB813bg+8qj+taXZmeZx+G/i34VBTSPFWmeJLRF/dw6vBsmPoDIvX6mp4/E/xfChJvAGiO44LpquFP4EZrv5Na0xM7tRslHvOn+NVpPFGgw/6zW9Kjx/eu4x/WocmUjh3g+M3iESRvdeHPC0LDGYVN3KPoTgZ/CrmjfB3SYb+DVfE2o3/ivVISGjl1J90UbeqxD5R+VdHL488JRH974p0NPrex8f+PVWk+J/gaAZk8Y6Co/6/Yz/AFppsDG1r4LeHr7UZtU0W4v/AAzqcp3PcaVJ5Yc+rJ90/iKzv+EN+L2kKE0r4iadqcY6f2rpo3492Q8muil+MHw7iHz+NdBHt9rT/Go1+NHw47eNdEP0uQavURgtofxtugEk8X+FrMd3t9PZmH/fR60jfBSbXNo8a+NvEPiCPOWtFlFtbk+6pjI/Gtxvjb8NgcHxroo/7bVG/wAc/hmvXxrpB9lkJ/kKT5hnS+HvDOjeFNPWw0LTLbTrVf4IEC7vcnqT7mtQDHI4rg/+F8fDELn/AITPTPzb/Cmj4+/DJjx4x0//AL5f/CptINTvs5orh0+N/wAN5cbfF+nHPuw/pT5vjR8O4BmTxfpqj3Y/4UvIqz7HakgAmvOfFb7vjb4BUAEiz1Jj7fIgp998fPhtbQsyeKbe8fHywWkbyyyH0VQOTVTwFYaz4z8ZSfEXXdOm0m1itTY6Np8wxMsLEFpZB2ZuMDsK0iraslnp01tBdwSW1xFHNDKhV43UMrA9QQeor5k+JHw+8OeG9eaLRbGbTYpBlo7S7miQ8f3VcCiimJHIxeHrKUeW8uosh/hOoXGP/Q6uxeCdEIX91e89f9PuP/i6KKBs3bH4WeErpFefTp5GPUtfXBz/AOP10Gn/AAX8ByxgyaDvP+1dzn/2eiimI27P4GfDqQDf4Zgb/enlP/s9bmnfAj4agA/8IjYN/vF2H6tRRSGbEHwW+HMBwng3RvxgB/nVuP4TeAYeU8H6GD/16J/hRRQiWWk+Hng+Igp4X0VSPSzj/wAKtL4T8PRjCaDpSj2tI/8ACiihAh3/AAi+g9f7D0v/AMBY/wDCkPhTw+wwdC0o/W0j/wAKKKGMi/4Q7w0DkeHtIz6/Y4/8KkHhbQBwND0sfS0j/wAKKKgY4eGdDHTRtOH0tk/wpH8K6BIMPommtn+9bIf6UUVPUOZ9xbTwvoWmymay0bTraXrvitkVvzArQTnrRRVSA//Z"
+      ],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0870",
+      "num": 870,
+      "number": "0870",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "자연수 \\(x\\)에 대하여 두 조건 \\(p,\\ q\\)가\n'\\(p:\\ \\sqrt{x}<5\\)', '\\(q:\\ x^2-10x+9=0\\)'\n일 때, 명제 \\(p\\longrightarrow q\\)가 거짓임을 보이는 반례의 개수를 구하시오.",
+      "answer": "22",
+      "solution": [
+        "\\(p\\)의 진리집합은 \\(\\{1,2,\\cdots,24\\}\\), \\(q\\)의 진리집합은 \\(\\{1,9\\}\\)",
+        "반례는 \\(24-2=22\\)개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0871",
+      "num": 871,
+      "number": "0871",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)에 대하여 두 조건 \\(p,\\ q\\)의 진리집합을 각각 \\(P,\\ Q\\)라 할 때, 다음 중 명제 '\\(\\sim p\\)이면 \\(q\\)이다.'가 거짓임을 보이는 원소가 속하는 집합을 나타낸 것은?",
+      "choices": [
+        "\\(P\\cap Q\\)",
+        "\\(P\\cup Q\\)",
+        "\\(P^C\\cap Q^C\\)",
+        "\\(P^C\\cap Q\\)",
+        "\\(P\\cap Q^C\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(P^C\\cap Q^C\\)",
+      "solution": [
+        "\\(\\sim p\\)를 만족시키면서 \\(q\\)를 만족시키지 않는 원소: \\(P^C\\cap Q^C\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0872",
+      "num": 872,
+      "number": "0872",
+      "diff": "high",
+      "type": "fillin",
+      "question": "두 조건 \\(p,\\ q\\)의 진리집합을 각각 \\(P,\\ Q\\)라 하면\n\\(P\\cup Q=\\{x\\mid x\\text{는 10 이하의 자연수}\\}\\),\n\\(P\\cap Q=\\{3,\\,7\\}\\)\n이다. 명제 \\(p\\longrightarrow q\\)가 거짓임을 보이는 모든 원소의 합을 \\(a\\), 명제 \\(q\\longrightarrow p\\)가 거짓임을 보이는 모든 원소의 합을 \\(b\\)라 할 때, \\(a+b\\)의 값을 구하시오.",
+      "answer": "45",
+      "solution": [
+        "반례의 집합은 \\(P-Q\\)와 \\(Q-P\\)",
+        "\\(a+b=(1+2+\\cdots+10)-(3+7)=45\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0873",
+      "num": 873,
+      "number": "0873",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)에 대하여 두 조건 \\(p,\\ q\\)의 진리집합을 각각 \\(P,\\ Q\\)라 하자. 명제 \\(q\\longrightarrow p\\)가 참일 때, 다음 중 옳지 않은 것은? (단, \\(P\\ne Q\\))",
+      "choices": [
+        "\\(Q\\subset P\\)",
+        "\\(P\\cap Q=Q\\)",
+        "\\(P\\cup Q=P\\)",
+        "\\(P\\cup Q^C=U\\)",
+        "\\(P-Q=\\varnothing\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(P-Q=\\varnothing\\)",
+      "solution": [
+        "\\(Q\\subset P\\)이고 \\(P\\ne Q\\)이므로 \\(P-Q\\ne\\varnothing\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0874",
+      "num": 874,
+      "number": "0874",
+      "diff": "low",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)에 대하여 두 조건 \\(p,\\ q\\)의 진리집합을 각각 \\(P,\\ Q\\)라 하자. \\(P\\cap Q=\\varnothing\\)일 때, 다음 중 항상 참인 명제는?",
+      "choices": [
+        "\\(p\\longrightarrow q\\)",
+        "\\(q\\longrightarrow p\\)",
+        "\\(q\\longrightarrow\\sim p\\)",
+        "\\(\\sim p\\longrightarrow q\\)",
+        "\\(\\sim q\\longrightarrow p\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(q\\longrightarrow\\sim p\\)",
+      "solution": [
+        "\\(P\\cap Q=\\varnothing\\)이면 \\(Q\\subset P^C\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0875",
+      "num": 875,
+      "number": "0875",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)에 대하여 네 조건 \\(p,\\ q,\\ r,\\ s\\)의 진리집합을 각각 \\(P,\\ Q,\\ R,\\ S\\)라 할 때, 네 집합 사이의 포함 관계는 오른쪽 그림과 같다. 다음 중 거짓인 명제는?",
+      "choices": [
+        "\\(p\\longrightarrow\\sim r\\)",
+        "\\(p\\longrightarrow\\sim s\\)",
+        "\\(s\\longrightarrow r\\)",
+        "\\(s\\longrightarrow\\sim q\\)",
+        "\\(\\sim q\\longrightarrow r\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(\\sim q\\longrightarrow r\\)",
+      "solution": [
+        "\\(Q^C\\not\\subset R\\)이므로 \\(\\sim q\\longrightarrow r\\)은 거짓"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0876",
+      "num": 876,
+      "number": "0876",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)에 대하여 세 조건 \\(p,\\ q,\\ r\\)의 진리집합을 각각 \\(P,\\ Q,\\ R\\)라 할 때,\n\\(P\\cap Q=P,\\ Q-R=\\varnothing\\)\n이 성립한다. 이때 항상 참인 명제인 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(p\\longrightarrow r\\)\nㄴ. \\(\\sim q\\longrightarrow r\\)\nㄷ. \\(\\sim r\\longrightarrow\\sim q\\)\nㄹ. \\(q\\longrightarrow\\sim p\\)",
+      "answer": "ㄱ, ㄷ",
+      "solution": [
+        "\\(P\\subset Q\\subset R\\)",
+        "ㄱ. \\(P\\subset R\\) (참)",
+        "ㄷ. \\(R^C\\subset Q^C\\) (참)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0877",
+      "num": 877,
+      "number": "0877",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 조건 '\\(p:\\ |x-1|\\le k\\)', '\\(q:\\ -5<x<5\\)'에 대하여 명제 \\(p\\longrightarrow q\\)가 참이 되도록 하는 자연수 \\(k\\)의 개수는?",
+      "choices": [
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(3\\)",
+      "solution": [
+        "\\(p\\): \\(1-k\\le x\\le1+k\\)",
+        "\\(-5<1-k\\), \\(1+k<5\\)에서 \\(k<4\\)",
+        "자연수 \\(k=1,2,3\\)의 3개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0878",
+      "num": 878,
+      "number": "0878",
+      "diff": "low",
+      "type": "mc",
+      "question": "명제 '\\(-2\\le x\\le5\\)이면 \\(x\\ge k\\)이다.'가 참이 되도록 하는 실수 \\(k\\)의 값의 범위는?",
+      "choices": [
+        "\\(k\\le-2\\)",
+        "\\(k>-2\\)",
+        "\\(k\\le5\\)",
+        "\\(k<5\\)",
+        "\\(k>5\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(k\\le-2\\)",
+      "solution": [
+        "\\(\\{x\\mid -2\\le x\\le5\\}\\subset\\{x\\mid x\\ge k\\}\\)이므로 \\(k\\le-2\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0879",
+      "num": 879,
+      "number": "0879",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "세 조건\n'\\(p:\\ x\\le a\\)', '\\(q:\\ x\\le-3\\) 또는 \\(-1\\le x\\le2\\)', '\\(r:\\ x\\le b\\)'\n에 대하여 두 명제 \\(p\\longrightarrow q,\\ q\\longrightarrow r\\)가 모두 참이 되도록 하는 \\(a\\)의 최댓값과 \\(b\\)의 최솟값의 곱을 구하시오. (단, \\(a,\\ b\\)는 실수이다.)",
+      "answer": "-6",
+      "solution": [
+        "\\(P\\subset Q\\)에서 \\(a\\le-3\\), \\(Q\\subset R\\)에서 \\(b\\ge2\\)",
+        "\\((-3)\\times2=-6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0880",
+      "num": 880,
+      "number": "0880",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 조건 '\\(p:\\ x^2+5x-6<0\\)', '\\(q:\\ x-5<2x+k\\)'에 대하여 명제 \\(p\\longrightarrow\\sim q\\)가 참이 되도록 하는 실수 \\(k\\)의 최댓값은?",
+      "choices": [
+        "\\(-8\\)",
+        "\\(-7\\)",
+        "\\(-6\\)",
+        "\\(-5\\)",
+        "\\(-4\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(-6\\)",
+      "solution": [
+        "\\(p\\): \\(-6<x<1\\), \\(\\sim q\\): \\(x\\le-k-5\\)",
+        "\\(1\\le-k-5\\)에서 \\(k\\le-6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0881",
+      "num": 881,
+      "number": "0881",
+      "diff": "high",
+      "type": "fillin",
+      "question": "두 조건 '\\(p:\\ a<x<a+3\\)', '\\(q:\\ |x-2|>3\\)'에 대하여 명제 \\(p\\longrightarrow q\\)가 참이 되도록 하는 자연수 \\(a\\)의 최솟값을 구하시오.",
+      "answer": "5",
+      "solution": [
+        "\\(q\\): \\(x<-1\\) 또는 \\(x>5\\)",
+        "\\(a\\)가 자연수이므로 \\(a\\ge5\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0882",
+      "num": 882,
+      "number": "0882",
+      "diff": "mid",
+      "type": "mc",
+      "question": "참인 명제인 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. 모든 자연수 \\(x\\)에 대하여 \\(x^2+x>2\\)이다.\nㄴ. 어떤 실수 \\(x\\)에 대하여 \\(x^2\\le0\\)이다.\nㄷ. 어떤 양수 \\(x\\)에 대하여 \\(x>\\dfrac{1}{x}\\)이다.",
+      "choices": [
+        "ㄱ",
+        "ㄴ",
+        "ㄱ, ㄴ",
+        "ㄱ, ㄷ",
+        "ㄴ, ㄷ"
+      ],
+      "correct": 4,
+      "answer": "ㄴ, ㄷ",
+      "solution": [
+        "ㄱ. \\(x=1\\)이면 \\(2>2\\)는 거짓",
+        "ㄴ. \\(x=0\\) (참)",
+        "ㄷ. \\(x=2\\) (참)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0883",
+      "num": 883,
+      "number": "0883",
+      "diff": "low",
+      "type": "mc",
+      "question": "다음 중 명제 '모든 학생은 음악 또는 미술을 좋아한다.'의 부정과 서로 같은 것은?",
+      "choices": [
+        "모든 학생은 음악과 미술을 모두 좋아하지 않는다.",
+        "어떤 학생은 음악 또는 미술을 좋아하지 않는다.",
+        "음악만 좋아하거나 미술만 좋아하는 학생이 있다.",
+        "음악과 미술을 모두 좋아하는 학생은 없다.",
+        "음악과 미술을 모두 좋아하지 않는 학생이 있다."
+      ],
+      "correct": 4,
+      "answer": "음악과 미술을 모두 좋아하지 않는 학생이 있다.",
+      "solution": [
+        "'모든'의 부정은 '어떤', '또는'의 부정은 '이고'이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0884",
+      "num": 884,
+      "number": "0884",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "공집합이 아닌 전체집합 \\(U\\)에 대하여 조건 \\(p\\)의 진리집합을 \\(P\\)라 할 때, 옳은 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(P\\ne U\\)이면 '모든 \\(x\\)에 대하여 \\(p\\)이다.'는 거짓이다.\nㄴ. \\(P\\ne\\varnothing\\)이면 '모든 \\(x\\)에 대하여 \\(p\\)이다.'는 참이다.\nㄷ. \\(P=\\varnothing\\)이면 '어떤 \\(x\\)에 대하여 \\(p\\)이다.'는 거짓이다.",
+      "answer": "ㄱ, ㄷ",
+      "solution": [
+        "'모든'은 \\(P=U\\)일 때, '어떤'은 \\(P\\ne\\varnothing\\)일 때 참이다.",
+        "ㄴ은 거짓"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0885",
+      "num": 885,
+      "number": "0885",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 5 이하의 자연수}\\}\\)에 대하여 다음 중 거짓인 명제는?",
+      "choices": [
+        "모든 \\(x\\)에 대하여 \\(4x\\le20\\)이다.",
+        "어떤 \\(x\\)에 대하여 \\(x+5\\ge10\\)이다.",
+        "모든 \\(x\\)에 대하여 \\(-x+3\\ge-2\\)이다.",
+        "어떤 \\(x\\)에 대하여 \\(x^2<1\\)이다.",
+        "어떤 \\(x\\)에 대하여 \\(x-5\\ne3\\)이다."
+      ],
+      "correct": 3,
+      "answer": "어떤 \\(x\\)에 대하여 \\(x^2<1\\)이다.",
+      "solution": [
+        "\\(x^2<1\\)인 5 이하의 자연수는 없다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0886",
+      "num": 886,
+      "number": "0886",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "다음 명제의 부정이 참일 때, 실수 \\(k\\)의 최솟값을 구하시오.\n어떤 실수 \\(x\\)에 대하여 \\(x^2-kx+9<0\\)이다.",
+      "answer": "-6",
+      "solution": [
+        "부정: 모든 실수 \\(x\\)에 대하여 \\(x^2-kx+9\\ge0\\)",
+        "\\(D=k^2-36\\le0\\)에서 \\(-6\\le k\\le6\\), 최솟값 \\(-6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0887",
+      "num": 887,
+      "number": "0887",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 그 역이 거짓인 명제는?",
+      "choices": [
+        "\\(x^2=y^2\\)이면 \\(x=y\\)이다.",
+        "\\(xy=0\\)이면 \\(x=0\\)이다.",
+        "\\(x=2\\)이면 \\(2x-2=2\\)이다.",
+        "\\(x<0\\)이고 \\(y<0\\)이면 \\(xy>0\\)이다.",
+        "\\(8\\)의 양의 약수이면 \\(4\\)의 양의 약수이다."
+      ],
+      "correct": 3,
+      "answer": "\\(x<0\\)이고 \\(y<0\\)이면 \\(xy>0\\)이다.",
+      "solution": [
+        "역: \\(xy>0\\)이면 \\(x<0\\)이고 \\(y<0\\)",
+        "반례 \\(x=1,\\ y=1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0888",
+      "num": 888,
+      "number": "0888",
+      "diff": "low",
+      "type": "mc",
+      "question": "두 조건 \\(p,\\ q\\)에 대하여 명제 \\(p\\longrightarrow q\\)의 역이 참일 때, 다음 중 반드시 참인 명제는?",
+      "choices": [
+        "\\(p\\longrightarrow q\\)",
+        "\\(\\sim p\\longrightarrow\\sim q\\)",
+        "\\(q\\longrightarrow\\sim p\\)",
+        "\\(\\sim q\\longrightarrow p\\)",
+        "\\(\\sim q\\longrightarrow\\sim p\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(\\sim p\\longrightarrow\\sim q\\)",
+      "solution": [
+        "역 \\(q\\longrightarrow p\\)의 대우 \\(\\sim p\\longrightarrow\\sim q\\)는 참"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0889",
+      "num": 889,
+      "number": "0889",
+      "diff": "low",
+      "type": "mc",
+      "question": "다음 명제의 대우와 그것의 참, 거짓을 바르게 나타낸 것은? (단, \\(x,\\ y\\)는 실수이다.)\n\\(x^2+y^2=0\\)이면 \\(x=0\\)이고 \\(y=0\\)이다.",
+      "choices": [
+        "\\(x\\ne0\\)이고 \\(y\\ne0\\)이면 \\(x^2+y^2\\ne0\\)이다. ➡ 참",
+        "\\(x\\ne0\\) 또는 \\(y\\ne0\\)이면 \\(x^2+y^2\\ne0\\)이다. ➡ 참",
+        "\\(x\\ne0\\) 또는 \\(y\\ne0\\)이면 \\(x^2+y^2\\ne0\\)이다. ➡ 거짓",
+        "\\(x^2+y^2\\ne0\\)이면 \\(x\\ne0\\) 또는 \\(y\\ne0\\)이다. ➡ 참",
+        "\\(x^2+y^2\\ne0\\)이면 \\(x\\ne0\\) 또는 \\(y\\ne0\\)이다. ➡ 거짓"
+      ],
+      "correct": 1,
+      "answer": "\\(x\\ne0\\) 또는 \\(y\\ne0\\)이면 \\(x^2+y^2\\ne0\\)이다. ➡ 참",
+      "solution": [
+        "대우: \\(x\\ne0\\) 또는 \\(y\\ne0\\)이면 \\(x^2+y^2\\ne0\\)",
+        "원래 명제가 참이므로 대우도 참"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0890",
+      "num": 890,
+      "number": "0890",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "역과 대우가 모두 참인 명제인 것만을 보기에서 있는 대로 고르시오. (단, \\(x,\\ y\\)는 실수이다.)\n|보기|\nㄱ. \\(x=0\\) 또는 \\(y=0\\)이면 \\(xy=0\\)이다.\nㄴ. \\(xy<0\\)이면 \\(x<0\\) 또는 \\(y<0\\)이다.\nㄷ. \\(x\\)와 \\(y\\)가 짝수이면 \\(xy\\)는 짝수이다.",
+      "answer": "ㄱ",
+      "solution": [
+        "ㄱ. 역과 대우가 모두 참",
+        "ㄴ, ㄷ은 역이 거짓이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0891",
+      "num": 891,
+      "number": "0891",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 조건\n'\\(p:\\ |x-3|\\le7\\)', '\\(q:\\ x^2-k^2\\le0\\)'\n에 대하여 명제 \\(p\\longrightarrow q\\)의 역이 참이 되도록 하는 양수 \\(k\\)의 최댓값을 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\(p\\): \\(-4\\le x\\le10\\), \\(q\\): \\(-k\\le x\\le k\\)",
+        "\\(q\\longrightarrow p\\)가 참이려면 \\(k\\le4\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0892",
+      "num": 892,
+      "number": "0892",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "명제\n'\\(x^2+kx+10\\ne0\\)이면 \\(x-5\\ne0\\)이다.'\n가 참일 때, 상수 \\(k\\)의 값을 구하시오.",
+      "answer": "-7",
+      "solution": [
+        "대우: \\(x=5\\)이면 \\(x^2+kx+10=0\\)",
+        "\\(25+5k+10=0\\), \\(k=-7\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0893",
+      "num": 893,
+      "number": "0893",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 실수 \\(a,\\ b\\)에 대하여 명제\n'\\(a+b<10\\)이면 \\(a<k\\) 또는 \\(b<2\\)이다.'\n가 참일 때, 실수 \\(k\\)의 최솟값은?",
+      "choices": [
+        "\\(2\\)",
+        "\\(4\\)",
+        "\\(6\\)",
+        "\\(8\\)",
+        "\\(10\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(8\\)",
+      "solution": [
+        "대우: \\(a\\ge k\\)이고 \\(b\\ge2\\)이면 \\(a+b\\ge10\\)",
+        "\\(k+2\\ge10\\), 최솟값 8"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0894",
+      "num": 894,
+      "number": "0894",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 조건 \\(p,\\ q\\)가\n'\\(p:\\ x<k\\)', '\\(q:\\ -5<x<2\\)'\n일 때, 명제 \\(\\sim p\\longrightarrow\\sim q\\)가 참이 되도록 하는 실수 \\(k\\)의 값의 범위는?",
+      "choices": [
+        "\\(k<-5\\)",
+        "\\(k\\le-5\\)",
+        "\\(-5<k\\le2\\)",
+        "\\(k>-2\\)",
+        "\\(k\\ge2\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(k\\ge2\\)",
+      "solution": [
+        "대우 \\(q\\longrightarrow p\\)가 참이어야 하므로 \\(k\\ge2\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0895",
+      "num": 895,
+      "number": "0895",
+      "diff": "mid",
+      "type": "mc",
+      "question": "세 조건 \\(p,\\ q,\\ r\\)에 대하여 두 명제 \\(p\\longrightarrow\\sim q,\\ r\\longrightarrow p\\)가 모두 참일 때, 다음 명제 중 반드시 참이라고 할 수 없는 것은?",
+      "choices": [
+        "\\(q\\longrightarrow\\sim p\\)",
+        "\\(q\\longrightarrow\\sim r\\)",
+        "\\(r\\longrightarrow\\sim q\\)",
+        "\\(\\sim p\\longrightarrow\\sim r\\)",
+        "\\(\\sim q\\longrightarrow\\sim p\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(\\sim q\\longrightarrow\\sim p\\)",
+      "solution": [
+        "\\(r\\Rightarrow p\\Rightarrow\\sim q\\)",
+        "\\(\\sim q\\longrightarrow\\sim p\\)는 \\(p\\longrightarrow q\\)와 같으므로 알 수 없다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0896",
+      "num": 896,
+      "number": "0896",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "네 조건 \\(p,\\ q,\\ r,\\ s\\)에 대하여 세 명제 \\(p\\longrightarrow\\sim q,\\ r\\longrightarrow q,\\ \\sim p\\longrightarrow\\sim s\\)가 모두 참일 때, 보기에서 항상 참인 명제의 개수를 구하시오.\n|보기|\nㄱ. \\(q\\longrightarrow p\\)\nㄴ. \\(\\sim q\\longrightarrow\\sim r\\)\nㄷ. \\(r\\longrightarrow\\sim p\\)\nㄹ. \\(s\\longrightarrow\\sim q\\)",
+      "answer": "3",
+      "solution": [
+        "\\(r\\Rightarrow q\\Rightarrow\\sim p\\), \\(s\\Rightarrow p\\Rightarrow\\sim q\\)",
+        "ㄴ, ㄷ, ㄹ이 참이므로 3개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0897",
+      "num": 897,
+      "number": "0897",
+      "diff": "high",
+      "type": "mc",
+      "question": "네 조건 \\(p,\\ q,\\ r,\\ s\\)에 대하여 두 명제 \\(q\\longrightarrow\\sim p,\\ \\sim r\\longrightarrow s\\)가 모두 참일 때, 다음 중 명제 \\(q\\longrightarrow r\\)가 참임을 보이기 위해 필요한 참인 명제는?",
+      "choices": [
+        "\\(p\\longrightarrow\\sim r\\)",
+        "\\(q\\longrightarrow s\\)",
+        "\\(s\\longrightarrow p\\)",
+        "\\(\\sim p\\longrightarrow s\\)",
+        "\\(\\sim s\\longrightarrow p\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(s\\longrightarrow p\\)",
+      "solution": [
+        "\\(q\\Rightarrow\\sim p\\), \\(\\sim s\\Rightarrow r\\)",
+        "\\(\\sim p\\Rightarrow\\sim s\\)가 필요하므로 그 대우 \\(s\\longrightarrow p\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0898",
+      "num": 898,
+      "number": "0898",
+      "diff": "mid",
+      "type": "mc",
+      "question": "세 조건 \\(p,\\ q,\\ r\\)에 대하여 \\(p\\)는 \\(\\sim q\\)이기 위한 충분조건이고, \\(q\\)는 \\(r\\)이기 위한 필요조건일 때, 다음 중 반드시 참이라고 할 수 없는 명제는?",
+      "choices": [
+        "\\(p\\longrightarrow\\sim r\\)",
+        "\\(q\\longrightarrow\\sim p\\)",
+        "\\(r\\longrightarrow\\sim p\\)",
+        "\\(\\sim q\\longrightarrow\\sim p\\)",
+        "\\(\\sim q\\longrightarrow\\sim r\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(\\sim q\\longrightarrow\\sim p\\)",
+      "solution": [
+        "\\(p\\Rightarrow\\sim q\\), \\(r\\Rightarrow q\\)에서 \\(r\\Rightarrow\\sim p\\)",
+        "\\(\\sim q\\longrightarrow\\sim p\\)는 알 수 없다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0899",
+      "num": 899,
+      "number": "0899",
+      "diff": "low",
+      "type": "mc",
+      "question": "두 조건 \\(p,\\ q\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 필요조건일 때, 다음 중 항상 옳은 것은?",
+      "choices": [
+        "\\(p\\)는 \\(\\sim q\\)이기 위한 충분조건이다.",
+        "\\(\\sim p\\)는 \\(q\\)이기 위한 충분조건이다.",
+        "\\(\\sim p\\)는 \\(\\sim q\\)이기 위한 충분조건이다.",
+        "\\(\\sim q\\)는 \\(p\\)이기 위한 필요조건이다.",
+        "\\(\\sim q\\)는 \\(\\sim p\\)이기 위한 충분조건이다."
+      ],
+      "correct": 2,
+      "answer": "\\(\\sim p\\)는 \\(\\sim q\\)이기 위한 충분조건이다.",
+      "solution": [
+        "\\(q\\Rightarrow p\\)이므로 대우 \\(\\sim p\\Rightarrow\\sim q\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0900",
+      "num": 900,
+      "number": "0900",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 조건 \\(p,\\ q\\)에 대하여 다음 중 \\(p\\)는 \\(q\\)이기 위한 필요조건이지만 충분조건은 아닌 것은? (단, \\(x,\\ y,\\ z\\)는 실수이다.)",
+      "choices": [
+        "\\(p:\\ x=1\\), \\(q:\\ x^2=x\\)",
+        "\\(p:\\ x=y\\), \\(q:\\ x^2=y^2\\)",
+        "\\(p:\\ x>y\\), \\(q:\\ x-z>y-z\\)",
+        "\\(p:\\ xy\\ge0\\), \\(q:\\ x\\ge0\\)이고 \\(y\\ge0\\)",
+        "\\(p:\\ xy\\ne0\\), \\(q:\\ x^2+y^2\\ne0\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(p:\\ xy\\ge0\\), \\(q:\\ x\\ge0\\)이고 \\(y\\ge0\\)",
+      "solution": [
+        "\\(x\\ge0,\\ y\\ge0\\)이면 \\(xy\\ge0\\)이지만 역은 거짓 (\\(x=y=-1\\))"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0901",
+      "num": 901,
+      "number": "0901",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 집합 \\(A,\\ B\\)에 대하여 두 조건 \\(p,\\ q\\)가\n'\\(p:\\ A\\cup B=A\\)', '\\(q:\\ n(B)\\le n(A)\\)'\n일 때, \\(p\\)는 \\(q\\)이기 위한 어떤 조건인지 말하시오.",
+      "answer": "충분조건",
+      "solution": [
+        "\\(A\\cup B=A\\)이면 \\(B\\subset A\\)이므로 \\(n(B)\\le n(A)\\)",
+        "역은 거짓이므로 충분조건"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0902",
+      "num": 902,
+      "number": "0902",
+      "diff": "mid",
+      "type": "mc",
+      "question": "세 조건 \\(p,\\ q,\\ r\\)에 대하여 두 명제 \\(p\\longrightarrow q,\\ \\sim p\\longrightarrow\\sim r\\)가 모두 참일 때, 항상 옳은 것만을 보기에서 있는 대로 고른 것은?\n|보기|\nㄱ. \\(q\\)는 \\(p\\)이기 위한 필요조건이다.\nㄴ. \\(r\\)는 \\(q\\)이기 위한 충분조건이다.\nㄷ. \\(p\\)는 \\(r\\)이기 위한 필요조건이다.",
+      "choices": [
+        "ㄱ",
+        "ㄱ, ㄴ",
+        "ㄱ, ㄷ",
+        "ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄷ"
+      ],
+      "correct": 4,
+      "answer": "ㄱ, ㄴ, ㄷ",
+      "solution": [
+        "\\(p\\Rightarrow q\\), \\(r\\Rightarrow p\\)",
+        "ㄱ, ㄴ, ㄷ 모두 참"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0903",
+      "num": 903,
+      "number": "0903",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 조건 \\(p,\\ q\\)에 대하여 \\(\\sim p\\)는 \\(q\\)이기 위한 충분조건이다. 전체집합 \\(U\\)에 대하여 두 조건 \\(p,\\ q\\)의 진리집합을 각각 \\(P,\\ Q\\)라 할 때, 다음 중 항상 옳은 것은?",
+      "choices": [
+        "\\(P\\cap Q=\\varnothing\\)",
+        "\\(P\\subset Q\\)",
+        "\\(Q\\subset P\\)",
+        "\\(P-Q=\\varnothing\\)",
+        "\\(P\\cup Q=U\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(P\\cup Q=U\\)",
+      "solution": [
+        "\\(P^C\\subset Q\\)이므로 \\(P\\cup Q=U\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0904",
+      "num": 904,
+      "number": "0904",
+      "diff": "low",
+      "type": "mc",
+      "question": "세 조건 \\(p,\\ q,\\ r\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 필요조건이고, \\(q\\)는 \\(r\\)이기 위한 필요조건이다. 세 조건 \\(p,\\ q,\\ r\\)의 진리집합을 각각 \\(P,\\ Q,\\ R\\)라 할 때, 세 집합 사이의 포함 관계로 항상 옳은 것은?",
+      "choices": [
+        "\\(P\\subset Q\\subset R\\)",
+        "\\(P\\subset R\\subset Q\\)",
+        "\\(Q\\subset R\\subset P\\)",
+        "\\(R\\subset P\\subset Q\\)",
+        "\\(R\\subset Q\\subset P\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(R\\subset Q\\subset P\\)",
+      "solution": [
+        "\\(Q\\subset P\\), \\(R\\subset Q\\)이므로 \\(R\\subset Q\\subset P\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0905",
+      "num": 905,
+      "number": "0905",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)에 대하여 세 조건 \\(p,\\ q,\\ r\\)의 진리집합을 각각 \\(P,\\ Q,\\ R\\)라 하자. 세 집합 사이의 포함 관계가 오른쪽 그림과 같을 때, 다음 중 옳은 것은?",
+      "choices": [
+        "\\(p\\)는 \\(q\\)이기 위한 충분조건이다.",
+        "\\(q\\)는 \\(p\\)이기 위한 필요조건이다.",
+        "\\(r\\)는 \\(q\\)이기 위한 충분조건이다.",
+        "\\(r\\)는 \\(\\sim p\\)이기 위한 충분조건이다.",
+        "\\(\\sim r\\)는 \\(p\\)이기 위한 필요충분조건이다."
+      ],
+      "correct": 3,
+      "answer": "\\(r\\)는 \\(\\sim p\\)이기 위한 충분조건이다.",
+      "solution": [
+        "\\(Q\\subset P\\), \\(P\\cap R=\\varnothing\\)",
+        "\\(R\\subset P^C\\)이므로 \\(r\\)은 \\(\\sim p\\)이기 위한 충분조건"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0906",
+      "num": 906,
+      "number": "0906",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)의 공집합이 아닌 서로 다른 두 부분집합 \\(P,\\ Q\\)를 각각 두 조건 \\(p,\\ q\\)의 진리집합이라 하자. \\((P^C-Q^C)\\cup P=Q\\)일 때, \\(p\\)는 \\(q\\)이기 위한 어떤 조건인지 말하시오.",
+      "answer": "충분조건",
+      "solution": [
+        "\\((P^C\\cap Q)\\cup P=P\\cup Q=Q\\)이므로 \\(P\\subset Q\\)",
+        "\\(P\\ne Q\\)이므로 \\(p\\)는 \\(q\\)이기 위한 충분조건"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0907",
+      "num": 907,
+      "number": "0907",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "정수 전체의 집합에서 정의된 세 조건\n'\\(p:\\ -2<x<2\\)',\n'\\(q:\\ -1<x<1\\)',\n'\\(r:\\ -2\\le x\\le2\\)'\n에 대하여 다음에 답하시오.\n(1) \\(p,\\ q,\\ r\\)의 진리집합을 각각 \\(P,\\ Q,\\ R\\)라 할 때, \\(P,\\ Q,\\ R\\)를 원소나열법으로 나타내시오.\n(2) \\(p\\)는 \\(q\\)이기 위한 어떤 조건인지 말하시오.\n(3) \\(p\\)는 \\(r\\)이기 위한 어떤 조건인지 말하시오.",
+      "answer": "(1) P={-1, 0, 1}, Q={0}, R={-2, -1, 0, 1, 2} (2) 필요조건 (3) 충분조건",
+      "solution": [
+        "\\(P=\\{-1,0,1\\}\\), \\(Q=\\{0\\}\\), \\(R=\\{-2,-1,0,1,2\\}\\)",
+        "\\(Q\\subset P\\)이므로 \\(p\\)는 \\(q\\)이기 위한 필요조건",
+        "\\(P\\subset R\\)이므로 \\(p\\)는 \\(r\\)이기 위한 충분조건"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0908",
+      "num": 908,
+      "number": "0908",
+      "diff": "mid",
+      "type": "mc",
+      "question": "\\(-a<x<a\\)가 \\(x^2+6x+8<0\\)이기 위한 필요조건이 되도록 하는 양수 \\(a\\)의 최솟값은?",
+      "choices": [
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(4\\)",
+      "solution": [
+        "\\(x^2+6x+8<0\\)에서 \\(-4<x<-2\\)",
+        "\\(-a\\le-4\\)이어야 하므로 \\(a\\)의 최솟값은 4"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0909",
+      "num": 909,
+      "number": "0909",
+      "diff": "low",
+      "type": "fillin",
+      "question": "\\(x-3=0\\)은 \\(x^2+ax+b=0\\)이기 위한 필요충분조건일 때, 상수 \\(a,\\ b\\)에 대하여 \\(a+b\\)의 값을 구하시오.",
+      "answer": "3",
+      "solution": [
+        "\\(x^2+ax+b=(x-3)^2\\)이므로 \\(a=-6,\\ b=9\\), \\(a+b=3\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0910",
+      "num": 910,
+      "number": "0910",
+      "diff": "low",
+      "type": "mc",
+      "question": "두 조건\n'\\(p:\\ 7\\le3x+1<19\\)', '\\(q:\\ x-a=2\\)'\n에 대하여 \\(p\\)는 \\(q\\)이기 위한 필요조건이 되도록 하는 정수 \\(a\\)의 개수는?",
+      "choices": [
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(4\\)",
+      "solution": [
+        "\\(p\\): \\(2\\le x<6\\), \\(q\\): \\(x=a+2\\)",
+        "\\(2\\le a+2<6\\)에서 \\(a=0,1,2,3\\)의 4개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0911",
+      "num": 911,
+      "number": "0911",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 조건\n'\\(p:\\ |x-2|\\ge10\\)', '\\(q:\\ x\\ge a\\)'\n에 대하여 \\(\\sim q\\)는 \\(p\\)이기 위한 충분조건이 되도록 하는 실수 \\(a\\)의 최댓값을 구하시오.",
+      "answer": "-8",
+      "solution": [
+        "\\(p\\): \\(x\\le-8\\) 또는 \\(x\\ge12\\), \\(\\sim q\\): \\(x<a\\)",
+        "\\(a\\le-8\\)이므로 최댓값 \\(-8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0912",
+      "num": 912,
+      "number": "0912",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 조건 '\\(p:\\ -3\\le x\\le a\\)', '\\(q:\\ b<x<5\\)'에 대하여 다음을 만족시키는 실수 \\(a,\\ b\\)의 값의 범위를 구하시오. (단, \\(a\\ge-3,\\ b<5\\))\n(1) \\(p\\)는 \\(q\\)이기 위한 충분조건\n(2) \\(p\\)는 \\(q\\)이기 위한 필요조건",
+      "answer": "(1) -3≤a<5, b<-3 (2) a≥5, -3≤b<5",
+      "solution": [
+        "(1) \\([-3,a]\\subset(b,5)\\)이므로 \\(b<-3\\), \\(-3\\le a<5\\)",
+        "(2) \\((b,5)\\subset[-3,a]\\)이므로 \\(-3\\le b<5\\), \\(a\\ge5\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0913",
+      "num": 913,
+      "number": "0913",
+      "diff": "high",
+      "type": "fillin",
+      "question": "세 조건 \\(p,\\ q,\\ r\\)의 진리집합이 각각\n\\(P=\\{4\\},\\ Q=\\{a^2,\\,4a\\},\\ R=\\{1,\\,b\\}\\)\n일 때, \\(p\\)는 \\(q\\)이기 위한 충분조건, \\(q\\)는 \\(r\\)이기 위한 필요충분조건이 되도록 하는 상수 \\(a,\\ b\\)에 대하여 \\(a+b\\)의 값을 구하시오.",
+      "answer": "5",
+      "solution": [
+        "\\(Q=R\\)이고 \\(4\\in Q\\)",
+        "\\(a=1\\)이면 \\(Q=\\{1,4\\}\\), \\(b=4\\)",
+        "\\(a+b=5\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0914",
+      "num": 914,
+      "number": "0914",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "다음은 자연수 \\(n\\)에 대하여 명제\n'\\(n^2\\)이 짝수이면 \\(n\\)도 짝수이다.'\n가 참임을 그 대우를 이용하여 증명하는 과정이다. (가), (나)에 알맞은 것을 구하시오.\n|증명|\n주어진 명제의 대우는\n'□(가)'\n이다.\n\\(n\\)이 홀수이면 \\(n=2k-1\\) (\\(k\\)는 자연수)로 나타낼 수 있으므로\n\\(n^2=(2k-1)^2=2(2k^2-2k)+\\) □(나)\n이때 \\(2k^2-2k\\)는 \\(0\\) 또는 자연수이므로 \\(n^2\\)은 홀수이다.\n따라서 주어진 명제의 대우가 참이므로 주어진 명제도 참이다.",
+      "answer": "(가) n이 홀수이면 n²도 홀수이다. (나) 1",
+      "solution": [
+        "대우는 '\\(n\\)이 홀수이면 \\(n^2\\)도 홀수이다.'",
+        "\\((2k-1)^2=2(2k^2-2k)+1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0915",
+      "num": 915,
+      "number": "0915",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "\\(m,\\ n\\)이 자연수일 때, 명제 '\\(m,\\ n\\)이 서로소이면 \\(m\\) 또는 \\(n\\)이 홀수이다.'에 대하여 다음에 답하시오.\n(1) 주어진 명제의 대우를 말하시오.\n(2) (1)을 이용하여 주어진 명제가 참임을 증명하시오.",
+      "answer": "(1) m, n이 모두 짝수이면 m, n은 서로소가 아니다. (2) m=2k, n=2l이면 2가 공약수이므로 서로소가 아니다.",
+      "solution": [
+        "(1) 대우: \\(m,\\ n\\)이 모두 짝수이면 \\(m,\\ n\\)은 서로소가 아니다.",
+        "(2) \\(m=2k,\\ n=2l\\) (\\(k,\\ l\\)은 자연수)이면 2가 공약수이므로 서로소가 아니다.",
+        "대우가 참이므로 주어진 명제도 참이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0916",
+      "num": 916,
+      "number": "0916",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "다음은 \\(\\sqrt{2}\\)가 무리수임을 귀류법을 이용하여 증명하는 과정이다. (가), (나), (다)에 알맞은 것을 구하시오.\n|증명|\n\\(\\sqrt{2}\\)가 무리수가 아니라고 가정하면 \\(\\sqrt{2}\\)는 유리수이므로\n\\(\\sqrt{2}=\\dfrac{n}{m}\\) (\\(m,\\ n\\)은 서로소인 자연수)\n으로 나타낼 수 있다.\n즉 \\(\\sqrt{2}m=n\\)이므로 양변을 제곱하면\n\\(2m^2=n^2\\) ⋯⋯ ㉠\n이때 \\(n^2\\)이 짝수이므로 \\(n\\)도 □(가)이다.\n\\(n=2k\\) (\\(k\\)는 자연수)로 놓으면 ㉠에서\n\\(2m^2=4k^2\\ \\ \\therefore m^2=2k^2\\)\n따라서 \\(m^2\\)이 짝수이므로 \\(m\\)도 □(나)이다.\n그런데 이것은 \\(m,\\ n\\)이 □(다)라는 가정에 모순이므로 \\(\\sqrt{2}\\)는 무리수이다.",
+      "answer": "(가) 짝수 (나) 짝수 (다) 서로소",
+      "solution": [
+        "\\(n^2\\)이 짝수이면 \\(n\\)은 짝수, \\(m^2\\)이 짝수이면 \\(m\\)은 짝수",
+        "이는 \\(m,\\ n\\)이 서로소라는 가정에 모순"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0917",
+      "num": 917,
+      "number": "0917",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "다음은 두 자연수 \\(m,\\ n\\)에 대하여 명제\n'\\(mn\\)이 짝수이면 \\(m\\) 또는 \\(n\\)이 짝수이다.'\n가 참임을 귀류법을 이용하여 증명하는 과정이다. (가), (나), (다)에 알맞은 것을 구하시오.\n|증명|\n\\(mn\\)이 짝수일 때, \\(m,\\ n\\)이 모두 □(가)라 가정하면\n\\(m=2k-1,\\ n=2l-1\\) (\\(k,\\ l\\)은 자연수)\n로 나타낼 수 있으므로\n\\(mn=2(\\) □(나) \\()+1\\)\n이때 □(나)은 \\(0\\) 또는 자연수이므로 \\(mn\\)은 □(다)이다.\n그런데 이것은 \\(mn\\)이 짝수라는 가정에 모순이므로 \\(m\\) 또는 \\(n\\)이 짝수이다.",
+      "answer": "(가) 홀수 (나) 2kl-k-l (다) 홀수",
+      "solution": [
+        "\\((2k-1)(2l-1)=4kl-2k-2l+1=2(2kl-k-l)+1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0918",
+      "num": 918,
+      "number": "0918",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "다음은 자연수 \\(n\\)에 대하여 명제\n'\\(n^2\\)이 \\(3\\)의 배수이면 \\(n\\)도 \\(3\\)의 배수이다.'\n가 참임을 귀류법을 이용하여 증명하는 과정이다. (가), (나)에 알맞은 것을 구하시오.\n|증명|\n\\(n^2\\)이 \\(3\\)의 배수일 때, \\(n\\)이 \\(3\\)의 배수가 아니라고 가정하면\n\\(n=3k-1\\) 또는 \\(n=\\) □(가) (\\(k\\)는 자연수)\n로 나타낼 수 있다.\n(ⅰ) \\(n=3k-1\\)일 때,\n\\(n^2=(3k-1)^2=3(3k^2-2k)+\\) □(나)\n(ⅱ) \\(n=\\) □(가)일 때,\n\\(n^2=(\\) □(가) \\()^2=3(3k^2-4k+1)+\\) □(나)\n(ⅰ), (ⅱ)에서 \\(n^2\\)은 \\(3\\)으로 나누면 나머지가 □(나)이므로 \\(3\\)의 배수가 아니다.\n그런데 이것은 \\(n^2\\)이 \\(3\\)의 배수라는 가정에 모순이므로 \\(n\\)은 \\(3\\)의 배수이다.",
+      "answer": "(가) 3k-2 (나) 1",
+      "solution": [
+        "\\((3k-2)^2=9k^2-12k+4=3(3k^2-4k+1)+1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0919",
+      "num": 919,
+      "number": "0919",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "다음은 \\(a,\\ b,\\ x,\\ y\\)가 실수일 때, 부등식\n\\((a^2+b^2)(x^2+y^2)\\ge(ax+by)^2\\)\n이 성립함을 증명하는 과정이다. (가), (나)에 알맞은 것을 구하시오.\n|증명|\n\\((a^2+b^2)(x^2+y^2)-(ax+by)^2\\)\n\\(=a^2x^2+a^2y^2+b^2x^2+b^2y^2-(a^2x^2+2abxy+b^2y^2)\\)\n\\(=(\\) □(가) \\()^2\\ge0\\)\n\\(\\therefore (a^2+b^2)(x^2+y^2)\\ge(ax+by)^2\\)\n이때 등호는 \\(\\dfrac{x}{a}=\\) □(나)일 때 성립한다.",
+      "answer": "(가) ay-bx (나) y/b",
+      "solution": [
+        "주어진 식을 정리하면 \\((ay-bx)^2\\ge0\\)",
+        "등호는 \\(ay=bx\\), 즉 \\(\\dfrac xa=\\dfrac yb\\)일 때 성립"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0920",
+      "num": 920,
+      "number": "0920",
+      "diff": "low",
+      "type": "fillin",
+      "question": "다음은 두 양수 \\(a,\\ b\\)에 대하여 부등식\n\\(\\dfrac{a+b}{2}\\ge\\sqrt{ab}\\)\n가 성립함을 증명하는 과정이다. (가), (나), (다)에 알맞은 것을 구하시오.\n|증명|\n\\(\\dfrac{a+b}{2}-\\sqrt{ab}=\\dfrac{a+b-\\boxed{\\text{(가)}}}{2}=\\dfrac{(\\boxed{\\text{(나)}})^2}{2}\\ge0\\)\n\\(\\therefore \\dfrac{a+b}{2}\\ge\\sqrt{ab}\\)\n이때 등호는 \\(a=\\) □(다)일 때 성립한다.",
+      "answer": "(가) 2√ab (나) √a-√b (다) b",
+      "solution": [
+        "\\(\\dfrac{a+b-2\\sqrt{ab}}{2}=\\dfrac{(\\sqrt a-\\sqrt b)^2}{2}\\ge0\\)",
+        "등호는 \\(a=b\\)일 때 성립"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0921",
+      "num": 921,
+      "number": "0921",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음은 두 실수 \\(a,\\ b\\)에 대하여 부등식\n\\(|a|+|b|\\ge|a+b|\\)\n가 성립함을 증명하는 과정이다.\n|증명|\n\\((|a|+|b|)^2-|a+b|^2=2(\\) □(가) \\()\\ge0\\)\n\\(\\therefore (|a|+|b|)^2\\ge|a+b|^2\\)\n그런데 \\(|a|+|b|\\ge0,\\ |a+b|\\ge0\\)이므로\n\\(|a|+|b|\\ge|a+b|\\)\n이때 등호는 □(나)일 때 성립한다.\n위의 과정에서 (가), (나)에 알맞은 것을 차례대로 나열한 것은?",
+      "choices": [
+        "\\(|ab|-ab,\\ ab\\ge0\\)",
+        "\\(|ab|-ab,\\ ab\\le0\\)",
+        "\\(|ab|-ab,\\ ab<0\\)",
+        "\\(|ab|+ab,\\ ab\\ge0\\)",
+        "\\(|ab|+ab,\\ ab\\le0\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(|ab|-ab,\\ ab\\ge0\\)",
+      "solution": [
+        "\\((|a|+|b|)^2-|a+b|^2=2(|ab|-ab)\\ge0\\)",
+        "등호는 \\(ab\\ge0\\)일 때 성립"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0922",
+      "num": 922,
+      "number": "0922",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "실수 \\(x,\\ y\\)에 대하여 절대부등식인 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(x^2+1>x\\)\nㄴ. \\(x^2+y^2+1\\ge2(x+y)\\)\nㄷ. \\(x^2+2y^2\\ge y(2x+y)\\)",
+      "answer": "ㄱ, ㄷ",
+      "solution": [
+        "ㄱ. \\(\\left(x-\\dfrac12\\right)^2+\\dfrac34>0\\) (참)",
+        "ㄴ. \\(x=y=1\\)이면 \\(3\\ge4\\) (거짓)",
+        "ㄷ. \\((x-y)^2\\ge0\\) (참)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0923",
+      "num": 923,
+      "number": "0923",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 양수 \\(a,\\ b\\)에 대하여 \\(3a+2b=12\\)일 때, \\(ab\\)의 최댓값을 구하시오.",
+      "answer": "6",
+      "solution": [
+        "\\(12=3a+2b\\ge2\\sqrt{6ab}\\)에서 \\(ab\\le6\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0924",
+      "num": 924,
+      "number": "0924",
+      "diff": "low",
+      "type": "fillin",
+      "question": "두 양수 \\(a,\\ b\\)에 대하여 \\(ab=21\\)일 때, \\(7a+3b\\)의 최솟값을 구하시오.",
+      "answer": "42",
+      "solution": [
+        "\\(7a+3b\\ge2\\sqrt{21ab}=2\\times21=42\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0925",
+      "num": 925,
+      "number": "0925",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 양수 \\(x,\\ y\\)에 대하여 \\(x+y=10\\)일 때, \\(\\dfrac{1}{x}+\\dfrac{1}{y}\\)의 최솟값은?",
+      "choices": [
+        "\\(\\dfrac{1}{5}\\)",
+        "\\(\\dfrac{2}{5}\\)",
+        "\\(\\dfrac{4}{5}\\)",
+        "\\(\\dfrac{5}{4}\\)",
+        "\\(\\dfrac{5}{2}\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(\\dfrac{2}{5}\\)",
+      "solution": [
+        "\\(\\dfrac1x+\\dfrac1y=\\dfrac{10}{xy}\\), \\(xy\\le25\\)이므로 최솟값 \\(\\dfrac25\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0926",
+      "num": 926,
+      "number": "0926",
+      "diff": "mid",
+      "type": "mc",
+      "question": "반지름의 길이의 곱이 \\(8\\)인 두 원에 대하여 두 원의 넓이의 합의 최솟값은?",
+      "choices": [
+        "\\(8\\pi\\)",
+        "\\(12\\pi\\)",
+        "\\(16\\pi\\)",
+        "\\(20\\pi\\)",
+        "\\(24\\pi\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(16\\pi\\)",
+      "solution": [
+        "\\(\\pi(r^2+s^2)\\ge2\\pi rs=16\\pi\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0927",
+      "num": 927,
+      "number": "0927",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 양수 \\(a,\\ b\\)에 대하여 좌표평면 위의 점 \\((8,\\,5)\\)를 지나는 직선 \\(\\dfrac{x}{a}+\\dfrac{y}{b}=1\\)과 \\(x\\)축, \\(y\\)축으로 둘러싸인 삼각형의 넓이의 최솟값을 구하시오.",
+      "answer": "80",
+      "solution": [
+        "\\(\\dfrac8a+\\dfrac5b=1\\ge2\\sqrt{\\dfrac{40}{ab}}\\)에서 \\(ab\\ge160\\)",
+        "넓이 \\(\\dfrac{ab}{2}\\)의 최솟값은 80"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0928",
+      "num": 928,
+      "number": "0928",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 양수 \\(a,\\ b\\)에 대하여 \\(3a+2b+\\dfrac{3}{a}+\\dfrac{2}{b}\\)의 최솟값을 구하시오.",
+      "answer": "10",
+      "solution": [
+        "\\(3\\left(a+\\dfrac1a\\right)+2\\left(b+\\dfrac1b\\right)\\ge6+4=10\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0929",
+      "num": 929,
+      "number": "0929",
+      "diff": "mid",
+      "type": "mc",
+      "question": "\\(x>2\\)일 때, \\(x+\\dfrac{1}{x-2}\\)의 최솟값은?",
+      "choices": [
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(4\\)",
+      "solution": [
+        "\\((x-2)+\\dfrac{1}{x-2}+2\\ge2+2=4\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0930",
+      "num": 930,
+      "number": "0930",
+      "diff": "high",
+      "type": "fillin",
+      "question": "두 양수 \\(x,\\ y\\)에 대하여 \\(\\left(x+\\dfrac{4}{y}\\right)\\left(y+\\dfrac{9}{x}\\right)\\)는 \\(xy=a\\)일 때 최솟값 \\(b\\)를 갖는다. 상수 \\(a,\\ b\\)에 대하여 \\(a+b\\)의 값을 구하시오.",
+      "answer": "31",
+      "solution": [
+        "\\(xy+\\dfrac{36}{xy}+13\\ge12+13=25\\)",
+        "등호는 \\(xy=6\\)이므로 \\(a=6,\\ b=25\\), \\(a+b=31\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0931",
+      "num": 931,
+      "number": "0931",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 실수 \\(x,\\ y\\)에 대하여 \\(x^2+y^2=4\\)일 때, \\(4x+3y\\)의 최댓값과 최솟값의 곱을 구하시오.",
+      "answer": "-100",
+      "solution": [
+        "\\((4^2+3^2)(x^2+y^2)\\ge(4x+3y)^2\\)에서 \\(-10\\le4x+3y\\le10\\)",
+        "곱은 \\(-100\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0932",
+      "num": 932,
+      "number": "0932",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 실수 \\(x,\\ y\\)에 대하여 \\(12x+5y=13\\)일 때, \\(x^2+y^2\\)의 최솟값은?",
+      "choices": [
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(1\\)",
+      "solution": [
+        "\\((12^2+5^2)(x^2+y^2)\\ge13^2\\)에서 \\(x^2+y^2\\ge1\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0933",
+      "num": 933,
+      "number": "0933",
+      "diff": "mid",
+      "type": "mc",
+      "question": "실수 \\(a,\\ b,\\ c,\\ d\\)에 대하여 \\(a^2+b^2=10,\\ c^2+d^2=5\\)일 때, 다음 중 \\(ac+bd\\)의 값이 될 수 없는 것은?",
+      "choices": [
+        "\\(-7\\)",
+        "\\(-3\\)",
+        "\\(0\\)",
+        "\\(4\\)",
+        "\\(8\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(8\\)",
+      "solution": [
+        "\\((ac+bd)^2\\le10\\times5=50\\)",
+        "\\(8^2=64>50\\)이므로 8은 불가능"
+      ],
+      "family": "",
+      "images": [],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0934",
+      "num": 934,
+      "number": "0934",
+      "diff": "high",
+      "type": "fillin",
+      "question": "오른쪽 그림과 같이 반지름의 길이가 \\(2\\,\\mathrm{cm}\\)인 원에 내접하는 직사각형의 둘레의 길이의 최댓값을 구하시오.",
+      "answer": "8√2 cm",
+      "solution": [
+        "가로, 세로를 \\(a,\\ b\\)라 하면 \\(a^2+b^2=16\\)",
+        "\\((a+b)^2\\le2(a^2+b^2)=32\\)",
+        "둘레 \\(2(a+b)\\)의 최댓값은 \\(8\\sqrt2\\,\\mathrm{cm}\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "B유형 Master",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0935",
+      "num": 935,
+      "number": "0935",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음 중 명제인 것은?",
+      "choices": [
+        "\\(2x-10=8\\)",
+        "\\(x+7>x+5\\)",
+        "\\(x+3>2x-1\\)",
+        "\\(3x\\)는 짝수이다.",
+        "\\(x\\)는 소수이다."
+      ],
+      "correct": 1,
+      "answer": "\\(x+7>x+5\\)",
+      "solution": [
+        "\\(x+7>x+5\\)는 항상 참인 명제이다. 나머지는 조건이다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0936",
+      "num": 936,
+      "number": "0936",
+      "diff": "top",
+      "type": "mc",
+      "question": "세 명의 학생 영호, 수진, 대웅 중에서 한 명이 학교를 결석했다. 아래 중에서 한 명의 말은 참이고, 나머지 두 명의 말은 거짓일 때, 다음 중 항상 참인 것은?\n영호: 수진이가 결석했어요.\n수진: 저는 결석하지 않았어요.\n대웅: 제가 결석했어요.",
+      "choices": [
+        "영호는 결석했다.",
+        "수진이는 결석했다.",
+        "대웅이는 결석했다.",
+        "영호는 결석하지 않았다.",
+        "대웅이는 결석하지 않았다."
+      ],
+      "correct": 4,
+      "answer": "대웅이는 결석하지 않았다.",
+      "solution": [
+        "영호와 수진의 말은 서로 반대이므로 둘 중 하나가 참",
+        "대웅의 말은 거짓이므로 대웅이는 결석하지 않았다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0937",
+      "num": 937,
+      "number": "0937",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 다항식 \\(f(x),\\ g(x)\\)에 대하여 두 조건 \\(p,\\ q\\)가\n'\\(p:\\ f(x)\\ne0\\)', '\\(q:\\ g(x)\\ne0\\)'\n이다. 전체집합 \\(U=\\{x\\mid x\\text{는 실수}\\}\\)에 대하여 두 조건 \\(p,\\ q\\)의 진리집합을 각각 \\(P,\\ Q\\)라 할 때, 다음 중 조건 '\\(f(x)g(x)=0\\)'의 진리집합을 나타내는 것은?",
+      "choices": [
+        "\\(P\\cap Q\\)",
+        "\\(P\\cup Q\\)",
+        "\\(P^C\\cap Q\\)",
+        "\\(P^C\\cap Q^C\\)",
+        "\\(P^C\\cup Q^C\\)"
+      ],
+      "correct": 4,
+      "answer": "\\(P^C\\cup Q^C\\)",
+      "solution": [
+        "\\(f(x)g(x)=0\\)은 \\(f(x)=0\\) 또는 \\(g(x)=0\\)",
+        "\\(P^C\\cup Q^C\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0938",
+      "num": 938,
+      "number": "0938",
+      "diff": "mid",
+      "type": "mc",
+      "question": "두 조건 \\(p,\\ q\\)가\n'\\(p:\\ -1\\le x\\le1\\)', '\\(q:\\ 0\\le x\\le2\\)'\n일 때, 명제 '\\(p\\)이면 \\(q\\)이다.'가 거짓임을 보이는 반례의 집합은?",
+      "choices": [
+        "\\(\\{x\\mid x<-1\\}\\)",
+        "\\(\\{x\\mid -1\\le x<0\\}\\)",
+        "\\(\\{x\\mid 0\\le x<1\\}\\)",
+        "\\(\\{x\\mid 1\\le x\\le2\\}\\)",
+        "\\(\\{x\\mid x>2\\}\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(\\{x\\mid -1\\le x<0\\}\\)",
+      "solution": [
+        "반례의 집합은 \\(P-Q=\\{x\\mid -1\\le x<0\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0939",
+      "num": 939,
+      "number": "0939",
+      "diff": "mid",
+      "type": "mc",
+      "question": "실수 \\(x\\)에 대한 세 조건\n\\(p:\\ |x|>4,\\ q:\\ x^2-9\\le0,\\ r:\\ x\\le3\\)\n에 대하여 보기에서 참인 명제만을 있는 대로 고른 것은?\n|보기|\nㄱ. \\(q\\longrightarrow r\\)\nㄴ. \\(p\\longrightarrow\\sim q\\)\nㄷ. \\(r\\longrightarrow\\sim p\\)",
+      "choices": [
+        "ㄱ",
+        "ㄱ, ㄴ",
+        "ㄱ, ㄷ",
+        "ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄷ"
+      ],
+      "correct": 1,
+      "answer": "ㄱ, ㄴ",
+      "solution": [
+        "ㄱ, ㄴ은 참",
+        "ㄷ은 반례 \\(x=-5\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0940",
+      "num": 940,
+      "number": "0940",
+      "diff": "mid",
+      "type": "mc",
+      "question": "조건 '\\(p:\\ x>0\\)'에 대하여 다음 중 명제 \\(q\\longrightarrow p\\)가 참이 되도록 하는 조건 \\(q\\)로 알맞은 것은? (단, \\(x\\)는 실수이다.)",
+      "choices": [
+        "\\(x^2\\ge0\\)",
+        "\\(x^2\\le0\\)",
+        "\\(x^2\\ne0\\)",
+        "\\(x>1\\)",
+        "\\(x>-1\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(x>1\\)",
+      "solution": [
+        "\\(\\{x\\mid x>1\\}\\subset\\{x\\mid x>0\\}\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0941",
+      "num": 941,
+      "number": "0941",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "명제\n'어떤 실수 \\(x\\)에 대하여 \\(x^2+8x+2k-1\\le0\\)이다.'\n가 거짓이 되도록 하는 정수 \\(k\\)의 최솟값을 구하시오.",
+      "answer": "9",
+      "solution": [
+        "모든 실수 \\(x\\)에 대하여 \\(x^2+8x+2k-1>0\\)이어야 한다.",
+        "\\(\\dfrac D4=16-(2k-1)<0\\)에서 \\(k>\\dfrac{17}{2}\\), 최솟값 9"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0942",
+      "num": 942,
+      "number": "0942",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "명제 '\\(x^2>6\\)이면 \\(x\\ne a\\)이다.'가 참이 되도록 하는 정수 \\(a\\)의 개수를 구하시오.",
+      "answer": "5",
+      "solution": [
+        "대우: \\(x=a\\)이면 \\(x^2\\le6\\)",
+        "\\(a^2\\le6\\)인 정수는 \\(-2,-1,0,1,2\\)의 5개"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0943",
+      "num": 943,
+      "number": "0943",
+      "diff": "mid",
+      "type": "mc",
+      "question": "세 조건 \\(p,\\ q,\\ r\\)에 대하여 명제 \\(p\\longrightarrow r\\)의 역이 참이고, 명제 \\(p\\longrightarrow\\sim q\\)의 대우가 참일 때, 다음 중 반드시 참이라고 할 수 없는 명제는?",
+      "choices": [
+        "\\(p\\longrightarrow q\\)",
+        "\\(q\\longrightarrow\\sim p\\)",
+        "\\(q\\longrightarrow\\sim r\\)",
+        "\\(r\\longrightarrow p\\)",
+        "\\(r\\longrightarrow\\sim q\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(p\\longrightarrow q\\)",
+      "solution": [
+        "\\(r\\Rightarrow p\\Rightarrow\\sim q\\)",
+        "\\(p\\longrightarrow q\\)는 참이라고 할 수 없다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0944",
+      "num": 944,
+      "number": "0944",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U\\)의 공집합이 아닌 세 부분집합 \\(P,\\ Q,\\ R\\)가 각각 세 조건 \\(p,\\ q,\\ r\\)의 진리집합이다. 두 명제\n\\(q\\longrightarrow\\sim p,\\ r\\longrightarrow q\\)\n가 모두 참일 때, 옳은 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(R\\subset P^C\\)\nㄴ. \\(P\\cap Q^C=\\varnothing\\)\nㄷ. \\(P-R^C=\\varnothing\\)",
+      "answer": "ㄱ, ㄷ",
+      "solution": [
+        "\\(R\\subset Q\\subset P^C\\)",
+        "ㄱ. 참",
+        "ㄴ. \\(P\\subset Q\\)가 아니므로 거짓",
+        "ㄷ. \\(P\\cap R=\\varnothing\\) (참)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0945",
+      "num": 945,
+      "number": "0945",
+      "diff": "mid",
+      "type": "mc",
+      "question": "아래 세 문장이 모두 참일 때, 다음 중 항상 참인 명제는?\n(가) 독서를 좋아하는 학생은 글쓰기를 좋아한다.\n(나) 독서를 좋아하지 않는 학생은 논리적이지 않다.\n(다) 글쓰기를 좋아하지 않는 학생은 그림 그리기를 좋아한다.",
+      "choices": [
+        "독서를 좋아하는 학생은 논리적이다.",
+        "그림 그리기를 좋아하는 학생은 글쓰기를 좋아한다.",
+        "그림 그리기를 좋아하는 학생은 논리적이지 않다.",
+        "논리적인 학생은 글쓰기를 좋아한다.",
+        "논리적이지 않은 학생은 독서를 좋아하지 않는다."
+      ],
+      "correct": 3,
+      "answer": "논리적인 학생은 글쓰기를 좋아한다.",
+      "solution": [
+        "(나)의 대우: 논리적인 학생은 독서를 좋아한다.",
+        "(가)와 연결하면 논리적인 학생은 글쓰기를 좋아한다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0946",
+      "num": 946,
+      "number": "0946",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "세 조건 \\(p,\\ q,\\ r\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 충분조건이고 \\(r\\)는 \\(q\\)이기 위한 필요조건일 때, 항상 참인 명제인 것만을 보기에서 있는 대로 고르시오.\n|보기|\nㄱ. \\(q\\longrightarrow\\sim p\\)\nㄴ. \\(q\\longrightarrow r\\)\nㄷ. \\(p\\longrightarrow r\\)\nㄹ. \\(\\sim p\\longrightarrow\\sim q\\)",
+      "answer": "ㄴ, ㄷ",
+      "solution": [
+        "\\(p\\Rightarrow q\\Rightarrow r\\)",
+        "따라서 ㄴ, ㄷ은 항상 참"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0947",
+      "num": 947,
+      "number": "0947",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 조건 \\(p,\\ q\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 필요충분조건인 것만을 보기에서 있는 대로 고르시오. (단, \\(x,\\ y\\)는 실수이다.)\n|보기|\nㄱ. \\(p:\\ |x|=|y|\\)　\\(q:\\ x^2=y^2\\)\nㄴ. \\(p:\\ x^2+y^2\\le0\\)　\\(q:\\ xy=0\\)\nㄷ. \\(p:\\ x^2>y^2\\)　\\(q:\\ (x+y)(x-y)>0\\)",
+      "answer": "ㄱ, ㄷ",
+      "solution": [
+        "ㄱ. \\(|x|=|y|\\Leftrightarrow x^2=y^2\\)",
+        "ㄴ. \\(p\\)는 \\(x=y=0\\)이므로 충분조건일 뿐이다.",
+        "ㄷ. \\((x+y)(x-y)=x^2-y^2\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0948",
+      "num": 948,
+      "number": "0948",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)의 두 부분집합 \\(A,\\ B\\)에 대하여 두 조건 \\(p,\\ q\\)가 다음과 같을 때, \\(p\\)는 \\(q\\)이기 위한 충분조건이지만 필요조건은 아닌 것은?",
+      "choices": [
+        "\\(p:\\ A\\cup B=B\\), \\(q:\\ A-B=\\varnothing\\)",
+        "\\(p:\\ A\\cap B=\\varnothing\\), \\(q:\\ A=\\varnothing\\)",
+        "\\(p:\\ A-B^C=B\\), \\(q:\\ A^C\\subset B^C\\)",
+        "\\(p:\\ A=B^C\\), \\(q:\\ A-B=A\\)",
+        "\\(p:\\ A\\cup B=U\\), \\(q:\\ A=U-B\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(p:\\ A=B^C\\), \\(q:\\ A-B=A\\)",
+      "solution": [
+        "\\(A=B^C\\)이면 \\(A-B=A\\cap B^C=A\\)",
+        "역은 \\(A\\cap B=\\varnothing\\)일 뿐이므로 거짓"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0949",
+      "num": 949,
+      "number": "0949",
+      "diff": "mid",
+      "type": "mc",
+      "question": "전체집합 \\(U\\)에 대하여 서로 다른 세 조건 \\(p,\\ q,\\ r\\)의 진리집합을 각각 \\(P,\\ Q,\\ R\\)라 하자. \\(r\\)는 '\\(p\\) 또는 \\(q\\)'이기 위한 필요조건일 때, 다음 중 반드시 옳다고 할 수 없는 것은?",
+      "choices": [
+        "\\(P\\cap R=P\\)",
+        "\\(Q\\cup R=R\\)",
+        "\\(P^C\\cap Q=\\varnothing\\)",
+        "\\(Q\\cap R^C=\\varnothing\\)",
+        "\\((P\\cap Q)\\subset R\\)"
+      ],
+      "correct": 2,
+      "answer": "\\(P^C\\cap Q=\\varnothing\\)",
+      "solution": [
+        "\\(P\\cup Q\\subset R\\)",
+        "\\(P^C\\cap Q=\\varnothing\\), 즉 \\(Q\\subset P\\)는 알 수 없다."
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0950",
+      "num": 950,
+      "number": "0950",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "실수 \\(x\\)에 대한 두 조건 \\(p,\\ q\\)가 다음과 같다.\n\\(p:\\ 2x-a\\le0\\),\n\\(q:\\ x^2-5x+4>0\\)\n\\(p\\)가 \\(\\sim q\\)이기 위한 필요조건이 되도록 하는 실수 \\(a\\)의 최솟값을 구하시오.",
+      "answer": "8",
+      "solution": [
+        "\\(\\sim q\\): \\(1\\le x\\le4\\), \\(p\\): \\(x\\le\\dfrac a2\\)",
+        "\\(\\{x\\mid1\\le x\\le4\\}\\subset P\\)이므로 \\(\\dfrac a2\\ge4\\), 최솟값 8"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0951",
+      "num": 951,
+      "number": "0951",
+      "diff": "mid",
+      "type": "mc",
+      "question": "다음은 \\(\\sqrt{3}\\)이 무리수임을 이용하여 명제 '유리수 \\(a,\\ b\\)에 대하여 \\(a\\sqrt{3}+b=0\\)이면 \\(a=b=0\\)이다.'가 참임을 증명하는 과정이다.\n|증명|\n\\(a\\ne0\\)이라 가정하면 \\(a\\sqrt{3}+b=0\\)에서\n\\(\\sqrt{3}=\\) □(가)\n이때 \\(a,\\ b\\)가 유리수이므로 □(가), 즉 \\(\\sqrt{3}\\)은 유리수이다.\n그런데 이것은 \\(\\sqrt{3}\\)이 □(나)라는 사실에 모순이므로 □(다)이다.\n또한 \\(a\\sqrt{3}+b=0\\)에 □(다)을 대입하면 \\(b=0\\)이므로\n\\(a\\sqrt{3}+b=0\\)이면 \\(a=b=0\\)이다.\n위의 과정에서 (가), (나), (다)에 알맞은 것은?",
+      "choices": [
+        "(가) \\(\\dfrac{b}{a}\\), (나) 유리수, (다) \\(a=\\sqrt{3}\\)",
+        "(가) \\(\\dfrac{b}{a}\\), (나) 무리수, (다) \\(a=0\\)",
+        "(가) \\(-\\dfrac{b}{a}\\), (나) 유리수, (다) \\(a=0\\)",
+        "(가) \\(-\\dfrac{b}{a}\\), (나) 무리수, (다) \\(a=0\\)",
+        "(가) \\(-\\dfrac{b}{a}\\), (나) 무리수, (다) \\(a=\\sqrt{3}\\)"
+      ],
+      "correct": 3,
+      "answer": "(가) \\(-\\dfrac{b}{a}\\), (나) 무리수, (다) \\(a=0\\)",
+      "solution": [
+        "\\(a\\ne0\\)이면 \\(\\sqrt3=-\\dfrac ba\\)인데 이는 \\(\\sqrt3\\)이 무리수라는 사실에 모순",
+        "따라서 \\(a=0\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0952",
+      "num": 952,
+      "number": "0952",
+      "diff": "top",
+      "type": "mc",
+      "question": "\\(-1\\le x\\le1,\\ -1\\le y\\le1\\)일 때, 두 수\n\\(A=x^2+y^2,\\ B=x^2y^2+1\\)\n의 대소 관계는?",
+      "choices": [
+        "\\(A>B\\)",
+        "\\(A\\ge B\\)",
+        "\\(A<B\\)",
+        "\\(A\\le B\\)",
+        "\\(A=B\\)"
+      ],
+      "correct": 3,
+      "answer": "\\(A\\le B\\)",
+      "solution": [
+        "\\(A-B=-(x^2-1)(y^2-1)\\le0\\)이므로 \\(A\\le B\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0953",
+      "num": 953,
+      "number": "0953",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "\\(0\\)이 아닌 두 실수 \\(x,\\ y\\)에 대하여 \\(x^2+9y^2=36\\)일 때, \\(xy\\)의 최댓값과 최솟값의 곱을 구하시오.",
+      "answer": "-36",
+      "solution": [
+        "\\(36=x^2+9y^2\\ge6|xy|\\)에서 \\(-6\\le xy\\le6\\)",
+        "곱은 \\(-36\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0954",
+      "num": 954,
+      "number": "0954",
+      "diff": "mid",
+      "type": "mc",
+      "question": "오른쪽 그림과 같이 넓이가 \\(400\\)인 직사각형 모양의 꽃밭을 만들기 위하여 울타리를 설치하려고 한다. 꽃밭의 네 변 중 한 곳에 길이가 \\(10\\)인 출입문을 설치한다고 할 때, 울타리의 길이의 최솟값은?",
+      "choices": [
+        "\\(70\\)",
+        "\\(75\\)",
+        "\\(80\\)",
+        "\\(85\\)",
+        "\\(90\\)"
+      ],
+      "correct": 0,
+      "answer": "\\(70\\)",
+      "solution": [
+        "가로, 세로를 \\(x,\\ y\\)라 하면 \\(xy=400\\)",
+        "울타리 길이 \\(2(x+y)-10\\ge4\\sqrt{400}-10=70\\)"
+      ],
+      "family": "",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0955",
+      "num": 955,
+      "number": "0955",
+      "diff": "mid",
+      "type": "mc",
+      "question": "\\(a\\ne0\\)일 때, \\(\\left(a+\\dfrac{1}{a}\\right)\\left(a+\\dfrac{4}{a}\\right)\\ge k\\)가 항상 성립하도록 하는 실수 \\(k\\)의 최댓값은?",
+      "choices": [
+        "\\(8\\)",
+        "\\(9\\)",
+        "\\(10\\)",
+        "\\(11\\)",
+        "\\(12\\)"
+      ],
+      "correct": 1,
+      "answer": "\\(9\\)",
+      "solution": [
+        "\\(a^2+\\dfrac{4}{a^2}+5\\ge4+5=9\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0956",
+      "num": 956,
+      "number": "0956",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "전체집합 \\(U=\\{x\\mid x\\text{는 정수}\\}\\)에 대하여 두 조건 \\(p,\\ q\\)가\n'\\(p:\\ x^2-9x+8\\le0\\)', '\\(q:\\ x^2-4x+3=0\\)'\n일 때, 조건 '\\(p\\)이고 \\(\\sim q\\)'의 진리집합의 모든 원소의 합을 구하시오.",
+      "answer": "32",
+      "solution": [
+        "\\(p\\): \\(\\{1,2,\\cdots,8\\}\\), \\(q\\): \\(\\{1,3\\}\\)",
+        "\\(\\{2,4,5,6,7,8\\}\\)의 합은 32"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0957",
+      "num": 957,
+      "number": "0957",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "명제 '\\(x+3>a\\)이면 \\(x\\ge5\\)이다.'의 역이 참일 때, 실수 \\(a\\)의 값의 범위를 구하시오.",
+      "answer": "a<8",
+      "solution": [
+        "역: \\(x\\ge5\\)이면 \\(x+3>a\\)",
+        "\\(x+3\\ge8\\)이므로 \\(a<8\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0958",
+      "num": 958,
+      "number": "0958",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "두 조건 \\(p,\\ q\\)가\n'\\(p:\\ |x-2|\\le3\\)', '\\(q:\\ x^2+ax+b\\le0\\)'\n일 때, \\(p\\)는 \\(q\\)이기 위한 필요충분조건이 되도록 하는 상수 \\(a,\\ b\\)에 대하여 \\(a+b\\)의 값을 구하시오.",
+      "answer": "-9",
+      "solution": [
+        "\\(p\\): \\(-1\\le x\\le5\\)",
+        "\\(x^2+ax+b=(x+1)(x-5)\\)에서 \\(a=-4,\\ b=-5\\), \\(a+b=-9\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0959",
+      "num": 959,
+      "number": "0959",
+      "diff": "top",
+      "type": "fillin",
+      "question": "자연수 \\(n\\)의 양의 약수의 집합을 \\(A_n\\)이라 하자. 두 조건\n'\\(p:\\ x\\in A_8\\)', '\\(q:\\ x\\in A_k\\)'\n에 대하여 \\(p\\)는 \\(q\\)이기 위한 충분조건이 되도록 하는 자연수 \\(k\\)의 최솟값을 \\(a\\), 필요조건이 되도록 하는 자연수 \\(k\\)의 최댓값을 \\(b\\)라 할 때, \\(a+b\\)의 값을 구하시오. (단, \\(k\\ne8\\))",
+      "answer": "20",
+      "solution": [
+        "\\(A_8\\subset A_k\\)이면 \\(k\\)는 8의 배수이므로 \\(a=16\\)",
+        "\\(A_k\\subset A_8\\)이면 \\(k\\)는 8의 약수이므로 \\(b=4\\)",
+        "\\(a+b=20\\)"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    },
+    {
+      "id": "0960",
+      "num": 960,
+      "number": "0960",
+      "diff": "mid",
+      "type": "fillin",
+      "question": "점 \\(\\mathrm{P}(a,\\,b)\\)가 중심이 원점이고 반지름의 길이가 \\(3\\)인 원 위의 점일 때, \\(\\sqrt{2}a+\\sqrt{7}b\\)의 최댓값을 구하시오.",
+      "answer": "9",
+      "solution": [
+        "\\((2+7)(a^2+b^2)\\ge(\\sqrt2a+\\sqrt7b)^2\\)에서 \\(81\\ge(\\sqrt2a+\\sqrt7b)^2\\)",
+        "최댓값 9"
+      ],
+      "family": "",
+      "images": [],
+      "section": "실전 Training",
+      "chapter": "07 명제"
+    }
+  ]
+}

@@ -807,12 +807,34 @@
       "source": "쎈C 공통수학1"
     },
     {
-      "id": "m1_2612_s2_tb_senmath_q0553-0960",
-      "file": "m1_2612_s2_tb_senmath_q0553-0960.json",
+      "id": "m1_2612_s2_tb_senmath_05_set_q0553-0634",
+      "file": "m1_2612_s2_tb_senmath_05_set_q0553-0634.json",
       "category": "tb",
-      "title": "집합과 명제 0553~0960",
-      "unit": "II. 집합과 명제",
-      "count": 280,
+      "title": "집합의 뜻과 표현 0553~0634",
+      "unit": "II. 집합과 명제 - 05 집합의 뜻과 표현",
+      "count": 82,
+      "group": "II. 집합과 명제",
+      "grade": "m1",
+      "source": "쎈 라이트 공통수학2"
+    },
+    {
+      "id": "m1_2612_s2_tb_senmath_06_setop_q0699-0788",
+      "file": "m1_2612_s2_tb_senmath_06_setop_q0699-0788.json",
+      "category": "tb",
+      "title": "집합의 연산 0699~0788",
+      "unit": "II. 집합과 명제 - 06 집합의 연산",
+      "count": 90,
+      "group": "II. 집합과 명제",
+      "grade": "m1",
+      "source": "쎈 라이트 공통수학2"
+    },
+    {
+      "id": "m1_2612_s2_tb_senmath_07_prop_q0853-0960",
+      "file": "m1_2612_s2_tb_senmath_07_prop_q0853-0960.json",
+      "category": "tb",
+      "title": "명제 0853~0960",
+      "unit": "II. 집합과 명제 - 07 명제",
+      "count": 108,
       "group": "II. 집합과 명제",
       "grade": "m1",
       "source": "쎈 라이트 공통수학2"
