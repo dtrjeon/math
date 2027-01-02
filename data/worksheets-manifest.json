@@ -697,6 +697,83 @@
       "source": "miraen"
     },
     {
+      "id": "m1_27_s2_tb_miraen_cm2-01_p012-027",
+      "file": "miraen/m1_27_s2_tb_miraen_cm2-01_p012-027.json",
+      "category": "tb",
+      "title": "공통수학2 Ⅰ-1. 평면좌표와 직선의 방정식",
+      "unit": "Ⅰ. 도형의 방정식 - 1. 평면좌표와 직선의 방정식 (12~27쪽)",
+      "count": 39,
+      "group": "Ⅰ. 도형의 방정식",
+      "grade": "m1",
+      "source": "miraen2"
+    },
+    {
+      "id": "m1_27_s2_tb_miraen_cm2-02_p030-041",
+      "file": "miraen/m1_27_s2_tb_miraen_cm2-02_p030-041.json",
+      "category": "tb",
+      "title": "공통수학2 Ⅰ-2. 원의 방정식",
+      "unit": "Ⅰ. 도형의 방정식 - 2. 원의 방정식 (30~41쪽)",
+      "count": 36,
+      "group": "Ⅰ. 도형의 방정식",
+      "grade": "m1",
+      "source": "miraen2"
+    },
+    {
+      "id": "m1_27_s2_tb_miraen_cm2-03_p044-059",
+      "file": "miraen/m1_27_s2_tb_miraen_cm2-03_p044-059.json",
+      "category": "tb",
+      "title": "공통수학2 Ⅰ-3. 도형의 이동 · Ⅰ 대단원 평가",
+      "unit": "Ⅰ. 도형의 방정식 - 3. 도형의 이동 (44~59쪽)",
+      "count": 58,
+      "group": "Ⅰ. 도형의 방정식",
+      "grade": "m1",
+      "source": "miraen2"
+    },
+    {
+      "id": "m1_27_s2_tb_miraen_cm2-04_p064-079",
+      "file": "miraen/m1_27_s2_tb_miraen_cm2-04_p064-079.json",
+      "category": "tb",
+      "title": "공통수학2 Ⅱ-1. 집합",
+      "unit": "Ⅱ. 집합과 명제 - 1. 집합 (64~79쪽)",
+      "count": 72,
+      "group": "Ⅱ. 집합과 명제",
+      "grade": "m1",
+      "source": "miraen2"
+    },
+    {
+      "id": "m1_27_s2_tb_miraen_cm2-05_p082-101",
+      "file": "miraen/m1_27_s2_tb_miraen_cm2-05_p082-101.json",
+      "category": "tb",
+      "title": "공통수학2 Ⅱ-2. 명제 · Ⅱ 대단원 평가",
+      "unit": "Ⅱ. 집합과 명제 - 2. 명제 (82~101쪽)",
+      "count": 68,
+      "group": "Ⅱ. 집합과 명제",
+      "grade": "m1",
+      "source": "miraen2"
+    },
+    {
+      "id": "m1_27_s2_tb_miraen_cm2-06_p106-119",
+      "file": "miraen/m1_27_s2_tb_miraen_cm2-06_p106-119.json",
+      "category": "tb",
+      "title": "공통수학2 Ⅲ-1. 함수",
+      "unit": "Ⅲ. 함수와 그래프 - 1. 함수 (106~119쪽)",
+      "count": 65,
+      "group": "Ⅲ. 함수와 그래프",
+      "grade": "m1",
+      "source": "miraen2"
+    },
+    {
+      "id": "m1_27_s2_tb_miraen_cm2-07_p122-138",
+      "file": "miraen/m1_27_s2_tb_miraen_cm2-07_p122-138.json",
+      "category": "tb",
+      "title": "공통수학2 Ⅲ-2. 유리함수와 무리함수 · Ⅲ 대단원 평가",
+      "unit": "Ⅲ. 함수와 그래프 - 2. 유리함수와 무리함수 (122~138쪽)",
+      "count": 63,
+      "group": "Ⅲ. 함수와 그래프",
+      "grade": "m1",
+      "source": "miraen2"
+    },
+    {
       "id": "2611_m1_s1_senmathcc_11_poly_q097-114",
       "file": "2611_m1_s1_senmathcc_11_poly_q097-114.json",
       "category": "tb",

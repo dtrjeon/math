@@ -1,0 +1,510 @@
+{
+  "id": "m1_27_s2_tb_miraen_cm2-02_p030-041",
+  "title": "공통수학2 Ⅰ-2. 원의 방정식",
+  "unit": "Ⅰ. 도형의 방정식 - 2. 원의 방정식 (30~41쪽)",
+  "category": "tb",
+  "source": "미래엔 공통수학2, 정답: 교과서 정답 및 풀이 141~143쪽",
+  "problems": [
+    {
+      "num": 1,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 1 (1)] 다음 원의 방정식을 구하시오.\n중심의 좌표가 \\((-3,\\,0)\\)이고 반지름의 길이가 2인 원",
+      "choices": [
+        "\\((x-3)^2+y^2=4\\)",
+        "\\((x+3)^2+y^2=4\\)",
+        "\\((x+3)^2+y^2=2\\)",
+        "\\(x^2+(y+3)^2=4\\)",
+        "\\((x-3)^2+y^2=2\\)"
+      ],
+      "correct": 1,
+      "solution": [
+        "\\((x+3)^2+y^2=4\\)"
+      ]
+    },
+    {
+      "num": 2,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 1 (2)] 다음 원의 방정식을 구하시오.\n중심이 원점이고 점 \\((3,\\,-4)\\)를 지나는 원",
+      "choices": [
+        "\\(x^2+y^2=5\\)",
+        "\\((x-3)^2+(y+4)^2=25\\)",
+        "\\(x^2+y^2=7\\)",
+        "\\((x+3)^2+(y-4)^2=25\\)",
+        "\\(x^2+y^2=25\\)"
+      ],
+      "correct": 4,
+      "solution": [
+        "\\(r=\\sqrt{3^2+(-4)^2}=5\\)",
+        "\\(x^2+y^2=25\\)"
+      ]
+    },
+    {
+      "num": 3,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 2] 두 점 \\(\\mathrm{A}(-4,\\,10),\\ \\mathrm{B}(8,\\,-6)\\)을 지름의 양 끝 점으로 하는 원의 방정식을 고르시오.",
+      "choices": [
+        "\\((x-2)^2+(y-2)^2=400\\)",
+        "\\((x+2)^2+(y+2)^2=100\\)",
+        "\\((x-2)^2+(y-2)^2=100\\)",
+        "\\((x-6)^2+(y+8)^2=100\\)",
+        "\\((x-2)^2+(y-2)^2=10\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "중심은 선분 AB의 중점 \\((2,\\,2)\\)",
+        "반지름은 10이므로 \\((x-2)^2+(y-2)^2=100\\)"
+      ]
+    },
+    {
+      "num": 4,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[01 문제 3] 세 점 \\(\\mathrm{A}(-2,\\,6),\\ \\mathrm{B}(-5,\\,-3),\\ \\mathrm{C}(2,\\,-2)\\)를 지나는 원의 방정식을 고르시오.",
+      "choices": [
+        "\\((x+2)^2+(y-1)^2=25\\)",
+        "\\((x-2)^2+(y+1)^2=25\\)",
+        "\\((x+2)^2+(y-1)^2=5\\)",
+        "\\((x+1)^2+(y-2)^2=25\\)",
+        "\\((x+2)^2+(y+1)^2=25\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "중심에서 세 점까지의 거리가 같으므로 중심은 \\((-2,\\,1)\\)",
+        "반지름은 5이므로 \\((x+2)^2+(y-1)^2=25\\)"
+      ]
+    },
+    {
+      "num": 5,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 4 (1)] 방정식 \\(x^2+y^2+4x=0\\)이 나타내는 원의 중심의 좌표를 구하시오. (좌표는 \\((x,\\,y)\\) 꼴로 쓰시오.)",
+      "answer": "(-2, 0)",
+      "solution": [
+        "\\((x+2)^2+y^2=4\\)"
+      ]
+    },
+    {
+      "num": 6,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 4 (1)] 방정식 \\(x^2+y^2+4x=0\\)이 나타내는 원의 반지름의 길이를 구하시오.",
+      "answer": "2",
+      "solution": [
+        "\\((x+2)^2+y^2=4\\)"
+      ]
+    },
+    {
+      "num": 7,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 4 (2)] 방정식 \\(x^2+y^2-10x-8y-8=0\\)이 나타내는 원의 중심의 좌표를 구하시오. (좌표는 \\((x,\\,y)\\) 꼴로 쓰시오.)",
+      "answer": "(5, 4)",
+      "solution": [
+        "\\((x-5)^2+(y-4)^2=49\\)"
+      ]
+    },
+    {
+      "num": 8,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 4 (2)] 방정식 \\(x^2+y^2-10x-8y-8=0\\)이 나타내는 원의 반지름의 길이를 구하시오.",
+      "answer": "7",
+      "solution": [
+        "\\((x-5)^2+(y-4)^2=49\\)"
+      ]
+    },
+    {
+      "num": 9,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[01 문제 5] 방정식 \\(x^2+y^2-2x+6y+k=0\\)이 나타내는 도형이 원이 되도록 하는 실수 \\(k\\)의 값의 범위를 구하시오. (\\(k<a\\) 꼴로 쓰시오.)",
+      "answer": "k<10",
+      "solution": [
+        "\\((x-1)^2+(y+3)^2=10-k\\)",
+        "\\(10-k>0\\)이므로 \\(k<10\\)"
+      ]
+    },
+    {
+      "num": 10,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 1 (1)] 원과 직선의 위치 관계를 고르시오.\n\\(x^2+y^2=1,\\ \\ y=-2x+3\\)",
+      "choices": [
+        "서로 다른 두 점에서 만난다.",
+        "한 점에서 만난다.(접한다.)",
+        "일치한다.",
+        "만나지 않는다.",
+        "서로 다른 세 점에서 만난다."
+      ],
+      "correct": 3,
+      "solution": [
+        "원점과 직선 사이의 거리 \\(\\dfrac{3}{\\sqrt5}>1\\)"
+      ]
+    },
+    {
+      "num": 11,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 1 (2)] 원과 직선의 위치 관계를 고르시오.\n\\(x^2+y^2=8,\\ \\ x+y=4\\)",
+      "choices": [
+        "서로 다른 두 점에서 만난다.",
+        "한 점에서 만난다.(접한다.)",
+        "만나지 않는다.",
+        "일치한다.",
+        "서로 다른 세 점에서 만난다."
+      ],
+      "correct": 1,
+      "solution": [
+        "원점과 직선 사이의 거리 \\(\\dfrac{4}{\\sqrt2}=2\\sqrt2\\)는 반지름과 같다."
+      ]
+    },
+    {
+      "num": 12,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[02 문제 2] 원 \\(x^2+y^2=4\\)와 직선 \\(y=2x+k\\)가 만나지 않도록 하는 실수 \\(k\\)의 값의 범위를 고르시오.",
+      "choices": [
+        "\\(-2\\sqrt5<k<2\\sqrt5\\)",
+        "\\(k<-2\\sqrt3\\ \\text{또는}\\ k>2\\sqrt3\\)",
+        "\\(k<-5\\ \\text{또는}\\ k>5\\)",
+        "\\(-2\\sqrt3<k<2\\sqrt3\\)",
+        "\\(k<-2\\sqrt5\\ \\text{또는}\\ k>2\\sqrt5\\)"
+      ],
+      "correct": 4,
+      "solution": [
+        "\\(\\dfrac{|k|}{\\sqrt5}>2\\)",
+        "\\(|k|>2\\sqrt5\\)"
+      ]
+    },
+    {
+      "num": 13,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[02 문제 3 (1)] 원 \\(x^2+y^2=2\\)에 접하고 기울기가 \\(-1\\)인 직선의 방정식을 고르시오.",
+      "choices": [
+        "\\(y=-x\\pm\\sqrt2\\)",
+        "\\(y=x\\pm2\\)",
+        "\\(y=-x\\pm2\\)",
+        "\\(y=-x\\pm4\\)",
+        "\\(y=-x\\pm2\\sqrt2\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "\\(y=-x\\pm\\sqrt2\\sqrt{(-1)^2+1}=-x\\pm2\\)"
+      ]
+    },
+    {
+      "num": 14,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[02 문제 3 (2)] 원 \\(x^2+y^2=1\\)에 접하고 직선 \\(x-2y+1=0\\)에 수직인 직선의 방정식을 고르시오.",
+      "choices": [
+        "\\(y=-2x\\pm\\sqrt5\\)",
+        "\\(y=-2x\\pm\\sqrt3\\)",
+        "\\(y=\\tfrac12x\\pm\\tfrac{\\sqrt5}{2}\\)",
+        "\\(y=2x\\pm\\sqrt5\\)",
+        "\\(y=-2x\\pm5\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "기울기가 \\(-2\\)이므로 \\(y=-2x\\pm\\sqrt{5}\\)"
+      ]
+    },
+    {
+      "num": 15,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 4 (1)] 원 \\(x^2+y^2=9\\) 위의 점 \\((2,\\,-\\sqrt5)\\)에서의 접선의 방정식을 고르시오.",
+      "choices": [
+        "\\(2x+\\sqrt5y=9\\)",
+        "\\(\\sqrt5x-2y=9\\)",
+        "\\(2x-\\sqrt5y=3\\)",
+        "\\(2x-\\sqrt5y=9\\)",
+        "\\(-2x+\\sqrt5y=9\\)"
+      ],
+      "correct": 3,
+      "solution": [
+        "\\(x_1x+y_1y=r^2\\)에 대입"
+      ]
+    },
+    {
+      "num": 16,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[02 문제 4 (2)] 원 \\(x^2+y^2=9\\) 위의 점 \\((0,\\,-3)\\)에서의 접선의 방정식을 구하시오. (\\(y=\\cdots\\) 꼴로 쓰시오.)",
+      "answer": "y=-3",
+      "solution": [
+        "\\(0\\cdot x+(-3)y=9\\), 즉 \\(y=-3\\)"
+      ]
+    },
+    {
+      "num": 17,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[02 문제 5] 점 \\((3,\\,-1)\\)에서 원 \\(x^2+y^2=5\\)에 그은 두 접선 중 기울기가 양수인 접선의 방정식을 구하시오. (\\(y=\\cdots\\) 꼴로 쓰시오.)",
+      "answer": "y=1/2x-5/2",
+      "solution": [
+        "\\(x_1x+y_1y=5\\)가 \\((3,\\,-1)\\)을 지나고 접점이 원 위에 있으므로",
+        "\\(x-2y=5\\) 또는 \\(2x+y=5\\)"
+      ]
+    },
+    {
+      "num": 18,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[02 문제 5] 점 \\((3,\\,-1)\\)에서 원 \\(x^2+y^2=5\\)에 그은 두 접선 중 기울기가 음수인 접선의 방정식을 구하시오. (\\(y=\\cdots\\) 꼴로 쓰시오.)",
+      "answer": "y=-2x+5",
+      "solution": [
+        "\\(x_1x+y_1y=5\\)가 \\((3,\\,-1)\\)을 지나고 접점이 원 위에 있으므로",
+        "\\(x-2y=5\\) 또는 \\(2x+y=5\\)"
+      ]
+    },
+    {
+      "num": 19,
+      "diff": "low",
+      "type": "mc",
+      "question": "[중단원 마무리 01 (1)] 다음 원의 방정식을 구하시오.\n중심의 좌표가 \\((1,\\,2)\\)이고 반지름의 길이가 \\(\\sqrt7\\)인 원",
+      "choices": [
+        "\\((x-1)^2+(y-2)^2=7\\)",
+        "\\((x-1)^2+(y-2)^2=49\\)",
+        "\\((x+1)^2+(y+2)^2=7\\)",
+        "\\((x-2)^2+(y-1)^2=7\\)",
+        "\\((x+1)^2+(y+2)^2=49\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "\\((x-1)^2+(y-2)^2=7\\)"
+      ]
+    },
+    {
+      "num": 20,
+      "diff": "low",
+      "type": "mc",
+      "question": "[중단원 마무리 01 (2)] 다음 원의 방정식을 구하시오.\n두 점 \\(\\mathrm{A}(-1,\\,3),\\ \\mathrm{B}(5,\\,1)\\)을 지름의 양 끝 점으로 하는 원",
+      "choices": [
+        "\\((x-2)^2+(y-2)^2=40\\)",
+        "\\((x+2)^2+(y+2)^2=10\\)",
+        "\\((x-3)^2+(y+1)^2=10\\)",
+        "\\((x-2)^2+(y-2)^2=10\\)",
+        "\\((x-2)^2+(y-2)^2=100\\)"
+      ],
+      "correct": 3,
+      "solution": [
+        "중심 \\((2,\\,2)\\), 반지름 \\(\\sqrt{10}\\)"
+      ]
+    },
+    {
+      "num": 21,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 02] 원 \\(x^2+y^2+6x-8y+9=0\\)의 중심의 좌표는 \\((a,\\,b)\\)이고 반지름의 길이는 \\(r\\)이다. 이때 \\(a+b+r\\)의 값을 구하시오.",
+      "answer": "5",
+      "solution": [
+        "\\((x+3)^2+(y-4)^2=16\\)",
+        "\\(-3+4+4=5\\)"
+      ]
+    },
+    {
+      "num": 22,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[중단원 마무리 03 (1)] 원 \\(x^2+y^2=5\\)와 직선 \\(y=-3x+k\\)가 서로 다른 두 점에서 만나도록 하는 실수 \\(k\\)의 범위를 고르시오.",
+      "choices": [
+        "\\(-5<k<5\\)",
+        "\\(-2\\sqrt5<k<2\\sqrt5\\)",
+        "\\(k<-5\\sqrt2\\ \\text{또는}\\ k>5\\sqrt2\\)",
+        "\\(-\\sqrt{10}<k<\\sqrt{10}\\)",
+        "\\(-5\\sqrt2<k<5\\sqrt2\\)"
+      ],
+      "correct": 4,
+      "solution": [
+        "\\(\\dfrac{|k|}{\\sqrt{10}}\\)와 반지름 \\(\\sqrt5\\)를 비교한다."
+      ]
+    },
+    {
+      "num": 23,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 03 (2)] 원 \\(x^2+y^2=5\\)와 직선 \\(y=-3x+k\\)가 접하도록 하는 실수 \\(k\\)의 값을 모두 구하시오. (쉼표로 구분, 작은 값부터)",
+      "answer": "-5\\sqrt{2}, 5\\sqrt{2}",
+      "solution": [
+        "\\(\\dfrac{|k|}{\\sqrt{10}}\\)와 반지름 \\(\\sqrt5\\)를 비교한다."
+      ]
+    },
+    {
+      "num": 24,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[중단원 마무리 03 (3)] 원 \\(x^2+y^2=5\\)와 직선 \\(y=-3x+k\\)가 만나지 않도록 하는 실수 \\(k\\)의 범위를 고르시오.",
+      "choices": [
+        "\\(k<-5\\sqrt2\\ \\text{또는}\\ k>5\\sqrt2\\)",
+        "\\(-5\\sqrt2<k<5\\sqrt2\\)",
+        "\\(k<-5\\ \\text{또는}\\ k>5\\)",
+        "\\(k<-2\\sqrt5\\ \\text{또는}\\ k>2\\sqrt5\\)",
+        "\\(k<-\\sqrt{10}\\ \\text{또는}\\ k>\\sqrt{10}\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "\\(\\dfrac{|k|}{\\sqrt{10}}\\)와 반지름 \\(\\sqrt5\\)를 비교한다."
+      ]
+    },
+    {
+      "num": 25,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[중단원 마무리 04 (1)] 원 \\(x^2+y^2=36\\)에 접하고 기울기가 \\(\\sqrt3\\)인 직선의 방정식을 고르시오.",
+      "choices": [
+        "\\(y=\\sqrt3x\\pm6\\)",
+        "\\(y=\\sqrt3x\\pm6\\sqrt3\\)",
+        "\\(y=\\sqrt3x\\pm24\\)",
+        "\\(y=\\sqrt3x\\pm12\\)",
+        "\\(y=-\\sqrt3x\\pm12\\)"
+      ],
+      "correct": 3,
+      "solution": [
+        "\\(y=\\sqrt3x\\pm6\\sqrt{3+1}\\)"
+      ]
+    },
+    {
+      "num": 26,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 04 (2)] 원 \\(x^2+y^2=17\\) 위의 점 \\((-4,\\,1)\\)에서의 접선의 방정식을 구하시오. (\\(y=\\cdots\\) 꼴로 쓰시오.)",
+      "answer": "y=4x+17",
+      "solution": [
+        "\\(-4x+y=17\\)"
+      ]
+    },
+    {
+      "num": 27,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 05] 방정식 \\(x^2+y^2-4x+2y+k=0\\)이 나타내는 도형이 반지름의 길이가 \\(\\sqrt2\\) 이상인 원이 되도록 하는 자연수 \\(k\\)의 개수를 구하시오.",
+      "answer": "3",
+      "solution": [
+        "\\((x-2)^2+(y+1)^2=5-k\\)",
+        "\\(5-k\\geq2\\)에서 \\(k\\leq3\\)"
+      ]
+    },
+    {
+      "num": 28,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[중단원 마무리 06 (서술형)] \\(x\\)축과 \\(y\\)축에 동시에 접하고 점 \\((2,\\,1)\\)을 지나는 두 원 중 작은 원의 방정식을 고르시오.",
+      "choices": [
+        "\\((x+1)^2+(y+1)^2=1\\)",
+        "\\((x-2)^2+(y-1)^2=1\\)",
+        "\\((x-1)^2+(y-1)^2=1\\)",
+        "\\((x-1)^2+(y-1)^2=2\\)",
+        "\\((x-2)^2+(y-2)^2=4\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "\\((x-r)^2+(y-r)^2=r^2\\)에 대입하면 \\(r^2-6r+5=0\\)",
+        "\\(r=1\\) 또는 \\(r=5\\)"
+      ]
+    },
+    {
+      "num": 29,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[중단원 마무리 06 (서술형)] \\(x\\)축과 \\(y\\)축에 동시에 접하고 점 \\((2,\\,1)\\)을 지나는 두 원 중 큰 원의 방정식을 고르시오.",
+      "choices": [
+        "\\((x-5)^2+(y-5)^2=25\\)",
+        "\\((x+5)^2+(y+5)^2=25\\)",
+        "\\((x-5)^2+(y-5)^2=5\\)",
+        "\\((x-3)^2+(y-3)^2=9\\)",
+        "\\((x-5)^2+(y+5)^2=25\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "\\((x-r)^2+(y-r)^2=r^2\\)에 대입하면 \\(r^2-6r+5=0\\)",
+        "\\(r=1\\) 또는 \\(r=5\\)"
+      ]
+    },
+    {
+      "num": 30,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 07] 원 \\((x-2)^2+(y-5)^2=4\\) 위의 점과 직선 \\(3x-4y-6=0\\) 사이의 거리의 최댓값을 구하시오.",
+      "answer": "6",
+      "solution": [
+        "중심과 직선 사이의 거리는 4, 반지름은 2"
+      ]
+    },
+    {
+      "num": 31,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 07] 원 \\((x-2)^2+(y-5)^2=4\\) 위의 점과 직선 \\(3x-4y-6=0\\) 사이의 거리의 최솟값을 구하시오.",
+      "answer": "2",
+      "solution": [
+        "중심과 직선 사이의 거리는 4, 반지름은 2"
+      ]
+    },
+    {
+      "num": 32,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 08] 원 \\(x^2+y^2=10\\) 위의 점 \\((1,\\,3)\\)에서의 접선이 원 \\(x^2+y^2-16x-8y+k=0\\)과 접할 때, 실수 \\(k\\)의 값을 구하시오.",
+      "answer": "70",
+      "solution": [
+        "접선 \\(x+3y-10=0\\), 중심 \\((8,\\,4)\\)까지의 거리 \\(\\sqrt{10}\\)",
+        "\\(80-k=10\\)이므로 \\(k=70\\)"
+      ]
+    },
+    {
+      "num": 33,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[중단원 마무리 09 (서술형)] 점 \\(\\mathrm{P}(-2,\\,4)\\)에서 원 \\(x^2+y^2=2\\)에 그은 두 접선이 \\(y\\)축과 만나는 두 점을 A, B라 할 때, 삼각형 PAB의 넓이를 구하시오.",
+      "answer": "12",
+      "solution": [
+        "접선은 \\(7x+y=-10,\\ x+y=2\\)",
+        "\\(\\dfrac12\\times12\\times2=12\\)"
+      ]
+    },
+    {
+      "num": 34,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[중단원 마무리 10] 원 \\(x^2+y^2-6x-4y+k=0\\)이 \\(x\\)축과 만나는 두 점 사이의 거리가 8일 때, 상수 \\(k\\)의 값을 구하시오.",
+      "answer": "-7",
+      "solution": [
+        "\\(x^2-6x+k=0\\)의 두 근의 차가 8",
+        "\\(36-4k=64\\)이므로 \\(k=-7\\)"
+      ]
+    },
+    {
+      "num": 35,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[중단원 마무리 11] 그림과 같이 원 \\(x^2+y^2=8\\) 위의 점 A와 직선 \\(y=x+6\\) 위의 서로 다른 두 점 B와 C를 꼭짓점으로 하는 정삼각형 ABC를 만들 때, 그 넓이의 최댓값을 구하시오.",
+      "answer": "\\frac{50\\sqrt{3}}{3}",
+      "solution": [
+        "원점과 직선 사이의 거리 \\(3\\sqrt2\\), 반지름 \\(2\\sqrt2\\)이므로 높이는 \\(\\sqrt2\\) 이상 \\(5\\sqrt2\\) 이하",
+        "\\((\\text{넓이})=\\dfrac{h^2}{\\sqrt3}\\)"
+      ],
+      "images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "num": 36,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[중단원 마무리 11] 그림과 같이 원 \\(x^2+y^2=8\\) 위의 점 A와 직선 \\(y=x+6\\) 위의 서로 다른 두 점 B와 C를 꼭짓점으로 하는 정삼각형 ABC를 만들 때, 그 넓이의 최솟값을 구하시오.",
+      "answer": "\\frac{2\\sqrt{3}}{3}",
+      "solution": [
+        "원점과 직선 사이의 거리 \\(3\\sqrt2\\), 반지름 \\(2\\sqrt2\\)이므로 높이는 \\(\\sqrt2\\) 이상 \\(5\\sqrt2\\) 이하",
+        "\\((\\text{넓이})=\\dfrac{h^2}{\\sqrt3}\\)"
+      ],
+      "images": [
+        "data:image/png;base64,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"
+      ]
+    }
+  ]
+}

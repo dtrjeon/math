@@ -1,0 +1,788 @@
+{
+  "id": "m1_27_s2_tb_miraen_cm2-05_p082-101",
+  "title": "공통수학2 Ⅱ-2. 명제 · Ⅱ 대단원 평가",
+  "unit": "Ⅱ. 집합과 명제 - 2. 명제 (82~101쪽)",
+  "category": "tb",
+  "source": "미래엔 공통수학2, 정답: 교과서 정답 및 풀이 149~152쪽",
+  "problems": [
+    {
+      "num": 1,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 1 (1)] '\\(\\pi\\)는 유리수이다.'의 참, 거짓을 판별하시오. (참, 거짓, 명제아님 중 하나로 답하시오.)",
+      "answer": "거짓",
+      "solution": [
+        "\\(\\pi\\)는 무리수이므로 거짓인 명제"
+      ]
+    },
+    {
+      "num": 2,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 1 (2)] '섬진강은 아름답다.'의 참, 거짓을 판별하시오. (참, 거짓, 명제아님 중 하나로 답하시오.)",
+      "answer": "명제아님",
+      "solution": [
+        "'아름답다'는 기준이 분명하지 않다."
+      ]
+    },
+    {
+      "num": 3,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 1 (3)] '\\(4-1=3\\)'의 참, 거짓을 판별하시오. (참, 거짓, 명제아님 중 하나로 답하시오.)",
+      "answer": "참",
+      "solution": [
+        "참인 명제"
+      ]
+    },
+    {
+      "num": 4,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 1 (4)] '정삼각형은 이등변삼각형이다.'의 참, 거짓을 판별하시오. (참, 거짓, 명제아님 중 하나로 답하시오.)",
+      "answer": "참",
+      "solution": [
+        "참인 명제"
+      ]
+    },
+    {
+      "num": 5,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 2 (1)] 명제 '15의 약수의 개수는 3이다.'의 부정과 그 참, 거짓이 바르게 짝지어진 것을 고르시오.",
+      "choices": [
+        "15의 약수의 개수는 3이 아니다. (거짓)",
+        "15의 약수의 개수는 3보다 크다. (참)",
+        "15의 약수의 개수는 3보다 작다. (거짓)",
+        "15의 약수의 개수는 3이 아니다. (참)",
+        "15의 배수의 개수는 3이 아니다. (참)"
+      ],
+      "correct": 3,
+      "solution": [
+        "15의 약수는 1, 3, 5, 15의 4개"
+      ]
+    },
+    {
+      "num": 6,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 2 (2)] 명제 '\\(2\\leq1+\\sqrt2\\)'의 부정과 그 참, 거짓이 바르게 짝지어진 것을 고르시오.",
+      "choices": [
+        "\\(2>1+\\sqrt2\\) (참)",
+        "\\(2>1+\\sqrt2\\) (거짓)",
+        "\\(2\\geq1+\\sqrt2\\) (거짓)",
+        "\\(2<1+\\sqrt2\\) (참)",
+        "\\(2=1+\\sqrt2\\) (거짓)"
+      ],
+      "correct": 1,
+      "solution": [
+        "\\(1+\\sqrt2>2\\)"
+      ]
+    },
+    {
+      "num": 7,
+      "diff": "low",
+      "type": "essay",
+      "question": "[01 문제 3 (1)] 직사각형의 정의를 말하시오.",
+      "solution": [
+        "네 내각의 크기가 모두 같은(모두 직각인) 사각형"
+      ]
+    },
+    {
+      "num": 8,
+      "diff": "low",
+      "type": "essay",
+      "question": "[01 문제 3 (2)] 공집합의 정의를 말하시오.",
+      "solution": [
+        "원소가 하나도 없는 집합"
+      ]
+    },
+    {
+      "num": 9,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 4] 전체집합 \\(U\\)가 자연수 전체의 집합일 때, 조건 \\(p: x^2>10\\)에 대하여 \\(\\sim p\\)의 진리집합의 원소를 모두 구하시오. (원소를 작은 것부터 쉼표로 구분해 쓰시오.)",
+      "answer": "1, 2, 3",
+      "solution": [
+        "\\(\\sim p: x^2\\leq10\\)"
+      ]
+    },
+    {
+      "num": 10,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 5 (1)] '모든 실수 \\(x\\)에 대하여 \\(|x|\\geq0\\)이다.' (참 또는 거짓으로 답하시오.)",
+      "answer": "참",
+      "solution": [
+        "절댓값은 항상 0 이상"
+      ]
+    },
+    {
+      "num": 11,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 5 (2)] '어떤 실수 \\(x\\)에 대하여 \\(x^2-4x+5=0\\)이다.' (참 또는 거짓으로 답하시오.)",
+      "answer": "거짓",
+      "solution": [
+        "\\((x-2)^2+1>0\\)"
+      ]
+    },
+    {
+      "num": 12,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 6 (1)] 명제 '모든 마름모는 정사각형이다.'의 부정과 그 참, 거짓이 바르게 짝지어진 것을 고르시오.",
+      "choices": [
+        "어떤 마름모는 정사각형이 아니다. (거짓)",
+        "모든 마름모는 정사각형이 아니다. (참)",
+        "어떤 마름모는 정사각형이다. (참)",
+        "모든 정사각형은 마름모가 아니다. (거짓)",
+        "어떤 마름모는 정사각형이 아니다. (참)"
+      ],
+      "correct": 4,
+      "solution": [
+        "내각이 직각이 아닌 마름모가 있다."
+      ]
+    },
+    {
+      "num": 13,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 6 (2)] 명제 '어떤 실수 \\(x\\)에 대하여 \\(|x|=1\\)이다.'의 부정과 그 참, 거짓이 바르게 짝지어진 것을 고르시오.",
+      "choices": [
+        "모든 실수 \\(x\\)에 대하여 \\(|x|\\neq1\\)이다. (참)",
+        "어떤 실수 \\(x\\)에 대하여 \\(|x|\\neq1\\)이다. (참)",
+        "모든 실수 \\(x\\)에 대하여 \\(|x|\\neq1\\)이다. (거짓)",
+        "모든 실수 \\(x\\)에 대하여 \\(|x|=1\\)이다. (거짓)",
+        "어떤 실수 \\(x\\)에 대하여 \\(|x|>1\\)이다. (참)"
+      ],
+      "correct": 2,
+      "solution": [
+        "\\(x=1\\)이면 \\(|x|=1\\)"
+      ]
+    },
+    {
+      "num": 14,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[02 문제 1 (1)] 명제 '\\(x\\leq6\\)이면 \\(x^2\\leq36\\)이다.' (참 또는 거짓으로 답하시오.)",
+      "answer": "거짓",
+      "solution": [
+        "반례: \\(x=-7\\)"
+      ]
+    },
+    {
+      "num": 15,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[02 문제 1 (2)] 명제 '4의 약수는 8의 약수이다.' (참 또는 거짓으로 답하시오.)",
+      "answer": "참",
+      "solution": [
+        "4의 약수 1, 2, 4는 모두 8의 약수"
+      ]
+    },
+    {
+      "num": 16,
+      "diff": "low",
+      "type": "essay",
+      "question": "[02 문제 2 (1)] 명제 '\\(a=b\\)이면 \\(a^2=b^2\\)이다.'의 역과 대우를 말하시오.",
+      "solution": [
+        "역: \\(a^2=b^2\\)이면 \\(a=b\\)이다.",
+        "대우: \\(a^2\\neq b^2\\)이면 \\(a\\neq b\\)이다."
+      ]
+    },
+    {
+      "num": 17,
+      "diff": "low",
+      "type": "essay",
+      "question": "[02 문제 2 (2)] 명제 '\\(x^2>4\\)이면 \\(x>2\\)이다.'의 역과 대우를 말하시오.",
+      "solution": [
+        "역: \\(x>2\\)이면 \\(x^2>4\\)이다.",
+        "대우: \\(x\\leq2\\)이면 \\(x^2\\leq4\\)이다."
+      ]
+    },
+    {
+      "num": 18,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 3] 자연수 \\(a\\)에 대하여 명제 '\\(3a+7\\)이 홀수이면 \\(a\\)는 짝수이다.'의 대우와 그 참, 거짓이 바르게 짝지어진 것을 고르시오.",
+      "choices": [
+        "\\(a\\)가 홀수이면 \\(3a+7\\)은 짝수이다. (거짓)",
+        "\\(a\\)가 짝수이면 \\(3a+7\\)은 홀수이다. (참)",
+        "\\(a\\)가 홀수이면 \\(3a+7\\)은 짝수이다. (참)",
+        "\\(3a+7\\)이 짝수이면 \\(a\\)는 홀수이다. (참)",
+        "\\(a\\)가 홀수이면 \\(3a+7\\)은 홀수이다. (거짓)"
+      ],
+      "correct": 2,
+      "solution": [
+        "\\(a\\)가 홀수이면 \\(3a\\)가 홀수이므로 \\(3a+7\\)은 짝수"
+      ]
+    },
+    {
+      "num": 19,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[02 문제 4 (1)] 두 조건 \\(p: a=0\\)이고 \\(b=0\\), \\(q: ab=0\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 무슨 조건인지 말하시오. (충분, 필요, 필요충분 중 하나로 답하시오.)",
+      "answer": "충분",
+      "solution": [
+        "\\(p\\Rightarrow q\\)이지만 \\(q\\)이면 \\(p\\)는 거짓"
+      ]
+    },
+    {
+      "num": 20,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[02 문제 4 (2)] 두 조건 \\(p: 2x-1<5\\), \\(q: -1<2-x\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 무슨 조건인지 말하시오. (충분, 필요, 필요충분 중 하나로 답하시오.)",
+      "answer": "필요충분",
+      "solution": [
+        "두 조건 모두 \\(x<3\\)"
+      ]
+    },
+    {
+      "num": 21,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[03 문제 1] 대우를 이용하여 명제 '자연수 \\(n\\)에 대하여 \\(n^2\\)이 3의 배수이면 \\(n\\)도 3의 배수이다.'가 참임을 증명하시오.",
+      "solution": [
+        "대우: n이 3의 배수가 아니면 \\(n^2\\)도 3의 배수가 아니다.",
+        "\\(n=3k-2\\)이면 \\(n^2=3(3k^2-4k+1)+1\\)",
+        "\\(n=3k-1\\)이면 \\(n^2=3(3k^2-2k)+1\\)",
+        "대우가 참이므로 주어진 명제도 참"
+      ]
+    },
+    {
+      "num": 22,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[03 문제 2] 귀류법을 이용하여 명제 '\\(1+\\sqrt2\\)는 유리수가 아니다.'가 참임을 증명하시오.",
+      "solution": [
+        "\\(1+\\sqrt2=a\\) (a는 유리수)라 가정한다.",
+        "\\(\\sqrt2=a-1\\)은 유리수가 되어 \\(\\sqrt2\\)가 무리수라는 사실에 모순"
+      ]
+    },
+    {
+      "num": 23,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[03 문제 3 (1)] \\(a,\\ b\\)가 실수일 때, 부등식 \\((a+b)^2\\geq4ab\\)이 성립함을 증명하시오.",
+      "solution": [
+        "\\((a+b)^2-4ab=(a-b)^2\\geq0\\)",
+        "등호는 \\(a=b\\)일 때"
+      ]
+    },
+    {
+      "num": 24,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[03 문제 3 (2)] \\(a,\\ b\\)가 실수일 때, 부등식 \\(a^2-4ab+5b^2\\geq0\\)이 성립함을 증명하시오.",
+      "solution": [
+        "\\(a^2-4ab+5b^2=(a-2b)^2+b^2\\geq0\\)",
+        "등호는 \\(a=b=0\\)일 때"
+      ]
+    },
+    {
+      "num": 25,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[03 문제 4 (1)] \\(a>0\\)일 때, 부등식 \\(a+\\dfrac1a\\geq2\\)이 성립함을 증명하시오.",
+      "solution": [
+        "산술평균과 기하평균의 관계에서 \\(a+\\dfrac1a\\geq2\\sqrt{a\\times\\dfrac1a}=2\\)",
+        "등호는 \\(a=1\\)일 때"
+      ]
+    },
+    {
+      "num": 26,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[03 문제 4 (2)] \\(a>0,\\ b>0\\)일 때, 부등식 \\(\\sqrt{ab}\\geq\\dfrac{2ab}{a+b}\\)이 성립함을 증명하시오.",
+      "solution": [
+        "\\(\\sqrt{ab}-\\dfrac{2ab}{a+b}=\\dfrac{\\sqrt{ab}(\\sqrt a-\\sqrt b)^2}{a+b}\\geq0\\)",
+        "등호는 \\(a=b\\)일 때"
+      ]
+    },
+    {
+      "num": 27,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[03 문제 5 (1)] \\(a,\\ b\\)가 실수일 때, 부등식 \\(|a-b|\\leq|a|+|b|\\)이 성립함을 증명하시오.",
+      "solution": [
+        "\\((|a|+|b|)^2-|a-b|^2=2(|ab|+ab)\\geq0\\)",
+        "등호는 \\(ab\\leq0\\)일 때"
+      ]
+    },
+    {
+      "num": 28,
+      "diff": "high",
+      "type": "essay",
+      "question": "[03 문제 5 (2)] \\(a,\\ b\\)가 실수일 때, 부등식 \\(|a|-|b|\\leq|a-b|\\)이 성립함을 증명하시오.",
+      "solution": [
+        "\\(|a|<|b|\\)이면 좌변이 음수이므로 성립",
+        "\\(|a|\\geq|b|\\)이면 \\(|a-b|^2-(|a|-|b|)^2=2(|ab|-ab)\\geq0\\)"
+      ]
+    },
+    {
+      "num": 29,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 01 (1)] '\\(\\sqrt4\\)는 유리수이다.'의 참, 거짓을 판별하시오. (참, 거짓, 명제아님 중 하나로 답하시오.)",
+      "answer": "참",
+      "solution": [
+        "\\(\\sqrt4=2\\)"
+      ]
+    },
+    {
+      "num": 30,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 01 (2)] '\\(x\\)는 100보다 큰 수이다.'의 참, 거짓을 판별하시오. (참, 거짓, 명제아님 중 하나로 답하시오.)",
+      "answer": "명제아님",
+      "solution": [
+        "x의 값에 따라 참, 거짓이 달라지는 조건"
+      ]
+    },
+    {
+      "num": 31,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 01 (3)] '26은 3의 배수이다.'의 참, 거짓을 판별하시오. (참, 거짓, 명제아님 중 하나로 답하시오.)",
+      "answer": "거짓",
+      "solution": [
+        "\\(26=3\\times8+2\\)"
+      ]
+    },
+    {
+      "num": 32,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 01 (4)] '우리나라는 아름다운 나라이다.'의 참, 거짓을 판별하시오. (참, 거짓, 명제아님 중 하나로 답하시오.)",
+      "answer": "명제아님",
+      "solution": [
+        "'아름다운'은 기준이 분명하지 않다."
+      ]
+    },
+    {
+      "num": 33,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 02 (1)] 전체집합 \\(U=\\{x\\mid x\\text{는 7 이하의 자연수}\\}\\)에 대하여 두 조건 \\(p: x^2-6x+8=0,\\ \\ q: x^2-6x+9>0\\)일 때, 조건 \\(p\\)의 진리집합의 원소를 모두 구하시오. (원소를 작은 것부터 쉼표로 구분해 쓰시오.)",
+      "answer": "2, 4",
+      "solution": [
+        "\\((x-2)(x-4)=0\\)"
+      ]
+    },
+    {
+      "num": 34,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 02 (2)] 전체집합 \\(U=\\{x\\mid x\\text{는 7 이하의 자연수}\\}\\)에 대하여 두 조건 \\(p: x^2-6x+8=0,\\ \\ q: x^2-6x+9>0\\)일 때, 조건 \\(q\\)의 진리집합의 원소를 모두 구하시오. (원소를 작은 것부터 쉼표로 구분해 쓰시오.)",
+      "answer": "1, 2, 4, 5, 6, 7",
+      "solution": [
+        "\\(x\\neq3\\)"
+      ]
+    },
+    {
+      "num": 35,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 02 (3)] 전체집합 \\(U=\\{x\\mid x\\text{는 7 이하의 자연수}\\}\\)에 대하여 두 조건 \\(p: x^2-6x+8=0,\\ \\ q: x^2-6x+9>0\\)일 때, 조건 \\(\\sim p\\)의 진리집합의 원소를 모두 구하시오. (원소를 작은 것부터 쉼표로 구분해 쓰시오.)",
+      "answer": "1, 3, 5, 6, 7",
+      "solution": [
+        "P의 여집합"
+      ]
+    },
+    {
+      "num": 36,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 02 (4)] 전체집합 \\(U=\\{x\\mid x\\text{는 7 이하의 자연수}\\}\\)에 대하여 두 조건 \\(p: x^2-6x+8=0,\\ \\ q: x^2-6x+9>0\\)일 때, 조건 \\(\\sim q\\)의 진리집합의 원소를 모두 구하시오. (원소를 작은 것부터 쉼표로 구분해 쓰시오.)",
+      "answer": "3",
+      "solution": [
+        "Q의 여집합"
+      ]
+    },
+    {
+      "num": 37,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 03 (1)] 명제 '\\(x\\)가 자연수이면 \\(x\\)는 유리수이다.'의 역의 참, 거짓을 판별하시오. (참 또는 거짓으로 답하시오.)",
+      "answer": "거짓",
+      "solution": [
+        "역: x가 유리수이면 x는 자연수이다."
+      ]
+    },
+    {
+      "num": 38,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 03 (1)] 명제 '\\(x\\)가 자연수이면 \\(x\\)는 유리수이다.'의 대우의 참, 거짓을 판별하시오. (참 또는 거짓으로 답하시오.)",
+      "answer": "참",
+      "solution": [
+        "대우: x가 유리수가 아니면 x는 자연수가 아니다."
+      ]
+    },
+    {
+      "num": 39,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 03 (2)] 명제 '\\(x(x+1)=0\\)이면 \\(x+1=0\\)이다.'의 역의 참, 거짓을 판별하시오. (참 또는 거짓으로 답하시오.)",
+      "answer": "참",
+      "solution": [
+        "역: \\(x+1=0\\)이면 \\(x(x+1)=0\\)"
+      ]
+    },
+    {
+      "num": 40,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 03 (2)] 명제 '\\(x(x+1)=0\\)이면 \\(x+1=0\\)이다.'의 대우의 참, 거짓을 판별하시오. (참 또는 거짓으로 답하시오.)",
+      "answer": "거짓",
+      "solution": [
+        "대우: \\(x+1\\neq0\\)이면 \\(x(x+1)\\neq0\\) (반례 \\(x=0\\))"
+      ]
+    },
+    {
+      "num": 41,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 04 (1)] 두 조건 \\(p: x\\leq1\\), \\(q: -3\\leq x\\leq0\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 무슨 조건인지 말하시오. (충분, 필요, 필요충분 중 하나로 답하시오.)",
+      "answer": "필요",
+      "solution": [
+        "\\(Q\\subset P\\)"
+      ]
+    },
+    {
+      "num": 42,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 04 (2)] 두 조건 \\(p: a=b\\), \\(q: a^2=b^2\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 무슨 조건인지 말하시오. (충분, 필요, 필요충분 중 하나로 답하시오.)",
+      "answer": "충분",
+      "solution": [
+        "\\(p\\Rightarrow q\\)이지만 \\(a=-b\\)도 q를 만족"
+      ]
+    },
+    {
+      "num": 43,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 04 (3)] 두 조건 \\(p: |x|\\leq1\\), \\(q: -1\\leq x\\leq1\\)에 대하여 \\(p\\)는 \\(q\\)이기 위한 무슨 조건인지 말하시오. (충분, 필요, 필요충분 중 하나로 답하시오.)",
+      "answer": "필요충분",
+      "solution": [
+        "\\(P=Q\\)"
+      ]
+    },
+    {
+      "num": 44,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[중단원 마무리 05 (1)] 명제 '모든 실수 \\(x\\)에 대하여 \\(x^2>x-1\\)이다.'의 부정과 그 참, 거짓이 바르게 짝지어진 것을 고르시오.",
+      "choices": [
+        "어떤 실수 \\(x\\)에 대하여 \\(x^2\\leq x-1\\)이다. (거짓)",
+        "어떤 실수 \\(x\\)에 대하여 \\(x^2\\leq x-1\\)이다. (참)",
+        "모든 실수 \\(x\\)에 대하여 \\(x^2\\leq x-1\\)이다. (거짓)",
+        "어떤 실수 \\(x\\)에 대하여 \\(x^2<x-1\\)이다. (거짓)",
+        "어떤 실수 \\(x\\)에 대하여 \\(x^2>x-1\\)이다. (참)"
+      ],
+      "correct": 0,
+      "solution": [
+        "\\(x^2-x+1>0\\)"
+      ]
+    },
+    {
+      "num": 45,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[중단원 마무리 05 (2)] 명제 '어떤 실수 \\(x\\)에 대하여 \\(|3x-2|<0\\)이다.'의 부정과 그 참, 거짓이 바르게 짝지어진 것을 고르시오.",
+      "choices": [
+        "모든 실수 \\(x\\)에 대하여 \\(|3x-2|\\geq0\\)이다. (거짓)",
+        "어떤 실수 \\(x\\)에 대하여 \\(|3x-2|\\geq0\\)이다. (참)",
+        "모든 실수 \\(x\\)에 대하여 \\(|3x-2|>0\\)이다. (참)",
+        "모든 실수 \\(x\\)에 대하여 \\(|3x-2|\\geq0\\)이다. (참)",
+        "모든 실수 \\(x\\)에 대하여 \\(|3x-2|<0\\)이다. (거짓)"
+      ],
+      "correct": 3,
+      "solution": [
+        "절댓값은 항상 0 이상"
+      ]
+    },
+    {
+      "num": 46,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 06] 전체집합 \\(U\\)에 대하여 두 조건 \\(p,\\ q\\)의 진리집합을 각각 P, Q라 하자. 명제 \\(p\\to\\sim q\\)가 참일 때, 옳은 것을 보기에서 모두 고르시오.\n[보기] ㄱ. \\(P\\subset Q^C\\)  ㄴ. \\(P\\cap Q=Q\\)  ㄷ. \\(P^C\\cap Q=Q\\)  ㄹ. \\(P^C\\cup Q^C=U\\) (보기의 기호를 순서대로 쉼표로 구분해 쓰시오.)",
+      "answer": "ㄱ, ㄷ, ㄹ",
+      "solution": [
+        "\\(P\\cap Q=\\varnothing\\)"
+      ]
+    },
+    {
+      "num": 47,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 07 (서술형)] 실수 \\(x\\)에 대하여 두 조건 \\(p: x^2-4a^2\\leq0,\\ \\ q: |x-3|\\leq4\\)일 때, 명제 \\(p\\to q\\)의 역이 참이 되도록 하는 자연수 \\(a\\)의 최솟값을 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\(Q\\subset P\\)에서 \\(2a\\geq7\\)"
+      ]
+    },
+    {
+      "num": 48,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[중단원 마무리 08] 실수 \\(x\\)에 대하여 두 조건 \\(p: x^2-10x+9\\leq0,\\ \\ q: x\\leq a\\)일 때, \\(p\\)가 \\(q\\)이기 위한 충분조건이 되도록 하는 실수 \\(a\\)의 값의 범위를 고르시오.",
+      "choices": [
+        "\\(a\\leq9\\)",
+        "\\(a\\geq1\\)",
+        "\\(a\\geq9\\)",
+        "\\(a\\leq1\\)",
+        "\\(1\\leq a\\leq9\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "\\(P=\\{x\\mid1\\leq x\\leq9\\}\\subset Q\\)"
+      ]
+    },
+    {
+      "num": 49,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 09] 세 조건 \\(p,\\ q,\\ r\\)에 대하여 두 명제 \\(p\\to q\\)와 \\(\\sim r\\to\\sim q\\)가 모두 참일 때, 항상 참인 명제를 보기에서 모두 고르시오.\n[보기] ㄱ. \\(q\\to r\\)  ㄴ. \\(\\sim p\\to\\sim q\\)  ㄷ. \\(\\sim r\\to\\sim p\\)  ㄹ. \\(p\\to\\sim r\\) (보기의 기호를 순서대로 쉼표로 구분해 쓰시오.)",
+      "answer": "ㄱ, ㄷ",
+      "solution": [
+        "\\(q\\to r\\)(대우), \\(p\\to r\\)의 대우"
+      ]
+    },
+    {
+      "num": 50,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[중단원 마무리 10 (서술형)] 실수 \\(x\\)에 대하여 두 조건 \\(p: ax^2+2x-4\\geq0,\\ \\ q: x^2+2bx+25>0\\)이다. 두 명제\n(가) 어떤 실수 \\(x\\)에 대하여 p이다.\n(나) \\(\\sim p\\)는 q이기 위한 충분조건이다.\n가 모두 거짓이 되도록 하는 정수 \\(a\\)의 최댓값을 M, 자연수 \\(b\\)의 최솟값을 m이라 할 때, \\(M+m\\)의 값을 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\(a<-\\dfrac14\\)이므로 \\(M=-1\\)",
+        "\\(b\\geq5\\)이므로 \\(m=5\\)"
+      ]
+    },
+    {
+      "num": 51,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[중단원 마무리 11] 실수 \\(x,\\ y\\)에 대하여 \\(2x^2+y^2-4x+\\dfrac{25}{x^2+y^2+1}\\)의 최솟값을 구하시오.",
+      "answer": "5",
+      "solution": [
+        "식을 \\((x^2+y^2+1)+\\dfrac{25}{x^2+y^2+1}+(x-2)^2-5\\)로 고쳐 산술평균과 기하평균의 관계를 쓴다."
+      ]
+    },
+    {
+      "num": 52,
+      "diff": "low",
+      "type": "mc",
+      "question": "[대단원 평가 01] 다음에서 집합인 것은?",
+      "choices": [
+        "그림을 잘 그리는 사람의 모임",
+        "예쁜 꽃의 모임",
+        "우리 학교 1학년 학생의 모임",
+        "성능이 우수한 컴퓨터의 모임",
+        "키가 큰 식물의 모임"
+      ],
+      "correct": 2,
+      "solution": [
+        "대상이 분명한 것을 찾는다."
+      ]
+    },
+    {
+      "num": 53,
+      "diff": "low",
+      "type": "mc",
+      "question": "[대단원 평가 02] 집합 \\(A=\\{x\\mid x\\text{는 15의 약수}\\}\\)에 대하여 다음에서 옳은 것은?",
+      "choices": [
+        "\\(9\\in A\\)",
+        "\\(\\{3,5,7\\}\\subset A\\)",
+        "\\(\\{3,5\\}\\in A\\)",
+        "\\(\\{15\\}\\subset A\\)",
+        "\\(A=\\{1,3,5\\}\\)"
+      ],
+      "correct": 3,
+      "solution": [
+        "\\(A=\\{1,3,5,15\\}\\)"
+      ]
+    },
+    {
+      "num": 54,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 03] 자연수 \\(a,\\ b\\)에 대하여 두 집합 \\(A=\\{2,\\,a^2-2a\\},\\ B=\\{-1,\\,b^2-b\\}\\)가 서로 같을 때, \\(a+b\\)의 값을 구하시오.",
+      "answer": "3",
+      "solution": [
+        "\\(a=1,\\ b=2\\)"
+      ]
+    },
+    {
+      "num": 55,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 04] 두 집합 \\(A=\\{x\\mid x^2-8x+15=0\\},\\ B=\\{x\\mid x\\text{는 9 이하의 홀수}\\}\\)에 대하여 \\(A\\subset X\\subset B\\)를 만족시키는 집합 \\(X\\)의 개수를 구하시오.",
+      "answer": "8",
+      "solution": [
+        "\\(2^3=8\\)"
+      ]
+    },
+    {
+      "num": 56,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[대단원 평가 05] 자연수 \\(n\\)에 대하여 \\(A_n=\\{x\\mid x\\text{는 }\\sqrt{4n}\\text{ 이하의 홀수}\\}\\)일 때, \\(A_n\\subset A_{100}\\)을 만족시키는 \\(n\\)의 최댓값을 구하시오.",
+      "answer": "110",
+      "solution": [
+        "\\(\\sqrt{4n}<21\\)"
+      ]
+    },
+    {
+      "num": 57,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 06] 전체집합 \\(U=\\{1,2,3,\\cdots,10\\}\\)의 세 부분집합 A, B, C에 대하여 \\(A\\cup B=\\{x\\mid x\\text{는 3의 배수}\\},\\ A\\cup C=\\{x\\mid x\\text{는 9의 약수}\\}\\)일 때, \\(A\\cup(B\\cap C)\\)의 모든 원소의 합을 구하시오.",
+      "answer": "12",
+      "solution": [
+        "\\((A\\cup B)\\cap(A\\cup C)=\\{3,9\\}\\)"
+      ]
+    },
+    {
+      "num": 58,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 07] 전체집합 U의 두 부분집합 A, B에 대하여 \\(n(A^C\\cap B)=7,\\ n(A\\cap B)=4,\\ n(A\\cup B)=20\\)일 때, \\(n(A-B)\\)를 구하시오.",
+      "answer": "9",
+      "solution": [
+        "\\(20-4-7=9\\)"
+      ]
+    },
+    {
+      "num": 59,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[대단원 평가 08] 전체집합 U에 대하여 두 조건 \\(p,\\ q\\)의 진리집합을 각각 P, Q라 할 때, 다음에서 옳지 않은 것은?",
+      "choices": [
+        "\\(\\sim p\\)의 진리집합은 \\(P^C\\)이다.",
+        "명제 \\(p\\to q\\)가 참이면 \\(Q^C\\subset P^C\\)이다.",
+        "\\(Q\\subset P\\)이면 명제 \\(p\\to q\\)는 참이다.",
+        "\\(P\\neq U\\)이면 '모든 x에 대하여 p이다.'는 거짓이다.",
+        "\\(P\\neq\\varnothing\\)이면 '어떤 x에 대하여 p이다.'는 참이다."
+      ],
+      "correct": 2,
+      "solution": [
+        "\\(p\\to q\\)가 참이려면 \\(P\\subset Q\\)"
+      ]
+    },
+    {
+      "num": 60,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 09] 명제 '모든 양수 \\(x\\)에 대하여 \\(x-a+5>0\\)이다.'가 참이 되도록 하는 자연수 \\(a\\)의 값을 모두 구하시오. (쉼표로 구분, 작은 값부터)",
+      "answer": "1, 2, 3, 4, 5",
+      "solution": [
+        "\\(5-a\\geq0\\)"
+      ]
+    },
+    {
+      "num": 61,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[대단원 평가 10] 명제 \\(\\sim p\\to q\\)의 역이 참일 때, 다음에서 항상 참인 것은?",
+      "choices": [
+        "\\(p\\to q\\)",
+        "\\(p\\to\\sim q\\)",
+        "\\(\\sim q\\to p\\)",
+        "\\(\\sim p\\to\\sim q\\)",
+        "\\(q\\to p\\)"
+      ],
+      "correct": 1,
+      "solution": [
+        "역 \\(q\\to\\sim p\\)의 대우는 \\(p\\to\\sim q\\)"
+      ]
+    },
+    {
+      "num": 62,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[대단원 평가 11] 실수 \\(x\\)에 대하여 두 조건 \\(p: (x-a+6)(x+2a-16)=0,\\ \\ q: x(x-2a)\\leq0\\)일 때, \\(p\\)가 \\(q\\)이기 위한 충분조건이 되도록 하는 모든 정수 \\(a\\)의 값의 합을 구하시오.",
+      "answer": "21",
+      "solution": [
+        "\\(0\\leq a-6\\leq2a,\\ 0\\leq16-2a\\leq2a\\)",
+        "\\(6\\leq a\\leq8\\)"
+      ]
+    },
+    {
+      "num": 63,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[대단원 평가 12] 전체집합 U에 대하여 세 조건 \\(p,\\ q,\\ r\\)의 진리집합 P, Q, R 사이의 포함 관계가 그림과 같다. 다음에서 옳은 것은?",
+      "choices": [
+        "\\(p\\)는 \\(q\\)이기 위한 충분조건이다.",
+        "\\(\\sim q\\)는 \\(p\\)이기 위한 충분조건이다.",
+        "\\(q\\)는 \\(\\sim r\\)이기 위한 필요조건이다.",
+        "\\(r\\)은 \\(\\sim p\\)이기 위한 필요충분조건이다.",
+        "\\(\\sim r\\)은 \\(\\sim q\\)이기 위한 필요조건이다."
+      ],
+      "correct": 3,
+      "solution": [
+        "\\(R=P^C\\)"
+      ],
+      "images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "num": 64,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[대단원 평가 13] 실수 \\(a,\\ b\\)에 대하여 세 조건 \\(p: |a|+|b|=0,\\ \\ q: |a+b|=|a-b|,\\ \\ r: ab=0\\)일 때, 옳은 것을 보기에서 모두 고르시오.\n[보기] ㄱ. p는 q이기 위한 충분조건이다.  ㄴ. \\(\\sim p\\)는 \\(\\sim r\\)이기 위한 필요조건이다.  ㄷ. \\(\\sim q\\)는 \\(\\sim r\\)이기 위한 필요충분조건이다. (보기의 기호를 순서대로 쉼표로 구분해 쓰시오.)",
+      "answer": "ㄱ, ㄴ, ㄷ",
+      "solution": [
+        "q와 r은 같은 조건이다."
+      ]
+    },
+    {
+      "num": 65,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[대단원 평가 14] \\(x>0,\\ y>0\\)일 때, \\(\\left(4x+\\dfrac1y\\right)\\left(\\dfrac1x+16y\\right)\\)의 최솟값을 구하시오.",
+      "answer": "36",
+      "solution": [
+        "\\(64xy+\\dfrac1{xy}+20\\geq36\\)"
+      ]
+    },
+    {
+      "num": 66,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[대단원 평가 15 (서술형)] 두 동아리 A 또는 B에 가입한 남학생 28명과 여학생 22명을 조사한 결과가 다음과 같다.\n(가) 동아리 A의 학생 수와 동아리 B의 학생 수의 합은 60이다.\n(나) 두 동아리 중 한 동아리에만 가입한 남학생 수와 여학생 수는 같다.\n두 동아리에 모두 가입한 여학생 수를 구하시오.",
+      "answer": "2",
+      "solution": [
+        "\\(n(A\\cap B)=60-50=10\\)",
+        "한 동아리에만 가입한 학생 40명 중 여학생 20명",
+        "\\(22-20=2\\)"
+      ]
+    },
+    {
+      "num": 67,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[대단원 평가 16 (서술형)] 귀류법을 이용하여 명제 '\\(\\sqrt3\\)은 유리수가 아니다.'가 참임을 증명하시오.",
+      "solution": [
+        "\\(\\sqrt3=\\dfrac nm\\) (m, n은 서로소인 자연수)라 가정한다.",
+        "\\(n^2=3m^2\\)에서 n이 3의 배수이고, \\(n=3k\\)를 대입하면 m도 3의 배수",
+        "서로소라는 가정에 모순"
+      ]
+    },
+    {
+      "num": 68,
+      "diff": "mid",
+      "type": "essay",
+      "question": "[대단원 평가 17 (서술형)] \\(a>0,\\ b>0\\)일 때, 부등식 \\(a^3+b^3\\geq ab(a+b)\\)이 성립함을 증명하시오.",
+      "solution": [
+        "\\(a^3+b^3-ab(a+b)=(a+b)(a-b)^2\\geq0\\)",
+        "등호는 \\(a=b\\)일 때"
+      ]
+    }
+  ]
+}

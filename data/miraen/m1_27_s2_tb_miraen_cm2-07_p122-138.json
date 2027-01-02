@@ -1,0 +1,844 @@
+{
+  "id": "m1_27_s2_tb_miraen_cm2-07_p122-138",
+  "title": "공통수학2 Ⅲ-2. 유리함수와 무리함수 · Ⅲ 대단원 평가",
+  "unit": "Ⅲ. 함수와 그래프 - 2. 유리함수와 무리함수 (122~138쪽)",
+  "category": "tb",
+  "source": "미래엔 공통수학2, 정답: 교과서 정답 및 풀이 154~157쪽",
+  "problems": [
+    {
+      "num": 1,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 1] 다음 식 중에서 다항식이 아닌 유리식의 번호를 모두 쓰시오. (번호를 작은 것부터 쉼표로 구분)\n① \\(\\dfrac{2}{x+5}\\)  ② \\(\\dfrac{x-2}{3}\\)  ③ \\(\\dfrac{1}{4}-\\dfrac{1}{x}\\)  ④ \\(\\dfrac{2x-1}{x^2+x}\\)  ⑤ \\(x^2+\\dfrac{1}{2}\\)",
+      "answer": "1, 3, 4",
+      "solution": [
+        "분모에 x가 있는 것을 찾는다."
+      ]
+    },
+    {
+      "num": 2,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 2 (1)] 다음 식을 계산하시오.\n\\(\\dfrac{3x}{x^2-1}-\\dfrac{2}{x+1}\\)",
+      "choices": [
+        "\\(\\dfrac{x-2}{(x+1)(x-1)}\\)",
+        "\\(\\dfrac{5x-2}{(x+1)(x-1)}\\)",
+        "\\(\\dfrac{3x-2}{(x+1)(x-1)}\\)",
+        "\\(\\dfrac{1}{x-1}\\)",
+        "\\(\\dfrac{x+2}{(x+1)(x-1)}\\)"
+      ],
+      "correct": 4,
+      "solution": [
+        "\\(\\dfrac{3x-2(x-1)}{x^2-1}\\)"
+      ]
+    },
+    {
+      "num": 3,
+      "diff": "low",
+      "type": "mc",
+      "question": "[01 문제 2 (2)] 다음 식을 계산하시오.\n\\(\\dfrac{x+2}{x^2+3x}\\times\\dfrac{x+3}{x^2-4}\\)",
+      "choices": [
+        "\\(\\dfrac{1}{x(x+2)}\\)",
+        "\\(\\dfrac{1}{x-2}\\)",
+        "\\(\\dfrac{1}{x(x-2)}\\)",
+        "\\(\\dfrac{x+3}{x(x-2)}\\)",
+        "\\(\\dfrac{1}{(x+3)(x-2)}\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "인수분해하여 약분한다."
+      ]
+    },
+    {
+      "num": 4,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 3 (1)] 함수 \\(y=\\dfrac{4x+3}{x-5}\\)의 정의역에서 제외되는 \\(x\\)의 값을 구하시오.",
+      "answer": "5",
+      "solution": [
+        "\\(x-5\\neq0\\)"
+      ]
+    },
+    {
+      "num": 5,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 3 (2)] 함수 \\(y=\\dfrac{2-x}{3x+1}\\)의 정의역에서 제외되는 \\(x\\)의 값을 구하시오.",
+      "answer": "-\\frac{1}{3}",
+      "solution": [
+        "\\(3x+1\\neq0\\)"
+      ]
+    },
+    {
+      "num": 6,
+      "diff": "low",
+      "type": "essay",
+      "question": "[01 문제 4 (1)] 함수 \\(y=\\dfrac{3}{x}\\)의 그래프를 그리시오.",
+      "solution": [
+        "제1, 3사분면, (1, 3)을 지남",
+        "점근선은 x축과 y축"
+      ]
+    },
+    {
+      "num": 7,
+      "diff": "low",
+      "type": "essay",
+      "question": "[01 문제 4 (2)] 함수 \\(y=-\\dfrac{3}{x}\\)의 그래프를 그리시오.",
+      "solution": [
+        "제2, 4사분면, (1, -3)을 지남",
+        "점근선은 x축과 y축"
+      ]
+    },
+    {
+      "num": 8,
+      "diff": "low",
+      "type": "essay",
+      "question": "[01 문제 4 (3)] 함수 \\(y=\\dfrac{1}{4x}\\)의 그래프를 그리시오.",
+      "solution": [
+        "제1, 3사분면",
+        "점근선은 x축과 y축"
+      ]
+    },
+    {
+      "num": 9,
+      "diff": "low",
+      "type": "essay",
+      "question": "[01 문제 4 (4)] 함수 \\(y=-\\dfrac{1}{4x}\\)의 그래프를 그리시오.",
+      "solution": [
+        "제2, 4사분면",
+        "점근선은 x축과 y축"
+      ]
+    },
+    {
+      "num": 10,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 5 (1)] 함수 \\(y=\\dfrac{2}{x-1}-5\\)의 그래프의 두 점근선이 만나는 점의 좌표를 구하시오. (좌표는 \\((x,\\,y)\\) 꼴로 쓰시오.)",
+      "answer": "(1, -5)",
+      "solution": [
+        "점근선의 교점 \\((1,\\,-5)\\)"
+      ]
+    },
+    {
+      "num": 11,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 5 (2)] 함수 \\(y=-\\dfrac{6}{x+3}-2\\)의 그래프의 두 점근선이 만나는 점의 좌표를 구하시오. (좌표는 \\((x,\\,y)\\) 꼴로 쓰시오.)",
+      "answer": "(-3, -2)",
+      "solution": [
+        "점근선의 교점 \\((-3,\\,-2)\\)"
+      ]
+    },
+    {
+      "num": 12,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 6 (1)] 함수 \\(y=\\dfrac{2x}{x-3}\\)의 그래프의 두 점근선이 만나는 점의 좌표를 구하시오. (좌표는 \\((x,\\,y)\\) 꼴로 쓰시오.)",
+      "answer": "(3, 2)",
+      "solution": [
+        "점근선의 교점 \\((3,\\,2)\\)"
+      ]
+    },
+    {
+      "num": 13,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[01 문제 6 (2)] 함수 \\(y=\\dfrac{-3x+1}{x-1}\\)의 그래프의 두 점근선이 만나는 점의 좌표를 구하시오. (좌표는 \\((x,\\,y)\\) 꼴로 쓰시오.)",
+      "answer": "(1, -3)",
+      "solution": [
+        "점근선의 교점 \\((1,\\,-3)\\)"
+      ]
+    },
+    {
+      "num": 14,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 1 (1)] 무리식 \\(\\sqrt{2x-3}+1\\) 의 값이 실수가 되도록 하는 \\(x\\)의 값의 범위를 고르시오.",
+      "choices": [
+        "\\(x\\geq\\dfrac32\\)",
+        "\\(x>\\dfrac32\\)",
+        "\\(x\\leq\\dfrac32\\)",
+        "\\(x\\geq-\\dfrac32\\)",
+        "\\(x\\geq3\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "\\(2x-3\\geq0\\)"
+      ]
+    },
+    {
+      "num": 15,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 1 (2)] 무리식 \\(\\dfrac{x}{\\sqrt{4-x}}\\) 의 값이 실수가 되도록 하는 \\(x\\)의 값의 범위를 고르시오.",
+      "choices": [
+        "\\(x\\leq4\\)",
+        "\\(x>4\\)",
+        "\\(x\\geq4\\)",
+        "\\(x<4\\)",
+        "\\(x<-4\\)"
+      ],
+      "correct": 3,
+      "solution": [
+        "\\(4-x>0\\)"
+      ]
+    },
+    {
+      "num": 16,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[02 문제 2 (1)] 다음 식을 간단히 하시오.\n\\((\\sqrt{x+3}+\\sqrt{x})(\\sqrt{x+3}-\\sqrt{x})\\)",
+      "answer": "3",
+      "solution": [
+        "\\((x+3)-x=3\\)"
+      ]
+    },
+    {
+      "num": 17,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 2 (2)] 다음 식을 간단히 하시오.\n\\(\\dfrac{2}{\\sqrt{x+1}-\\sqrt{x-1}}\\)",
+      "choices": [
+        "\\(\\sqrt{x+1}-\\sqrt{x-1}\\)",
+        "\\(2\\sqrt{x+1}+2\\sqrt{x-1}\\)",
+        "\\(\\dfrac{\\sqrt{x+1}+\\sqrt{x-1}}{2}\\)",
+        "\\(\\sqrt{2x}\\)",
+        "\\(\\sqrt{x+1}+\\sqrt{x-1}\\)"
+      ],
+      "correct": 4,
+      "solution": [
+        "분모를 유리화한다."
+      ]
+    },
+    {
+      "num": 18,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 3 (1)] 함수 \\(y=-\\sqrt{x+4}\\)의 정의역을 고르시오.",
+      "choices": [
+        "\\(\\{x\\mid x\\leq-4\\}\\)",
+        "\\(\\{x\\mid x\\geq4\\}\\)",
+        "\\(\\{x\\mid x\\geq-4\\}\\)",
+        "\\(\\{x\\mid x>-4\\}\\)",
+        "\\(\\{x\\mid x\\geq0\\}\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "\\(x+4\\geq0\\)"
+      ]
+    },
+    {
+      "num": 19,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 3 (2)] 함수 \\(y=\\sqrt{5-2x}-1\\)의 정의역을 고르시오.",
+      "choices": [
+        "\\(\\{x\\mid x\\leq\\dfrac52\\}\\)",
+        "\\(\\{x\\mid x\\geq\\dfrac52\\}\\)",
+        "\\(\\{x\\mid x<\\dfrac52\\}\\)",
+        "\\(\\{x\\mid x\\leq-\\dfrac52\\}\\)",
+        "\\(\\{x\\mid x\\leq5\\}\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "\\(5-2x\\geq0\\)"
+      ]
+    },
+    {
+      "num": 20,
+      "diff": "low",
+      "type": "essay",
+      "question": "[02 문제 4 (1)] 함수 \\(y=\\sqrt{x}\\)의 그래프를 대칭이동하여 함수 \\(y=-\\sqrt{x}\\)의 그래프를 그리시오.",
+      "solution": [
+        "\\(y=\\sqrt x\\)의 그래프를 x축에 대하여 대칭이동한다."
+      ]
+    },
+    {
+      "num": 21,
+      "diff": "low",
+      "type": "essay",
+      "question": "[02 문제 4 (2)] 함수 \\(y=\\sqrt{x}\\)의 그래프를 대칭이동하여 함수 \\(y=\\sqrt{-x}\\)의 그래프를 그리시오.",
+      "solution": [
+        "\\(y=\\sqrt x\\)의 그래프를 y축에 대하여 대칭이동한다."
+      ]
+    },
+    {
+      "num": 22,
+      "diff": "low",
+      "type": "essay",
+      "question": "[02 문제 4 (3)] 함수 \\(y=\\sqrt{x}\\)의 그래프를 대칭이동하여 함수 \\(y=-\\sqrt{-x}\\)의 그래프를 그리시오.",
+      "solution": [
+        "\\(y=\\sqrt x\\)의 그래프를 원점에 대하여 대칭이동한다."
+      ]
+    },
+    {
+      "num": 23,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 5 (1)] 함수 \\(y=\\sqrt{5x}\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\leq0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x>0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 24,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 5 (2)] 함수 \\(y=\\sqrt{-4x}\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\leq0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x>0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 25,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 5 (3)] 함수 \\(y=-\\sqrt{2x}\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\leq0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x>0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)"
+      ],
+      "correct": 3,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 26,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 5 (4)] 함수 \\(y=-\\sqrt{-3x}\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\geq0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq0\\},\\ \\text{치역 }\\{y\\mid y\\geq0\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x>0\\},\\ \\text{치역 }\\{y\\mid y\\leq0\\}\\)"
+      ],
+      "correct": 1,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 27,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 6 (1)] 함수 \\(y=\\sqrt{-(x-5)}+1\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\geq5\\},\\ \\text{치역 }\\{y\\mid y\\geq1\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq5\\},\\ \\text{치역 }\\{y\\mid y\\leq1\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq5\\},\\ \\text{치역 }\\{y\\mid y\\leq1\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq-5\\},\\ \\text{치역 }\\{y\\mid y\\geq1\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq5\\},\\ \\text{치역 }\\{y\\mid y\\geq1\\}\\)"
+      ],
+      "correct": 4,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 28,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 6 (2)] 함수 \\(y=-\\sqrt{5(x+2)}-1\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\leq-2\\},\\ \\text{치역 }\\{y\\mid y\\leq-1\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq-2\\},\\ \\text{치역 }\\{y\\mid y\\geq-1\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq-2\\},\\ \\text{치역 }\\{y\\mid y\\leq-1\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq-2\\},\\ \\text{치역 }\\{y\\mid y\\geq-1\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq2\\},\\ \\text{치역 }\\{y\\mid y\\leq-1\\}\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 29,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 7 (1)] 함수 \\(y=\\sqrt{-3x+3}-2\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\leq1\\},\\ \\text{치역 }\\{y\\mid y\\geq-2\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq1\\},\\ \\text{치역 }\\{y\\mid y\\geq-2\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq1\\},\\ \\text{치역 }\\{y\\mid y\\leq-2\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq1\\},\\ \\text{치역 }\\{y\\mid y\\leq-2\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq-1\\},\\ \\text{치역 }\\{y\\mid y\\geq-2\\}\\)"
+      ],
+      "correct": 0,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 30,
+      "diff": "low",
+      "type": "mc",
+      "question": "[02 문제 7 (2)] 함수 \\(y=-\\sqrt{-x+4}+5\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\geq4\\},\\ \\text{치역 }\\{y\\mid y\\leq5\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq4\\},\\ \\text{치역 }\\{y\\mid y\\geq5\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq4\\},\\ \\text{치역 }\\{y\\mid y\\geq5\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq4\\},\\ \\text{치역 }\\{y\\mid y\\leq5\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq-4\\},\\ \\text{치역 }\\{y\\mid y\\leq5\\}\\)"
+      ],
+      "correct": 3,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 31,
+      "diff": "low",
+      "type": "mc",
+      "question": "[중단원 마무리 01 (1)] 다음 식을 계산하시오.\n\\(\\dfrac{4x-5}{x^2+2x}-\\dfrac{1}{x+2}\\)",
+      "choices": [
+        "\\(\\dfrac{3x+5}{x(x+2)}\\)",
+        "\\(\\dfrac{3x-5}{x(x+2)}\\)",
+        "\\(\\dfrac{5x-5}{x(x+2)}\\)",
+        "\\(\\dfrac{4x-6}{x(x+2)}\\)",
+        "\\(\\dfrac{3}{x+2}\\)"
+      ],
+      "correct": 1,
+      "solution": [
+        "통분하여 계산한다."
+      ]
+    },
+    {
+      "num": 32,
+      "diff": "low",
+      "type": "mc",
+      "question": "[중단원 마무리 01 (2)] 다음 식을 계산하시오.\n\\(\\dfrac{x}{x^2-9}\\div\\dfrac{3x^2+x}{x-3}\\)",
+      "choices": [
+        "\\(\\dfrac{1}{(3x+1)(x-3)}\\)",
+        "\\(\\dfrac{x}{(3x+1)(x+3)}\\)",
+        "\\(\\dfrac{1}{3x+1}\\)",
+        "\\(\\dfrac{x+3}{3x+1}\\)",
+        "\\(\\dfrac{1}{(3x+1)(x+3)}\\)"
+      ],
+      "correct": 4,
+      "solution": [
+        "나누는 식의 분자와 분모를 바꾸어 곱한다."
+      ]
+    },
+    {
+      "num": 33,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 02 (1)] 함수 \\(y=\\dfrac{4}{x-1}-3\\)의 그래프의 두 점근선이 만나는 점의 좌표를 구하시오. (좌표는 \\((x,\\,y)\\) 꼴로 쓰시오.)",
+      "answer": "(1, -3)",
+      "solution": [
+        "점근선의 교점 \\((1,\\,-3)\\)"
+      ]
+    },
+    {
+      "num": 34,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[중단원 마무리 02 (2)] 함수 \\(y=\\dfrac{2x+3}{x+4}\\)의 그래프의 두 점근선이 만나는 점의 좌표를 구하시오. (좌표는 \\((x,\\,y)\\) 꼴로 쓰시오.)",
+      "answer": "(-4, 2)",
+      "solution": [
+        "점근선의 교점 \\((-4,\\,2)\\)"
+      ]
+    },
+    {
+      "num": 35,
+      "diff": "low",
+      "type": "mc",
+      "question": "[중단원 마무리 03 (1)] 다음 식을 간단히 하시오.\n\\((1+\\sqrt{x-5})(1-\\sqrt{x-5})\\)",
+      "choices": [
+        "\\(-x-4\\)",
+        "\\(x-4\\)",
+        "\\(x-6\\)",
+        "\\(-x+6\\)",
+        "\\(-x+26\\)"
+      ],
+      "correct": 3,
+      "solution": [
+        "\\(1-(x-5)\\)"
+      ]
+    },
+    {
+      "num": 36,
+      "diff": "low",
+      "type": "mc",
+      "question": "[중단원 마무리 03 (2)] 다음 식을 간단히 하시오.\n\\(\\dfrac{3}{\\sqrt{x+2}-\\sqrt{x-1}}\\)",
+      "choices": [
+        "\\(\\sqrt{x+2}-\\sqrt{x-1}\\)",
+        "\\(\\sqrt{x+2}+\\sqrt{x-1}\\)",
+        "\\(3\\sqrt{x+2}+3\\sqrt{x-1}\\)",
+        "\\(\\dfrac{\\sqrt{x+2}+\\sqrt{x-1}}{3}\\)",
+        "\\(\\sqrt{2x+1}\\)"
+      ],
+      "correct": 1,
+      "solution": [
+        "분모를 유리화한다."
+      ]
+    },
+    {
+      "num": 37,
+      "diff": "low",
+      "type": "mc",
+      "question": "[중단원 마무리 04 (1)] 함수 \\(y=\\sqrt{2x-4}+3\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\leq2\\},\\ \\text{치역 }\\{y\\mid y\\geq3\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq2\\},\\ \\text{치역 }\\{y\\mid y\\leq3\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq2\\},\\ \\text{치역 }\\{y\\mid y\\leq3\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq-2\\},\\ \\text{치역 }\\{y\\mid y\\geq3\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq2\\},\\ \\text{치역 }\\{y\\mid y\\geq3\\}\\)"
+      ],
+      "correct": 4,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 38,
+      "diff": "low",
+      "type": "mc",
+      "question": "[중단원 마무리 04 (2)] 함수 \\(y=-\\sqrt{3x+9}-2\\)의 정의역과 치역을 바르게 짝지은 것을 고르시오.",
+      "choices": [
+        "\\(\\text{정의역 }\\{x\\mid x\\leq-3\\},\\ \\text{치역 }\\{y\\mid y\\leq-2\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq-3\\},\\ \\text{치역 }\\{y\\mid y\\geq-2\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq-3\\},\\ \\text{치역 }\\{y\\mid y\\leq-2\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\leq-3\\},\\ \\text{치역 }\\{y\\mid y\\geq-2\\}\\)",
+        "\\(\\text{정의역 }\\{x\\mid x\\geq3\\},\\ \\text{치역 }\\{y\\mid y\\leq-2\\}\\)"
+      ],
+      "correct": 2,
+      "solution": [
+        "근호 안의 식이 0 이상인 범위를 구한다."
+      ]
+    },
+    {
+      "num": 39,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 05] 함수 \\(y=\\dfrac{-x+1}{x+3}\\)의 그래프를 \\(x\\)축의 방향으로 \\(m\\)만큼, \\(y\\)축의 방향으로 \\(n\\)만큼 평행이동하면 함수 \\(y=\\dfrac{-3x-2}{x+2}\\)의 그래프와 일치한다고 할 때, \\(m+n\\)의 값을 구하시오.",
+      "answer": "-1",
+      "solution": [
+        "\\(m=1,\\ n=-2\\)"
+      ]
+    },
+    {
+      "num": 40,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 06] 함수 \\(y=\\dfrac{ax+b}{x+c}\\)의 그래프가 그림과 같을 때, 상수 \\(a,\\ b,\\ c\\)에 대하여 \\(a+b+c\\)의 값을 구하시오.",
+      "answer": "-4",
+      "solution": [
+        "\\(y=\\dfrac{3}{x+2}-3\\)이므로 \\(a=-3,\\ b=-3,\\ c=2\\)"
+      ],
+      "images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "num": 41,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 07 (서술형)] 함수 \\(f(x)=\\dfrac{ax+b}{x+1}\\)에 대하여 \\(y=f(x)\\)의 그래프가 점 \\((3,\\,1)\\)을 지나고 \\(f=f^{-1}\\)일 때, 상수 \\(a\\)의 값을 구하시오.",
+      "answer": "-1",
+      "solution": [
+        "\\(3a+b=4,\\ a+b=6\\)"
+      ]
+    },
+    {
+      "num": 42,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 07 (서술형)] 함수 \\(f(x)=\\dfrac{ax+b}{x+1}\\)에 대하여 \\(y=f(x)\\)의 그래프가 점 \\((3,\\,1)\\)을 지나고 \\(f=f^{-1}\\)일 때, 상수 \\(b\\)의 값을 구하시오.",
+      "answer": "7",
+      "solution": [
+        "\\(3a+b=4,\\ a+b=6\\)"
+      ]
+    },
+    {
+      "num": 43,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 08] 함수 \\(y=\\sqrt{ax}\\)의 그래프를 \\(x\\)축의 방향으로 \\(-2\\)만큼, \\(y\\)축의 방향으로 5만큼 평행이동한 그래프가 점 \\((-1,\\,8)\\)을 지날 때, 상수 \\(a\\)의 값을 구하시오.",
+      "answer": "9",
+      "solution": [
+        "\\(\\sqrt a+5=8\\)"
+      ]
+    },
+    {
+      "num": 44,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[중단원 마무리 09] 함수 \\(f(x)=-\\sqrt{ax+b}+c\\)의 그래프가 그림과 같을 때, \\(f(-5)\\)의 값을 구하시오. (단, \\(a,\\ b,\\ c\\)는 상수)",
+      "answer": "-4",
+      "solution": [
+        "\\(f(x)=-\\sqrt{-4x+16}+2\\)"
+      ],
+      "images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "num": 45,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[중단원 마무리 10] 함수 \\(f(x)=\\dfrac{2x+b}{x-a}\\)가 다음 조건을 만족시킬 때, 상수 \\(a,\\ b\\)에 대하여 \\(a+b\\)의 값을 구하시오.\n(가) 2가 아닌 모든 실수 \\(x\\)에 대하여 \\(f^{-1}(x)=f(x-4)-4\\)이다.\n(나) 함수 \\(y=f(x)\\)의 그래프를 평행이동하면 함수 \\(y=\\dfrac{3}{x}\\)의 그래프와 일치한다.",
+      "answer": "5",
+      "solution": [
+        "\\(a=-2,\\ b=7\\)"
+      ]
+    },
+    {
+      "num": 46,
+      "diff": "high",
+      "type": "mc",
+      "question": "[중단원 마무리 11 (서술형)] 함수 \\(f(x)=\\sqrt{x-5}+k\\)의 그래프와 그 역함수 \\(y=f^{-1}(x)\\)의 그래프가 서로 다른 두 점에서 만나도록 하는 실수 \\(k\\)의 값의 범위를 고르시오.",
+      "choices": [
+        "\\(\\dfrac{19}{4}\\leq k<5\\)",
+        "\\(\\dfrac{19}{4}<k\\leq5\\)",
+        "\\(k>\\dfrac{19}{4}\\)",
+        "\\(4<k\\leq5\\)",
+        "\\(5\\leq k<\\dfrac{21}{4}\\)"
+      ],
+      "correct": 1,
+      "solution": [
+        "\\(y=f(x)\\)와 \\(y=x\\)의 교점이 2개일 조건"
+      ]
+    },
+    {
+      "num": 47,
+      "diff": "low",
+      "type": "mc",
+      "question": "[대단원 평가 01] 두 집합 \\(X=\\{1,2,3,4,5\\},\\ Y=\\{y\\mid y\\text{는 정수}\\}\\)에 대하여 함수 \\(f:X\\to Y\\)가 \\(f(x)=(x^2\\text{을 7로 나누었을 때의 나머지})\\)일 때, 함수 \\(f\\)의 치역의 모든 원소의 합은?",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 4,
+      "solution": [
+        "치역 {1, 2, 4}"
+      ]
+    },
+    {
+      "num": 48,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[대단원 평가 02] 정의역이 \\(\\{-1,3\\}\\)인 두 함수 \\(f(x)=-x^2+3x-2,\\ g(x)=ax+b\\)에 대하여 \\(f=g\\)일 때, \\(a+b\\)의 값을 구하시오.",
+      "answer": "-4",
+      "solution": [
+        "\\(a=1,\\ b=-5\\)"
+      ]
+    },
+    {
+      "num": 49,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[대단원 평가 03] 실수 전체의 집합에서 정의된 함수 \\(f(x)=2|x-1|+ax-6\\)이 일대일대응이 되도록 하는 자연수 \\(a\\)의 최솟값은?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 2,
+      "solution": [
+        "\\(|a|>2\\)"
+      ]
+    },
+    {
+      "num": 50,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[대단원 평가 04] 집합 \\(X=\\{1,2,3,4\\}\\)에 대하여 함수 \\(f:X\\to X\\)는 항등함수이고 함수 \\(g:X\\to X\\)는 상수함수이다. \\(g(2)=4\\)일 때, \\(f(3)+g(1)\\)의 값을 구하시오.",
+      "answer": "7",
+      "solution": [
+        "\\(3+4=7\\)"
+      ]
+    },
+    {
+      "num": 51,
+      "diff": "high",
+      "type": "mc",
+      "question": "[대단원 평가 05] 집합 \\(X=\\{0,2,4,6\\}\\)에 대하여 함수 \\(f:X\\to X\\)가 \\(f(x)=\\begin{cases}x+2&(x\\leq4)\\\\0&(x=6)\\end{cases}\\)이다. \\(f^2=f\\circ f,\\ f^{n+1}=f\\circ f^n\\)으로 나타낼 때, \\(f^{26}(6)+f^{27}(0)\\)의 값은?",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correct": 3,
+      "solution": [
+        "\\(f^4\\)는 항등함수"
+      ]
+    },
+    {
+      "num": 52,
+      "diff": "low",
+      "type": "mc",
+      "question": "[대단원 평가 06] 함수 \\(f(x)=\\dfrac14x+2\\)에 대하여 \\(f^{-1}(6)\\)의 값은?",
+      "choices": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correct": 4,
+      "solution": [
+        "\\(\\dfrac14x+2=6\\)"
+      ]
+    },
+    {
+      "num": 53,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[대단원 평가 07] 일차함수 \\(f\\)에 대하여 \\(f^{-1}(2)=-1\\)이고 \\((f\\circ f)(-1)=11\\)일 때, \\(f(3)\\)의 값은?",
+      "choices": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "correct": 1,
+      "solution": [
+        "\\(f(x)=3x+5\\)"
+      ]
+    },
+    {
+      "num": 54,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 08] 집합 \\(X=\\{1,2,3,4,5\\}\\)에 대하여 함수 \\(f:X\\to X\\)의 역함수가 존재하고 \\(f(2)=4,\\ f^{-1}(3)=f(5)=1,\\ (f\\circ f)(1)=2\\)일 때, \\(f^{-1}(2)+(f\\circ f)(4)\\)의 값을 구하시오.",
+      "answer": "4",
+      "solution": [
+        "\\(f(1)=3,\\ f(3)=2,\\ f(4)=5\\)"
+      ]
+    },
+    {
+      "num": 55,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 09] 실수 전체의 집합에서 정의된 함수 \\(f\\)에 대하여 \\(f(6x+1)=-2x+7\\)이 성립할 때, 역함수는 \\(f^{-1}(x)=ax+b\\)이다. \\(ab\\)의 값을 구하시오.",
+      "answer": "-66",
+      "solution": [
+        "\\(f^{-1}(x)=-3x+22\\)"
+      ]
+    },
+    {
+      "num": 56,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 10] 함수 \\(y=\\dfrac{ax+b}{x+c}\\)의 그래프가 점 \\((2,\\,3)\\)에 대하여 대칭이고 점 \\((5,\\,4)\\)를 지난다. \\(a+b+c\\)의 값을 구하시오.",
+      "answer": "-2",
+      "solution": [
+        "\\(a=3,\\ b=-3,\\ c=-2\\)"
+      ]
+    },
+    {
+      "num": 57,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[대단원 평가 11] 그림과 같이 함수 \\(y=\\dfrac{k}{x}\\) \\((k>0)\\)의 그래프가 직선 \\(y=-x+8\\)과 두 점 P, Q에서 만난다. 삼각형 OPQ의 넓이가 20일 때, 상수 \\(k\\)의 값을 구하시오. (단, O는 원점)",
+      "answer": "\\frac{39}{4}",
+      "solution": [
+        "\\(\\mathrm{P}\\left(\\dfrac{13}{2},\\,\\dfrac32\\right)\\)"
+      ],
+      "images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "num": 58,
+      "diff": "mid",
+      "type": "mc",
+      "question": "[대단원 평가 12] 다음에서 함수 \\(y=-\\sqrt{3x+6}+3\\)에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "정의역은 \\(\\{x\\mid x\\geq-2\\}\\)이다.",
+        "치역은 \\(\\{y\\mid y\\leq3\\}\\)이다.",
+        "그래프는 함수 \\(y=-\\sqrt{3x}\\)의 그래프를 x축의 방향으로 \\(-2\\)만큼, y축의 방향으로 3만큼 평행이동한 것이다.",
+        "그래프는 제4사분면을 지나지 않는다.",
+        "역함수는 \\(y=\\dfrac13x^2-2x+1\\ (x\\leq3)\\)이다."
+      ],
+      "correct": 3,
+      "solution": [
+        "\\(x\\)가 커지면 y는 음수가 되므로 제4사분면을 지난다."
+      ]
+    },
+    {
+      "num": 59,
+      "diff": "mid",
+      "type": "fillin",
+      "question": "[대단원 평가 13] 함수 \\(y=a\\sqrt{x+b}+c\\)의 그래프가 그림과 같을 때, 상수 \\(a,\\ b,\\ c\\)에 대하여 \\(a+b+c\\)의 값을 구하시오.",
+      "answer": "1",
+      "solution": [
+        "\\(a=3,\\ b=4,\\ c=-6\\)"
+      ],
+      "images": [
+        "data:image/png;base64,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"
+      ]
+    },
+    {
+      "num": 60,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[대단원 평가 14] 공기의 온도가 \\(x\\)°C일 때, 공기 중에서 소리의 전달 속도를 \\(y\\) m/s라 하면 \\(y=20\\sqrt{273+x}\\)인 관계가 성립한다고 한다. 소리의 전달 속도가 340 m/s일 때, 공기의 온도는 몇 °C인지 구하시오.",
+      "answer": "16",
+      "solution": [
+        "\\(273+x=17^2\\)"
+      ]
+    },
+    {
+      "num": 61,
+      "diff": "low",
+      "type": "fillin",
+      "question": "[대단원 평가 15 (서술형)] 두 함수 \\(f(x)=-3x+4\\)와 \\(g(x)=kx+5\\)에 대하여 \\(f\\circ g=g\\circ f\\)가 성립할 때, 상수 \\(k\\)의 값을 구하시오.",
+      "answer": "-4",
+      "solution": [
+        "\\(-11=4k+5\\)"
+      ]
+    },
+    {
+      "num": 62,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[대단원 평가 16 (서술형)] 함수 \\(f(x)=\\dfrac{ax}{3x+b}\\)의 그래프와 그 역함수 \\(y=f^{-1}(x)\\)의 그래프가 모두 점 \\((1,\\,2)\\)를 지날 때, \\(f^{-1}(4)\\)의 값을 구하시오. (단, \\(a,\\ b\\)는 상수)",
+      "answer": "\\frac{4}{5}",
+      "solution": [
+        "\\(a=2,\\ b=-2\\)"
+      ]
+    },
+    {
+      "num": 63,
+      "diff": "high",
+      "type": "fillin",
+      "question": "[대단원 평가 17 (서술형)] 함수 \\(f(x)=\\sqrt{3x-5}+1\\)의 그래프와 그 역함수 \\(y=f^{-1}(x)\\)의 그래프가 만나는 두 점을 각각 P, Q라 할 때, \\(\\overline{\\mathrm{PQ}}\\)의 길이를 구하시오.",
+      "answer": "\\sqrt{2}",
+      "solution": [
+        "\\(\\mathrm{P}(2,\\,2),\\ \\mathrm{Q}(3,\\,3)\\)"
+      ]
+    }
+  ]
+}
